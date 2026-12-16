@@ -1,0 +1,23 @@
+PASS catalogue: 38 selectable models, 21 academic
+PASS RV-ISO-01 actual HTTP worker, mesh, STEP hash, SVG/PDF, thumbnail
+PASS RV-ISO-02 actual HTTP worker, mesh, STEP hash, SVG/PDF, thumbnail
+PASS RV-ISO-03 actual HTTP worker, mesh, STEP hash, SVG/PDF, thumbnail
+PASS RV-ISO-04 actual HTTP worker, mesh, STEP hash, SVG/PDF, thumbnail
+PASS RV-ISO-05 actual HTTP worker, mesh, STEP hash, SVG/PDF, thumbnail
+PASS RV-ISO-06 actual HTTP worker, mesh, STEP hash, SVG/PDF, thumbnail
+PASS RV-ISO-07 actual HTTP worker, mesh, STEP hash, SVG/PDF, thumbnail
+PASS RV-ISO-08 actual HTTP worker, mesh, STEP hash, SVG/PDF, thumbnail
+PASS RV-ORTH-01A actual HTTP worker, mesh, STEP hash, SVG/PDF, thumbnail
+PASS RV-ORTH-01B actual HTTP worker, mesh, STEP hash, SVG/PDF, thumbnail
+PASS RV-ORTH-01C actual HTTP worker, mesh, STEP hash, SVG/PDF, thumbnail
+PASS RV-ORTH-01D actual HTTP worker, mesh, STEP hash, SVG/PDF, thumbnail
+PASS RV-ORTH-02 actual HTTP worker, mesh, STEP hash, SVG/PDF, thumbnail
+PASS RV-ORTH-03 actual HTTP worker, mesh, STEP hash, SVG/PDF, thumbnail
+PASS RV-ORTH-04 actual HTTP worker, mesh, STEP hash, SVG/PDF, thumbnail
+PASS RV-ORTH-05 actual HTTP worker, mesh, STEP hash, SVG/PDF, thumbnail
+PASS RV-EX-01 actual HTTP worker, mesh, STEP hash, SVG/PDF, thumbnail
+PASS RV-EX-02 actual HTTP worker, mesh, STEP hash, SVG/PDF, thumbnail
+PASS RV-EX-03 actual HTTP worker, mesh, STEP hash, SVG/PDF, thumbnail
+PASS RV-EX-04 actual HTTP worker, mesh, STEP hash, SVG/PDF, thumbnail
+PASS RV-EX-05 actual HTTP worker, mesh, STEP hash, SVG/PDF, thumbnail
+Complete academic HTTP model checks: 21

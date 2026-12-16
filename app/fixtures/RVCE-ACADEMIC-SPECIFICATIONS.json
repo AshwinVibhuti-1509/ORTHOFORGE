@@ -1,0 +1,5108 @@
+{
+  "RV-ISO-01": {
+    "name": "Bearing with reinforcing rib",
+    "figure": "ISO_1",
+    "photo": 4,
+    "units": "mm",
+    "coordinate_system": "Right-handed global X,Y,Z; Z up; positive extrusion along omitted coordinate; default F as mapped below",
+    "dimensions": [
+      90,
+      40,
+      60
+    ],
+    "volume": 103040.6518128928,
+    "volume_provenance": "independent analytical formula for reconstructed solid",
+    "construction": "Recognize bearing bore, reinforcing web, underside step and mounting hole; Bearing centre X=20; full-width bore boss; 45° rib; base hole at (65,20); omit small R5 blends in this educational version.",
+    "category": "RVCE — Isometric to Orthographic",
+    "difficulty": "Advanced",
+    "objective": "Recognize bearing bore, reinforcing web, underside step and mounting hole",
+    "reconstruction_status": "proportional educational reconstruction",
+    "front": "-Y",
+    "required_views": [
+      "Front",
+      "Top",
+      "Right",
+      "Left"
+    ],
+    "observer_mapping": "F mapped to -Y by constructed axes; T = +Z; L/R relative to F. Arrow interpretation educational, not independently surveyed.",
+    "explicit_annotations": [
+      "90",
+      "80",
+      "40 base width",
+      "15",
+      "5",
+      "R20",
+      "Ø20",
+      "40 center height",
+      "10 rib",
+      "45°",
+      "Ø15",
+      "25",
+      "20",
+      "R5 (two blends)"
+    ],
+    "dimension_provenance": {
+      "explicitly_supplied": [
+        "90",
+        "80",
+        "40 base width",
+        "15",
+        "5",
+        "R20",
+        "Ø20",
+        "40 center height",
+        "10 rib",
+        "45°",
+        "Ø15",
+        "25",
+        "20",
+        "R5 (two blends)"
+      ],
+      "geometrically_derived": [
+        "Extents and coordinates derived from constructive operations where stated; profile arc centers derived from listed endpoints/midpoints."
+      ],
+      "assumed_for_educational_reconstruction": "Bearing centre X=20; full-width bore boss; 45° rib; base hole at (65,20); omit small R5 blends in this educational version. Shorter 45° web clears the mounting hole.",
+      "unresolved": [
+        "Photographic perspective and omitted dimensions prevent exact reference certification. Unspecified transitions/positions are educational approximations."
+      ]
+    },
+    "operations": [
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          90,
+          40,
+          15
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "profile",
+        "plane": "XZ",
+        "offset": 0,
+        "length": 40,
+        "path": [
+          [
+            0,
+            15
+          ],
+          [
+            40,
+            15
+          ],
+          [
+            40,
+            40
+          ],
+          {
+            "arc_mid": [
+              20.0,
+              60
+            ],
+            "end": [
+              0,
+              40
+            ]
+          }
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "profile",
+        "plane": "XZ",
+        "offset": 15,
+        "length": 10,
+        "path": [
+          [
+            40,
+            15
+          ],
+          [
+            55,
+            15
+          ],
+          [
+            40,
+            30
+          ]
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          20,
+          0,
+          40
+        ],
+        "radius": 10,
+        "length": 40,
+        "axis": "Y",
+        "operation": "cut",
+        "effective_depth": 40,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          65,
+          20,
+          0
+        ],
+        "radius": 7.5,
+        "length": 15,
+        "axis": "Z",
+        "operation": "cut",
+        "effective_depth": 15,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          80,
+          0,
+          0
+        ],
+        "size": [
+          10,
+          40,
+          5
+        ],
+        "operation": "cut",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      }
+    ],
+    "feature_probes": [
+      {
+        "name": "bearing hole",
+        "point": [
+          20,
+          20,
+          40
+        ],
+        "material": false
+      },
+      {
+        "name": "bearing web",
+        "point": [
+          20,
+          20,
+          55
+        ],
+        "material": true
+      },
+      {
+        "name": "base hole",
+        "point": [
+          65,
+          20,
+          8
+        ],
+        "material": false
+      },
+      {
+        "name": "rib",
+        "point": [
+          45,
+          20,
+          22
+        ],
+        "material": true
+      },
+      {
+        "name": "understep",
+        "point": [
+          85,
+          20,
+          2
+        ],
+        "material": false
+      }
+    ],
+    "source_photo_name": "20.02.01",
+    "volume_derivation": "90*40*15 + (40*25 + pi*20^2/2)*40 + 15^2*10/2 - pi*10^2*40 - pi*7.5^2*15 - 10*40*5"
+  },
+  "RV-ISO-02": {
+    "name": "Wall bracket",
+    "figure": "ISO_2",
+    "photo": 4,
+    "units": "mm",
+    "coordinate_system": "Right-handed global X,Y,Z; Z up; positive extrusion along omitted coordinate; default F as mapped below",
+    "dimensions": [
+      70,
+      86,
+      60
+    ],
+    "volume": 101463.89474752084,
+    "volume_provenance": "independent analytical formula for reconstructed solid",
+    "construction": "Distinguish concave reinforcing rib, two wall bores and rounded mounting tab; Assume tab straight length 50 and top-corner R6; 12 mm central rib; hole positions (14,46),(58,46), tab (35,70); R6 base transition omitted.",
+    "category": "RVCE — Isometric to Orthographic",
+    "difficulty": "Advanced",
+    "objective": "Distinguish concave reinforcing rib, two wall bores and rounded mounting tab",
+    "reconstruction_status": "proportional educational reconstruction",
+    "front": "+Y",
+    "required_views": [
+      "Front",
+      "Top",
+      "Right",
+      "Left"
+    ],
+    "observer_mapping": "F mapped to +Y by constructed axes; T = +Z; L/R relative to F. Arrow interpretation educational, not independently surveyed.",
+    "explicit_annotations": [
+      "70",
+      "60",
+      "20",
+      "12",
+      "14",
+      "2×Ø14",
+      "Ø16",
+      "R30",
+      "R16",
+      "R6",
+      "20"
+    ],
+    "dimension_provenance": {
+      "explicitly_supplied": [
+        "70",
+        "60",
+        "20",
+        "12",
+        "14",
+        "2×Ø14",
+        "Ø16",
+        "R30",
+        "R16",
+        "R6",
+        "20"
+      ],
+      "geometrically_derived": [
+        "Extents and coordinates derived from constructive operations where stated; profile arc centers derived from listed endpoints/midpoints."
+      ],
+      "assumed_for_educational_reconstruction": "Assume tab straight length 50 and top-corner R6; 12 mm central rib; hole positions (14,46),(58,46), tab (35,70); R6 base transition omitted.",
+      "unresolved": [
+        "Photographic perspective and omitted dimensions prevent exact reference certification. Unspecified transitions/positions are educational approximations."
+      ]
+    },
+    "operations": [
+      {
+        "kind": "profile",
+        "plane": "XZ",
+        "offset": 0,
+        "length": 20,
+        "path": [
+          [
+            0,
+            0
+          ],
+          [
+            70,
+            0
+          ],
+          [
+            70,
+            54
+          ],
+          {
+            "arc_mid": [
+              68.24264068711929,
+              58.242640687119284
+            ],
+            "end": [
+              64,
+              60
+            ]
+          },
+          [
+            6,
+            60
+          ],
+          {
+            "arc_mid": [
+              1.7573593128807152,
+              58.242640687119284
+            ],
+            "end": [
+              0,
+              54
+            ]
+          }
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "profile",
+        "plane": "XY",
+        "offset": 0,
+        "length": 12,
+        "path": [
+          [
+            19,
+            20
+          ],
+          [
+            51,
+            20
+          ],
+          [
+            51,
+            70
+          ],
+          {
+            "arc_mid": [
+              35,
+              86
+            ],
+            "end": [
+              19,
+              70
+            ]
+          }
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "profile",
+        "plane": "YZ",
+        "offset": 29,
+        "length": 12,
+        "path": [
+          [
+            20,
+            12
+          ],
+          [
+            50,
+            12
+          ],
+          {
+            "arc_mid": [
+              28.786796564403577,
+              20.786796564403577
+            ],
+            "end": [
+              20,
+              42
+            ]
+          }
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          14,
+          0,
+          46
+        ],
+        "radius": 7,
+        "length": 20,
+        "axis": "Y",
+        "operation": "cut",
+        "effective_depth": 20,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          58,
+          0,
+          46
+        ],
+        "radius": 7,
+        "length": 20,
+        "axis": "Y",
+        "operation": "cut",
+        "effective_depth": 20,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          35,
+          70,
+          0
+        ],
+        "radius": 8,
+        "length": 12,
+        "axis": "Z",
+        "operation": "cut",
+        "effective_depth": 12,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      }
+    ],
+    "feature_probes": [
+      {
+        "name": "wall bore",
+        "point": [
+          14,
+          10,
+          46
+        ],
+        "material": false
+      },
+      {
+        "name": "wall material",
+        "point": [
+          35,
+          10,
+          50
+        ],
+        "material": true
+      },
+      {
+        "name": "mounting bore",
+        "point": [
+          35,
+          70,
+          6
+        ],
+        "material": false
+      },
+      {
+        "name": "gusset",
+        "point": [
+          35,
+          25,
+          16
+        ],
+        "material": true
+      },
+      {
+        "name": "open sides",
+        "point": [
+          10,
+          40,
+          20
+        ],
+        "material": false
+      }
+    ],
+    "source_photo_name": "20.02.01",
+    "volume_derivation": "(70*60 - 2*(6^2-pi*6^2/4))*20 + (32*50+pi*16^2/2)*12 + (30^2-pi*30^2/4)*12 -2*pi*7^2*20 -pi*8^2*12"
+  },
+  "RV-ISO-03": {
+    "name": "Double-upright support",
+    "figure": "ISO_3",
+    "photo": 4,
+    "units": "mm",
+    "coordinate_system": "Right-handed global X,Y,Z; Z up; positive extrusion along omitted coordinate; default F as mapped below",
+    "dimensions": [
+      115,
+      30,
+      65
+    ],
+    "volume": 97123.54463400037,
+    "volume_provenance": "independent analytical formula for reconstructed solid (see volume derivations)",
+    "construction": "Identify two rounded uprights, transverse bores, bridge and underside opening; Bridge height 32; feet end chamfer one corner 5; roof radius R55 across depth; uprights at X=10 and55; bore axes X, bore centres Z=45.",
+    "category": "RVCE — Isometric to Orthographic",
+    "difficulty": "Advanced",
+    "objective": "Identify two rounded uprights, transverse bores, bridge and underside opening",
+    "reconstruction_status": "proportional educational reconstruction",
+    "front": "-Y",
+    "required_views": [
+      "Front",
+      "Top",
+      "Right",
+      "Left"
+    ],
+    "observer_mapping": "F mapped to -Y by constructed axes; T = +Z; L/R relative to F. Arrow interpretation educational, not independently surveyed.",
+    "explicit_annotations": [
+      "115",
+      "30",
+      "35",
+      "30",
+      "10",
+      "20",
+      "25",
+      "20",
+      "55",
+      "35",
+      "R55",
+      "2×Ø12",
+      "12",
+      "20",
+      "5",
+      "15"
+    ],
+    "dimension_provenance": {
+      "explicitly_supplied": [
+        "115",
+        "30",
+        "35",
+        "30",
+        "10",
+        "20",
+        "25",
+        "20",
+        "55",
+        "35",
+        "R55",
+        "2×Ø12",
+        "12",
+        "20",
+        "5",
+        "15"
+      ],
+      "geometrically_derived": [
+        "Extents and coordinates derived from constructive operations where stated; profile arc centers derived from listed endpoints/midpoints."
+      ],
+      "assumed_for_educational_reconstruction": "Bridge height 32; feet end chamfer one corner 5; roof radius R55 across depth; uprights at X=10 and55; bore axes X, bore centres Z=45. Heights 35 and 55 interpreted above the 10 mm foot surface.",
+      "unresolved": [
+        "Photographic perspective and omitted dimensions prevent exact reference certification. Unspecified transitions/positions are educational approximations."
+      ]
+    },
+    "operations": [
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          115,
+          30,
+          10
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          10,
+          0,
+          10
+        ],
+        "size": [
+          75,
+          30,
+          22
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          40,
+          0,
+          0
+        ],
+        "size": [
+          35,
+          30,
+          20
+        ],
+        "operation": "cut",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "profile",
+        "plane": "YZ",
+        "offset": 10,
+        "length": 20,
+        "path": [
+          [
+            0,
+            32
+          ],
+          [
+            30,
+            32
+          ],
+          [
+            30,
+            62.91502622129181
+          ],
+          {
+            "arc_mid": [
+              15,
+              65
+            ],
+            "end": [
+              0,
+              62.91502622129181
+            ]
+          }
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          10,
+          15,
+          45
+        ],
+        "radius": 6,
+        "length": 20,
+        "axis": "X",
+        "operation": "cut",
+        "effective_depth": 20,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      },
+      {
+        "kind": "profile",
+        "plane": "YZ",
+        "offset": 55,
+        "length": 20,
+        "path": [
+          [
+            0,
+            32
+          ],
+          [
+            30,
+            32
+          ],
+          [
+            30,
+            62.91502622129181
+          ],
+          {
+            "arc_mid": [
+              15,
+              65
+            ],
+            "end": [
+              0,
+              62.91502622129181
+            ]
+          }
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          55,
+          15,
+          45
+        ],
+        "radius": 6,
+        "length": 20,
+        "axis": "X",
+        "operation": "cut",
+        "effective_depth": 20,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      },
+      {
+        "kind": "profile",
+        "plane": "XY",
+        "offset": 0,
+        "length": 10,
+        "path": [
+          [
+            110,
+            0
+          ],
+          [
+            115,
+            0
+          ],
+          [
+            115,
+            5
+          ]
+        ],
+        "operation": "cut",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      }
+    ],
+    "feature_probes": [
+      {
+        "name": "left upright bore",
+        "point": [
+          20,
+          15,
+          45
+        ],
+        "material": false
+      },
+      {
+        "name": "right upright bore",
+        "point": [
+          65,
+          15,
+          45
+        ],
+        "material": false
+      },
+      {
+        "name": "bridge",
+        "point": [
+          47,
+          15,
+          25
+        ],
+        "material": true
+      },
+      {
+        "name": "underside opening",
+        "point": [
+          47,
+          15,
+          10
+        ],
+        "material": false
+      },
+      {
+        "name": "left roof",
+        "point": [
+          20,
+          15,
+          63
+        ],
+        "material": true
+      },
+      {
+        "name": "right roof",
+        "point": [
+          65,
+          15,
+          63
+        ],
+        "material": true
+      },
+      {
+        "name": "between uprights",
+        "point": [
+          45,
+          15,
+          45
+        ],
+        "material": false
+      }
+    ],
+    "source_photo_name": "20.02.01",
+    "volume_derivation": "115*30*10 + 75*30*22 -35*30*20 +2*20*(30*(sqrt(55^2-15^2)+10-32)+55^2*asin(15/55)-15*sqrt(55^2-15^2)) -2*pi*6^2*20 -125"
+  },
+  "RV-ISO-04": {
+    "name": "Slotted guide block",
+    "figure": "ISO_4",
+    "photo": 5,
+    "units": "mm",
+    "coordinate_system": "Right-handed global X,Y,Z; Z up; positive extrusion along omitted coordinate; default F as mapped below",
+    "dimensions": [
+      76,
+      130,
+      58
+    ],
+    "volume": 148732.5039886193,
+    "volume_provenance": "independent analytical formula for reconstructed solid",
+    "construction": "Compare aligned obround slots, rounded plate corners and mounting holes; Plate width 76 gives 44 mm slot centre spacing; height 58; top corners R16; extension centred at X38; 3 base hole centers assumed.",
+    "category": "RVCE — Isometric to Orthographic",
+    "difficulty": "Advanced",
+    "objective": "Compare aligned obround slots, rounded plate corners and mounting holes",
+    "reconstruction_status": "proportional educational reconstruction",
+    "front": "-Y",
+    "required_views": [
+      "Front",
+      "Top",
+      "Right",
+      "Left"
+    ],
+    "observer_mapping": "F mapped to -Y by constructed axes; T = +Z; L/R relative to F. Arrow interpretation educational, not independently surveyed.",
+    "explicit_annotations": [
+      "65",
+      "41",
+      "12",
+      "48",
+      "R17",
+      "6",
+      "17",
+      "R16",
+      "44 CC",
+      "R6",
+      "21",
+      "3×Ø12",
+      "44"
+    ],
+    "dimension_provenance": {
+      "explicitly_supplied": [
+        "65",
+        "41",
+        "12",
+        "48",
+        "R17",
+        "6",
+        "17",
+        "R16",
+        "44 CC",
+        "R6",
+        "21",
+        "3×Ø12",
+        "44"
+      ],
+      "geometrically_derived": [
+        "Extents and coordinates derived from constructive operations where stated; profile arc centers derived from listed endpoints/midpoints."
+      ],
+      "assumed_for_educational_reconstruction": "Plate width 76 gives 44 mm slot centre spacing; height 58; top corners R16; extension centred at X38; 3 base hole centers assumed.",
+      "unresolved": [
+        "Photographic perspective and omitted dimensions prevent exact reference certification. Unspecified transitions/positions are educational approximations."
+      ]
+    },
+    "operations": [
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          76,
+          65,
+          17
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "profile",
+        "plane": "XY",
+        "offset": 0,
+        "length": 6,
+        "path": [
+          [
+            21,
+            0
+          ],
+          [
+            55,
+            0
+          ],
+          [
+            55,
+            -48
+          ],
+          {
+            "arc_mid": [
+              38,
+              -65
+            ],
+            "end": [
+              21,
+              -48
+            ]
+          }
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "profile",
+        "plane": "XZ",
+        "offset": 0,
+        "length": 12,
+        "path": [
+          [
+            0,
+            17
+          ],
+          [
+            76,
+            17
+          ],
+          [
+            76,
+            42
+          ],
+          {
+            "arc_mid": [
+              71.31370849898477,
+              53.31370849898476
+            ],
+            "end": [
+              60,
+              58
+            ]
+          },
+          [
+            16,
+            58
+          ],
+          {
+            "arc_mid": [
+              4.686291501015241,
+              53.31370849898476
+            ],
+            "end": [
+              0,
+              42
+            ]
+          }
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "profile",
+        "plane": "XZ",
+        "offset": 0,
+        "length": 12,
+        "path": [
+          [
+            16,
+            31
+          ],
+          [
+            60,
+            31
+          ],
+          {
+            "arc_mid": [
+              66,
+              37
+            ],
+            "end": [
+              60,
+              43
+            ]
+          },
+          [
+            16,
+            43
+          ],
+          {
+            "arc_mid": [
+              10,
+              37
+            ],
+            "end": [
+              16,
+              31
+            ]
+          }
+        ],
+        "operation": "cut",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "obround slot",
+        "slot": {
+          "centers": [
+            [
+              16,
+              37
+            ],
+            [
+              60,
+              37
+            ]
+          ],
+          "radius": 6,
+          "axis": "Y"
+        }
+      },
+      {
+        "kind": "profile",
+        "plane": "XZ",
+        "offset": 53,
+        "length": 12,
+        "path": [
+          [
+            0,
+            17
+          ],
+          [
+            76,
+            17
+          ],
+          [
+            76,
+            42
+          ],
+          {
+            "arc_mid": [
+              71.31370849898477,
+              53.31370849898476
+            ],
+            "end": [
+              60,
+              58
+            ]
+          },
+          [
+            16,
+            58
+          ],
+          {
+            "arc_mid": [
+              4.686291501015241,
+              53.31370849898476
+            ],
+            "end": [
+              0,
+              42
+            ]
+          }
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "profile",
+        "plane": "XZ",
+        "offset": 53,
+        "length": 12,
+        "path": [
+          [
+            16,
+            31
+          ],
+          [
+            60,
+            31
+          ],
+          {
+            "arc_mid": [
+              66,
+              37
+            ],
+            "end": [
+              60,
+              43
+            ]
+          },
+          [
+            16,
+            43
+          ],
+          {
+            "arc_mid": [
+              10,
+              37
+            ],
+            "end": [
+              16,
+              31
+            ]
+          }
+        ],
+        "operation": "cut",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "obround slot",
+        "slot": {
+          "centers": [
+            [
+              16,
+              37
+            ],
+            [
+              60,
+              37
+            ]
+          ],
+          "radius": 6,
+          "axis": "Y"
+        }
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          38,
+          -48,
+          0
+        ],
+        "radius": 6,
+        "length": 6,
+        "axis": "Z",
+        "operation": "cut",
+        "effective_depth": 6,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          20,
+          32,
+          0
+        ],
+        "radius": 6,
+        "length": 17,
+        "axis": "Z",
+        "operation": "cut",
+        "effective_depth": 17,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          56,
+          32,
+          0
+        ],
+        "radius": 6,
+        "length": 17,
+        "axis": "Z",
+        "operation": "cut",
+        "effective_depth": 17,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      }
+    ],
+    "feature_probes": [
+      {
+        "name": "front slot",
+        "point": [
+          38,
+          6,
+          37
+        ],
+        "material": false
+      },
+      {
+        "name": "rear slot",
+        "point": [
+          38,
+          59,
+          37
+        ],
+        "material": false
+      },
+      {
+        "name": "slot end wall",
+        "point": [
+          7,
+          6,
+          37
+        ],
+        "material": true
+      },
+      {
+        "name": "front mount",
+        "point": [
+          38,
+          -48,
+          3
+        ],
+        "material": false
+      },
+      {
+        "name": "base mount A",
+        "point": [
+          20,
+          32,
+          8
+        ],
+        "material": false
+      },
+      {
+        "name": "base mount B",
+        "point": [
+          56,
+          32,
+          8
+        ],
+        "material": false
+      },
+      {
+        "name": "open guide gap",
+        "point": [
+          38,
+          32,
+          37
+        ],
+        "material": false
+      }
+    ],
+    "source_photo_name": "20.02.06",
+    "volume_derivation": "76*65*17 + (34*48+pi*17^2/2)*6 +2*((76*41-2*(16^2-pi*16^2/4))*12-(44*12+pi*6^2)*12) -pi*6^2*40"
+  },
+  "RV-ISO-05": {
+    "name": "Vice jaw",
+    "figure": "ISO_5",
+    "photo": 5,
+    "units": "mm",
+    "coordinate_system": "Right-handed global X,Y,Z; Z up; positive extrusion along omitted coordinate; default F as mapped below",
+    "dimensions": [
+      92,
+      100,
+      70
+    ],
+    "volume": 341357.37467283185,
+    "volume_provenance": "independent analytical formula for reconstructed solid (see volume derivations)",
+    "construction": "Study curved jaw surface, blind bore, front recess and rear ledge; Width 92 inferred from chain; curved jaw profile radius inferred from three points; blind bore depth 15; omitted small R5 blend and unspecified ramp detail. Concave/rounded jaw profile uses an assumed tangent R30 quarter circle.",
+    "category": "RVCE — Isometric to Orthographic",
+    "difficulty": "Advanced",
+    "objective": "Study curved jaw surface, blind bore, front recess and rear ledge",
+    "reconstruction_status": "proportional educational reconstruction",
+    "front": "+X",
+    "required_views": [
+      "Front",
+      "Top",
+      "Right",
+      "Left"
+    ],
+    "observer_mapping": "F mapped to +X by constructed axes; T = +Z; L/R relative to F. Arrow interpretation educational, not independently surveyed.",
+    "explicit_annotations": [
+      "100",
+      "38",
+      "30",
+      "15",
+      "40",
+      "R15",
+      "Ø12 hole 15 deep",
+      "R5",
+      "22",
+      "24",
+      "24",
+      "22",
+      "16",
+      "38",
+      "24",
+      "6",
+      "9",
+      "R unspecified"
+    ],
+    "dimension_provenance": {
+      "explicitly_supplied": [
+        "100",
+        "38",
+        "30",
+        "15",
+        "40",
+        "R15",
+        "Ø12 hole 15 deep",
+        "R5",
+        "22",
+        "24",
+        "24",
+        "22",
+        "16",
+        "38",
+        "24",
+        "6",
+        "9",
+        "R unspecified"
+      ],
+      "geometrically_derived": [
+        "Extents and coordinates derived from constructive operations where stated; profile arc centers derived from listed endpoints/midpoints."
+      ],
+      "assumed_for_educational_reconstruction": "Width 92 inferred from chain; curved jaw profile radius inferred from three points; blind bore depth 15; omitted small R5 blend and unspecified ramp detail. Assumed R30 tangent quarter profile removes a near-tangent duplicate silhouette ambiguity.",
+      "unresolved": [
+        "Photographic perspective and omitted dimensions prevent exact reference certification. Unspecified transitions/positions are educational approximations."
+      ]
+    },
+    "operations": [
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          92,
+          100,
+          6
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          0,
+          6
+        ],
+        "size": [
+          92,
+          38,
+          24
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          22,
+          0,
+          0
+        ],
+        "size": [
+          48,
+          16,
+          15
+        ],
+        "operation": "cut",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "profile",
+        "plane": "YZ",
+        "offset": 0,
+        "length": 92,
+        "path": [
+          [
+            38,
+            6
+          ],
+          [
+            76,
+            6
+          ],
+          [
+            76,
+            70
+          ],
+          [
+            68,
+            70
+          ],
+          {
+            "arc_mid": [
+              46.78679656440357,
+              61.21320343559643
+            ],
+            "end": [
+              38,
+              40
+            ]
+          }
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "profile",
+        "plane": "XZ",
+        "offset": 0,
+        "length": 16,
+        "path": [
+          [
+            31,
+            30
+          ],
+          [
+            61,
+            30
+          ],
+          [
+            61,
+            38
+          ],
+          {
+            "arc_mid": [
+              46.0,
+              53
+            ],
+            "end": [
+              31,
+              38
+            ]
+          }
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          46,
+          0,
+          38
+        ],
+        "radius": 6,
+        "length": 15,
+        "axis": "Y",
+        "operation": "cut",
+        "effective_depth": 15,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      }
+    ],
+    "feature_probes": [
+      {
+        "name": "blind hole",
+        "point": [
+          46,
+          7,
+          38
+        ],
+        "material": false
+      },
+      {
+        "name": "blind bottom",
+        "point": [
+          46,
+          15.5,
+          38
+        ],
+        "material": true
+      },
+      {
+        "name": "front notch",
+        "point": [
+          46,
+          8,
+          5
+        ],
+        "material": false
+      },
+      {
+        "name": "jaw wall",
+        "point": [
+          46,
+          70,
+          55
+        ],
+        "material": true
+      },
+      {
+        "name": "rear ledge",
+        "point": [
+          46,
+          90,
+          3
+        ],
+        "material": true
+      }
+    ],
+    "source_photo_name": "20.02.06",
+    "volume_derivation": "92*100*6 + 92*38*24 - 48*16*15 + (38*34 + 8*30 + pi*30^2/4)*92 + (30*8 + pi*15^2/2)*16 - pi*6^2*15",
+    "thumbnail_direction": [
+      1,
+      -1,
+      0.85
+    ]
+  },
+  "RV-ISO-06": {
+    "name": "Bearing support",
+    "figure": "ISO_6",
+    "photo": 6,
+    "units": "mm",
+    "coordinate_system": "Right-handed global X,Y,Z; Z up; positive extrusion along omitted coordinate; default F as mapped below",
+    "dimensions": [
+      60,
+      54,
+      142
+    ],
+    "volume": 135537.34493427083,
+    "volume_provenance": "independent analytical formula for reconstructed solid (see volume derivations)",
+    "construction": "Inspect a wall mounting plate, shelf, flanged lip and five bores; Rounded back plate and front lip; shelf at Z94; forward lip top 132; four wall holes (15/45,20/127); omitted R8 internal blends; actual wall offset and lip depth assumed.",
+    "category": "RVCE — Isometric to Orthographic",
+    "difficulty": "Advanced",
+    "objective": "Inspect a wall mounting plate, shelf, flanged lip and five bores",
+    "reconstruction_status": "proportional educational reconstruction",
+    "front": "-Y",
+    "required_views": [
+      "Front",
+      "Top",
+      "Right",
+      "Left"
+    ],
+    "observer_mapping": "F mapped to -Y by constructed axes; T = +Z; L/R relative to F. Arrow interpretation educational, not independently surveyed.",
+    "explicit_annotations": [
+      "142",
+      "100",
+      "60",
+      "30",
+      "15",
+      "12",
+      "42",
+      "25",
+      "6",
+      "R12",
+      "R8",
+      "4 holes Ø10",
+      "Ø12",
+      "20"
+    ],
+    "dimension_provenance": {
+      "explicitly_supplied": [
+        "142",
+        "100",
+        "60",
+        "30",
+        "15",
+        "12",
+        "42",
+        "25",
+        "6",
+        "R12",
+        "R8",
+        "4 holes Ø10",
+        "Ø12",
+        "20"
+      ],
+      "geometrically_derived": [
+        "Extents and coordinates derived from constructive operations where stated; profile arc centers derived from listed endpoints/midpoints."
+      ],
+      "assumed_for_educational_reconstruction": "Rounded back plate and front lip; shelf at Z94; forward lip top 132; four wall holes (15/45,20/127); omitted R8 internal blends; actual wall offset and lip depth assumed.",
+      "unresolved": [
+        "Photographic perspective and omitted dimensions prevent exact reference certification. Unspecified transitions/positions are educational approximations."
+      ]
+    },
+    "operations": [
+      {
+        "kind": "profile",
+        "plane": "XZ",
+        "offset": 42,
+        "length": 12,
+        "path": [
+          [
+            12,
+            0
+          ],
+          [
+            48,
+            0
+          ],
+          {
+            "arc_mid": [
+              56.48528137423857,
+              3.5147186257614305
+            ],
+            "end": [
+              60,
+              12
+            ]
+          },
+          [
+            60,
+            130
+          ],
+          {
+            "arc_mid": [
+              56.48528137423857,
+              138.48528137423858
+            ],
+            "end": [
+              48,
+              142
+            ]
+          },
+          [
+            12,
+            142
+          ],
+          {
+            "arc_mid": [
+              3.5147186257614305,
+              138.48528137423858
+            ],
+            "end": [
+              0,
+              130
+            ]
+          },
+          [
+            0,
+            12
+          ],
+          {
+            "arc_mid": [
+              3.5147186257614305,
+              3.5147186257614305
+            ],
+            "end": [
+              12,
+              0
+            ]
+          }
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          0,
+          94
+        ],
+        "size": [
+          60,
+          42,
+          6
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "profile",
+        "plane": "XZ",
+        "offset": 0,
+        "length": 6,
+        "path": [
+          [
+            0,
+            100
+          ],
+          [
+            60,
+            100
+          ],
+          [
+            60,
+            120
+          ],
+          {
+            "arc_mid": [
+              56.48528137423857,
+              128.48528137423858
+            ],
+            "end": [
+              48,
+              132
+            ]
+          },
+          [
+            12,
+            132
+          ],
+          {
+            "arc_mid": [
+              3.5147186257614305,
+              128.48528137423858
+            ],
+            "end": [
+              0,
+              120
+            ]
+          }
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          0,
+          100
+        ],
+        "size": [
+          60,
+          42,
+          6
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          15,
+          42,
+          20
+        ],
+        "radius": 5,
+        "length": 12,
+        "axis": "Y",
+        "operation": "cut",
+        "effective_depth": 12,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          45,
+          42,
+          20
+        ],
+        "radius": 5,
+        "length": 12,
+        "axis": "Y",
+        "operation": "cut",
+        "effective_depth": 12,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          15,
+          42,
+          127
+        ],
+        "radius": 5,
+        "length": 12,
+        "axis": "Y",
+        "operation": "cut",
+        "effective_depth": 12,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          45,
+          42,
+          127
+        ],
+        "radius": 5,
+        "length": 12,
+        "axis": "Y",
+        "operation": "cut",
+        "effective_depth": 12,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          30,
+          0,
+          120
+        ],
+        "radius": 6,
+        "length": 6,
+        "axis": "Y",
+        "operation": "cut",
+        "effective_depth": 6,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      }
+    ],
+    "feature_probes": [
+      {
+        "name": "back lower hole",
+        "point": [
+          15,
+          48,
+          20
+        ],
+        "material": false
+      },
+      {
+        "name": "back plate",
+        "point": [
+          30,
+          48,
+          70
+        ],
+        "material": true
+      },
+      {
+        "name": "front hole",
+        "point": [
+          30,
+          3,
+          120
+        ],
+        "material": false
+      },
+      {
+        "name": "shelf",
+        "point": [
+          30,
+          20,
+          98
+        ],
+        "material": true
+      },
+      {
+        "name": "open bearing channel",
+        "point": [
+          30,
+          20,
+          125
+        ],
+        "material": false
+      }
+    ],
+    "source_photo_name": "20.02.14",
+    "volume_derivation": "(60*142-4*(12^2-pi*12^2/4))*12 +60*42*12 +(60*26-2*(12^2-pi*12^2/4))*6 -4*pi*5^2*12 -pi*6^2*6"
+  },
+  "RV-ISO-07": {
+    "name": "Shaft support",
+    "figure": "ISO_7",
+    "photo": 6,
+    "units": "mm",
+    "coordinate_system": "Right-handed global X,Y,Z; Z up; positive extrusion along omitted coordinate; default F as mapped below",
+    "dimensions": [
+      130,
+      70,
+      68
+    ],
+    "volume": 212753.27086728165,
+    "volume_provenance": "independent analytical formula for reconstructed solid (see volume derivations)",
+    "construction": "Identify three perpendicular bore axes, rounded upright and transverse shaft sleeve; Tube transverse to long base, projects 10 each side; supporting web width36; R5 fillet omitted; exact web contour inferred.",
+    "category": "RVCE — Isometric to Orthographic",
+    "difficulty": "Advanced",
+    "objective": "Identify three perpendicular bore axes, rounded upright and transverse shaft sleeve",
+    "reconstruction_status": "proportional educational reconstruction",
+    "front": "-Y",
+    "required_views": [
+      "Front",
+      "Top",
+      "Right",
+      "Left"
+    ],
+    "observer_mapping": "F mapped to -Y by constructed axes; T = +Z; L/R relative to F. Arrow interpretation educational, not independently surveyed.",
+    "explicit_annotations": [
+      "50",
+      "70",
+      "60",
+      "18",
+      "R25",
+      "Ø22 (three)",
+      "40",
+      "50",
+      "Ø36",
+      "70 tube length",
+      "10 (two)",
+      "R5"
+    ],
+    "dimension_provenance": {
+      "explicitly_supplied": [
+        "50",
+        "70",
+        "60",
+        "18",
+        "R25",
+        "Ø22 (three)",
+        "40",
+        "50",
+        "Ø36",
+        "70 tube length",
+        "10 (two)",
+        "R5"
+      ],
+      "geometrically_derived": [
+        "Extents and coordinates derived from constructive operations where stated; profile arc centers derived from listed endpoints/midpoints."
+      ],
+      "assumed_for_educational_reconstruction": "Tube transverse to long base, projects 10 each side; supporting web width36; R5 fillet omitted; exact web contour inferred.",
+      "unresolved": [
+        "Photographic perspective and omitted dimensions prevent exact reference certification. Unspecified transitions/positions are educational approximations."
+      ]
+    },
+    "operations": [
+      {
+        "kind": "profile",
+        "plane": "XY",
+        "offset": 0,
+        "length": 18,
+        "path": [
+          [
+            0,
+            0
+          ],
+          [
+            105,
+            0
+          ],
+          {
+            "arc_mid": [
+              130,
+              25
+            ],
+            "end": [
+              105,
+              50
+            ]
+          },
+          [
+            0,
+            50
+          ]
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "profile",
+        "plane": "YZ",
+        "offset": 0,
+        "length": 18,
+        "path": [
+          [
+            0,
+            18
+          ],
+          [
+            50,
+            18
+          ],
+          [
+            50,
+            40
+          ],
+          {
+            "arc_mid": [
+              25.0,
+              65
+            ],
+            "end": [
+              0,
+              40
+            ]
+          }
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          52,
+          0,
+          18
+        ],
+        "size": [
+          36,
+          50,
+          32
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          70,
+          -10,
+          50
+        ],
+        "radius": 18,
+        "length": 70,
+        "axis": "Y",
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          0,
+          25,
+          40
+        ],
+        "radius": 11,
+        "length": 18,
+        "axis": "X",
+        "operation": "cut",
+        "effective_depth": 18,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          70,
+          -10,
+          50
+        ],
+        "radius": 11,
+        "length": 70,
+        "axis": "Y",
+        "operation": "cut",
+        "effective_depth": 70,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          105,
+          25,
+          0
+        ],
+        "radius": 11,
+        "length": 18,
+        "axis": "Z",
+        "operation": "cut",
+        "effective_depth": 18,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      }
+    ],
+    "feature_probes": [
+      {
+        "name": "left bore",
+        "point": [
+          9,
+          25,
+          40
+        ],
+        "material": false
+      },
+      {
+        "name": "sleeve bore",
+        "point": [
+          70,
+          25,
+          50
+        ],
+        "material": false
+      },
+      {
+        "name": "sleeve material",
+        "point": [
+          70,
+          25,
+          65
+        ],
+        "material": true
+      },
+      {
+        "name": "sleeve support",
+        "point": [
+          70,
+          25,
+          30
+        ],
+        "material": true
+      },
+      {
+        "name": "base hole",
+        "point": [
+          105,
+          25,
+          9
+        ],
+        "material": false
+      },
+      {
+        "name": "rounded base",
+        "point": [
+          125,
+          25,
+          9
+        ],
+        "material": true
+      }
+    ],
+    "source_photo_name": "20.02.14",
+    "volume_derivation": "(105*50+pi*25^2/2)*18 +(50*22+pi*25^2/2)*18 +36*50*32 +pi*18^2*70 -pi*18^2*50/2 -pi*11^2*(18+70+18)"
+  },
+  "RV-ISO-08": {
+    "name": "Switch lever",
+    "figure": "ISO_8",
+    "photo": 7,
+    "units": "mm",
+    "coordinate_system": "Right-handed global X,Y,Z; Z up; positive extrusion along omitted coordinate; default F as mapped below",
+    "dimensions": [
+      120,
+      60,
+      60
+    ],
+    "volume": null,
+    "volume_provenance": "not independently derived; measured CAD volume only",
+    "construction": "Observe lever obround slot, semicircular relief, large boss bore and two top holes; Ring axis Y and tab width20; arm thickness20; slot centres X15,35; notch radius10 at X65; top holes blind 10 assumed to avoid intersecting bore.",
+    "category": "RVCE — Isometric to Orthographic",
+    "difficulty": "Advanced",
+    "objective": "Observe lever obround slot, semicircular relief, large boss bore and two top holes",
+    "reconstruction_status": "proportional educational reconstruction",
+    "front": "-Y",
+    "required_views": [
+      "Front",
+      "Top",
+      "Right",
+      "Left"
+    ],
+    "observer_mapping": "F mapped to -Y by constructed axes; T = +Z; L/R relative to F. Arrow interpretation educational, not independently surveyed.",
+    "explicit_annotations": [
+      "Ø50",
+      "Ø30",
+      "R15",
+      "R8",
+      "R10",
+      "20",
+      "40",
+      "15",
+      "20",
+      "35",
+      "2×Ø10",
+      "15",
+      "15"
+    ],
+    "dimension_provenance": {
+      "explicitly_supplied": [
+        "Ø50",
+        "Ø30",
+        "R15",
+        "R8",
+        "R10",
+        "20",
+        "40",
+        "15",
+        "20",
+        "35",
+        "2×Ø10",
+        "15",
+        "15"
+      ],
+      "geometrically_derived": [
+        "Extents and coordinates derived from constructive operations where stated; profile arc centers derived from listed endpoints/midpoints."
+      ],
+      "assumed_for_educational_reconstruction": "Ring axis Y and tab width20; arm thickness20; slot centres X15,35; notch radius10 at X65; top holes blind 10 assumed to avoid intersecting bore. Arm and relief flush with near ring face.",
+      "unresolved": [
+        "Photographic perspective and omitted dimensions prevent exact reference certification. Unspecified transitions/positions are educational approximations."
+      ]
+    },
+    "operations": [
+      {
+        "kind": "cylinder",
+        "origin": [
+          95,
+          0,
+          25
+        ],
+        "radius": 25,
+        "length": 60,
+        "axis": "Y",
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          85,
+          0,
+          42
+        ],
+        "size": [
+          20,
+          60,
+          18
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "profile",
+        "plane": "XZ",
+        "offset": 0,
+        "length": 20,
+        "path": [
+          [
+            15,
+            10
+          ],
+          [
+            90,
+            10
+          ],
+          [
+            90,
+            40
+          ],
+          [
+            15,
+            40
+          ],
+          {
+            "arc_mid": [
+              0,
+              25
+            ],
+            "end": [
+              15,
+              10
+            ]
+          }
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          95,
+          0,
+          25
+        ],
+        "radius": 15,
+        "length": 60,
+        "axis": "Y",
+        "operation": "cut",
+        "effective_depth": 60,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      },
+      {
+        "kind": "profile",
+        "plane": "XZ",
+        "offset": 0,
+        "length": 20,
+        "path": [
+          [
+            15,
+            17
+          ],
+          [
+            35,
+            17
+          ],
+          {
+            "arc_mid": [
+              43,
+              25
+            ],
+            "end": [
+              35,
+              33
+            ]
+          },
+          [
+            15,
+            33
+          ],
+          {
+            "arc_mid": [
+              7,
+              25
+            ],
+            "end": [
+              15,
+              17
+            ]
+          }
+        ],
+        "operation": "cut",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "obround slot",
+        "slot": {
+          "centers": [
+            [
+              15,
+              25
+            ],
+            [
+              35,
+              25
+            ]
+          ],
+          "radius": 8,
+          "axis": "Y"
+        }
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          65,
+          0,
+          10
+        ],
+        "radius": 10,
+        "length": 20,
+        "axis": "Y",
+        "operation": "cut",
+        "effective_depth": 20,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "open circular relief"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          95,
+          15,
+          50
+        ],
+        "radius": 5,
+        "length": 10,
+        "axis": "Z",
+        "operation": "cut",
+        "effective_depth": 10,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          95,
+          45,
+          50
+        ],
+        "radius": 5,
+        "length": 10,
+        "axis": "Z",
+        "operation": "cut",
+        "effective_depth": 10,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      }
+    ],
+    "feature_probes": [
+      {
+        "name": "main ring bore",
+        "point": [
+          95,
+          30,
+          25
+        ],
+        "material": false
+      },
+      {
+        "name": "main ring wall",
+        "point": [
+          115,
+          30,
+          25
+        ],
+        "material": true
+      },
+      {
+        "name": "obround slot",
+        "point": [
+          25,
+          10,
+          25
+        ],
+        "material": false
+      },
+      {
+        "name": "arm wall",
+        "point": [
+          25,
+          10,
+          36
+        ],
+        "material": true
+      },
+      {
+        "name": "relief notch",
+        "point": [
+          65,
+          10,
+          15
+        ],
+        "material": false
+      },
+      {
+        "name": "top hole A",
+        "point": [
+          95,
+          15,
+          55
+        ],
+        "material": false
+      },
+      {
+        "name": "top hole B",
+        "point": [
+          95,
+          45,
+          55
+        ],
+        "material": false
+      }
+    ],
+    "source_photo_name": "20.02.18",
+    "volume_derivation": "Selected-feature and extent checks; independent net volume unresolved because overlapping curved or sloped regions require separate integration.",
+    "thumbnail_direction": [
+      -1,
+      -1,
+      0.85
+    ]
+  },
+  "RV-ORTH-01A": {
+    "name": "Three-level stepped solid",
+    "figure": "ORTH_1a",
+    "photo": 8,
+    "units": "mm",
+    "coordinate_system": "Right-handed global X,Y,Z; Z up; positive extrusion along omitted coordinate; default F as mapped below",
+    "dimensions": [
+      750,
+      900,
+      450
+    ],
+    "volume": 247500000,
+    "volume_provenance": "independent analytical formula for reconstructed solid",
+    "construction": "Reconstruct staircase depths from FV/TV; Interpret rear 400 as full height, near half in three levels; dimensions retained, auto fit reduces drawing.",
+    "category": "RVCE — Orthographic to Isometric",
+    "difficulty": "Intermediate",
+    "objective": "Reconstruct staircase depths from FV/TV",
+    "reconstruction_status": "proportional educational reconstruction",
+    "front": "-Y",
+    "required_views": [
+      "Front",
+      "Top",
+      "Right",
+      "Left"
+    ],
+    "observer_mapping": "F mapped to -Y by constructed axes; T = +Z; L/R relative to F. Arrow interpretation educational, not independently surveyed.",
+    "explicit_annotations": [
+      "250+250+250",
+      "900",
+      "500",
+      "300",
+      "150",
+      "150"
+    ],
+    "dimension_provenance": {
+      "explicitly_supplied": [
+        "250+250+250",
+        "900",
+        "500",
+        "300",
+        "150",
+        "150"
+      ],
+      "geometrically_derived": [
+        "Extents and coordinates derived from constructive operations where stated; profile arc centers derived from listed endpoints/midpoints."
+      ],
+      "assumed_for_educational_reconstruction": "Interpret rear 400 as full height, near half in three levels; dimensions retained, auto fit reduces drawing.",
+      "unresolved": [
+        "Photographic perspective and omitted dimensions prevent exact reference certification. Unspecified transitions/positions are educational approximations."
+      ]
+    },
+    "operations": [
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          750,
+          900,
+          150
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          0,
+          150
+        ],
+        "size": [
+          500,
+          500,
+          150
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          0,
+          300
+        ],
+        "size": [
+          250,
+          500,
+          150
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          500,
+          150
+        ],
+        "size": [
+          750,
+          400,
+          300
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      }
+    ],
+    "feature_probes": [
+      {
+        "name": "first level",
+        "point": [
+          125,
+          250,
+          425
+        ],
+        "material": true
+      },
+      {
+        "name": "second level",
+        "point": [
+          375,
+          250,
+          275
+        ],
+        "material": true
+      },
+      {
+        "name": "third level",
+        "point": [
+          625,
+          250,
+          125
+        ],
+        "material": true
+      },
+      {
+        "name": "upper void",
+        "point": [
+          625,
+          250,
+          300
+        ],
+        "material": false
+      },
+      {
+        "name": "rear high platform",
+        "point": [
+          625,
+          700,
+          425
+        ],
+        "material": true
+      }
+    ],
+    "source_photo_name": "20.02.23",
+    "volume_derivation": "750*900*150+500*500*150+250*500*150+750*400*300"
+  },
+  "RV-ORTH-01B": {
+    "name": "Asymmetric stepped block",
+    "figure": "ORTH_1b",
+    "photo": 8,
+    "units": "mm",
+    "coordinate_system": "Right-handed global X,Y,Z; Z up; positive extrusion along omitted coordinate; default F as mapped below",
+    "dimensions": [
+      100,
+      60,
+      60
+    ],
+    "volume": 184500,
+    "volume_provenance": "independent analytical formula for reconstructed solid",
+    "construction": "Use footprint and stepped height; Interpret upper-left 40×30 footprint at rear, lower L footprint.",
+    "category": "RVCE — Orthographic to Isometric",
+    "difficulty": "Intermediate",
+    "objective": "Use footprint and stepped height",
+    "reconstruction_status": "proportional educational reconstruction",
+    "front": "-Y",
+    "required_views": [
+      "Front",
+      "Top",
+      "Right",
+      "Left"
+    ],
+    "observer_mapping": "F mapped to -Y by constructed axes; T = +Z; L/R relative to F. Arrow interpretation educational, not independently surveyed.",
+    "explicit_annotations": [
+      "100",
+      "60",
+      "65",
+      "40",
+      "30",
+      "30",
+      "30"
+    ],
+    "dimension_provenance": {
+      "explicitly_supplied": [
+        "100",
+        "60",
+        "65",
+        "40",
+        "30",
+        "30",
+        "30"
+      ],
+      "geometrically_derived": [
+        "Extents and coordinates derived from constructive operations where stated; profile arc centers derived from listed endpoints/midpoints."
+      ],
+      "assumed_for_educational_reconstruction": "Interpret upper-left 40×30 footprint at rear, lower L footprint.",
+      "unresolved": [
+        "Photographic perspective and omitted dimensions prevent exact reference certification. Unspecified transitions/positions are educational approximations."
+      ]
+    },
+    "operations": [
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          100,
+          60,
+          30
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          65,
+          0,
+          0
+        ],
+        "size": [
+          35,
+          30,
+          30
+        ],
+        "operation": "cut",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          30,
+          30
+        ],
+        "size": [
+          40,
+          30,
+          30
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      }
+    ],
+    "feature_probes": [
+      {
+        "name": "lower leg",
+        "point": [
+          30,
+          15,
+          15
+        ],
+        "material": true
+      },
+      {
+        "name": "base notch",
+        "point": [
+          85,
+          15,
+          15
+        ],
+        "material": false
+      },
+      {
+        "name": "raised step",
+        "point": [
+          20,
+          45,
+          45
+        ],
+        "material": true
+      },
+      {
+        "name": "above low base",
+        "point": [
+          80,
+          45,
+          45
+        ],
+        "material": false
+      }
+    ],
+    "source_photo_name": "20.02.23",
+    "volume_derivation": "(100*60-35*30)*30+40*30*30"
+  },
+  "RV-ORTH-01C": {
+    "name": "Inclined and recessed solid",
+    "figure": "ORTH_1c",
+    "photo": 8,
+    "units": "mm",
+    "coordinate_system": "Right-handed global X,Y,Z; Z up; positive extrusion along omitted coordinate; default F as mapped below",
+    "dimensions": [
+      120,
+      80,
+      80
+    ],
+    "volume": 436000.0,
+    "volume_provenance": "independent analytical formula for reconstructed solid",
+    "construction": "Infer inclined end faces and top channel; Symmetric slopes chosen, top width60; side recess spans Y27..52; ambiguous first 60 annotation interpreted as top width, no claim of exact source.",
+    "category": "RVCE — Orthographic to Isometric",
+    "difficulty": "Intermediate",
+    "objective": "Infer inclined end faces and top channel",
+    "reconstruction_status": "proportional educational reconstruction",
+    "front": "-Y",
+    "required_views": [
+      "Front",
+      "Top",
+      "Right",
+      "Left"
+    ],
+    "observer_mapping": "F mapped to -Y by constructed axes; T = +Z; L/R relative to F. Arrow interpretation educational, not independently surveyed.",
+    "explicit_annotations": [
+      "120",
+      "80",
+      "20",
+      "20",
+      "40",
+      "60 (upper flat width)",
+      "60 (handwritten side span)",
+      "18",
+      "25",
+      "10"
+    ],
+    "dimension_provenance": {
+      "explicitly_supplied": [
+        "120",
+        "80",
+        "20",
+        "20",
+        "40",
+        "60 (upper flat width)",
+        "60 (handwritten side span)",
+        "18",
+        "25",
+        "10"
+      ],
+      "geometrically_derived": [
+        "Extents and coordinates derived from constructive operations where stated; profile arc centers derived from listed endpoints/midpoints."
+      ],
+      "assumed_for_educational_reconstruction": "Symmetric slopes chosen, top width60; side recess spans Y27..52; ambiguous first 60 annotation interpreted as top width, no claim of exact source.",
+      "unresolved": [
+        "Photographic perspective and omitted dimensions prevent exact reference certification. Unspecified transitions/positions are educational approximations."
+      ]
+    },
+    "operations": [
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          120,
+          80,
+          20
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "profile",
+        "plane": "XZ",
+        "offset": 10,
+        "length": 60,
+        "path": [
+          [
+            0,
+            20
+          ],
+          [
+            120,
+            20
+          ],
+          [
+            90,
+            80
+          ],
+          [
+            30,
+            80
+          ]
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          27,
+          40
+        ],
+        "size": [
+          120,
+          25,
+          40
+        ],
+        "operation": "cut",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      }
+    ],
+    "feature_probes": [
+      {
+        "name": "sloped web",
+        "point": [
+          60,
+          18,
+          70
+        ],
+        "material": true
+      },
+      {
+        "name": "top channel",
+        "point": [
+          60,
+          40,
+          70
+        ],
+        "material": false
+      },
+      {
+        "name": "under channel",
+        "point": [
+          60,
+          40,
+          30
+        ],
+        "material": true
+      },
+      {
+        "name": "sloping clearance",
+        "point": [
+          8,
+          18,
+          70
+        ],
+        "material": false
+      }
+    ],
+    "source_photo_name": "20.02.23",
+    "volume_derivation": "120*80*20+(120+60)*60*60/2-(100+60)*40*25/2"
+  },
+  "RV-ORTH-01D": {
+    "name": "Centrally recessed block",
+    "figure": "ORTH_1d",
+    "photo": 8,
+    "units": "mm",
+    "coordinate_system": "Right-handed global X,Y,Z; Z up; positive extrusion along omitted coordinate; default F as mapped below",
+    "dimensions": [
+      100,
+      30,
+      80
+    ],
+    "volume": 176200,
+    "volume_provenance": "independent analytical formula for reconstructed solid",
+    "construction": "Relate vertical slot and side depth to hidden boundaries; Central 16-wide vertical channel assumed 10 deep; stepped lower/upper side outline inferred.",
+    "category": "RVCE — Orthographic to Isometric",
+    "difficulty": "Intermediate",
+    "objective": "Relate vertical slot and side depth to hidden boundaries",
+    "reconstruction_status": "proportional educational reconstruction",
+    "front": "-Y",
+    "required_views": [
+      "Front",
+      "Top",
+      "Right",
+      "Left"
+    ],
+    "observer_mapping": "F mapped to -Y by constructed axes; T = +Z; L/R relative to F. Arrow interpretation educational, not independently surveyed.",
+    "explicit_annotations": [
+      "100",
+      "80",
+      "42",
+      "16",
+      "20",
+      "40",
+      "30",
+      "10",
+      "15",
+      "10",
+      "25"
+    ],
+    "dimension_provenance": {
+      "explicitly_supplied": [
+        "100",
+        "80",
+        "42",
+        "16",
+        "20",
+        "40",
+        "30",
+        "10",
+        "15",
+        "10",
+        "25"
+      ],
+      "geometrically_derived": [
+        "Extents and coordinates derived from constructive operations where stated; profile arc centers derived from listed endpoints/midpoints."
+      ],
+      "assumed_for_educational_reconstruction": "Central 16-wide vertical channel assumed 10 deep; stepped lower/upper side outline inferred.",
+      "unresolved": [
+        "Photographic perspective and omitted dimensions prevent exact reference certification. Unspecified transitions/positions are educational approximations."
+      ]
+    },
+    "operations": [
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          100,
+          30,
+          10
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          0,
+          10
+        ],
+        "size": [
+          100,
+          20,
+          15
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          10,
+          25
+        ],
+        "size": [
+          100,
+          20,
+          55
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          42,
+          10,
+          25
+        ],
+        "size": [
+          16,
+          10,
+          55
+        ],
+        "operation": "cut",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          0,
+          25
+        ],
+        "size": [
+          100,
+          10,
+          15
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      }
+    ],
+    "feature_probes": [
+      {
+        "name": "central recess",
+        "point": [
+          50,
+          15,
+          65
+        ],
+        "material": false
+      },
+      {
+        "name": "rear wall",
+        "point": [
+          50,
+          25,
+          65
+        ],
+        "material": true
+      },
+      {
+        "name": "left solid",
+        "point": [
+          20,
+          15,
+          65
+        ],
+        "material": true
+      },
+      {
+        "name": "side step void",
+        "point": [
+          20,
+          5,
+          65
+        ],
+        "material": false
+      }
+    ],
+    "source_photo_name": "20.02.23",
+    "volume_derivation": "100*30*10+100*20*15+100*20*55-16*10*55+100*10*15"
+  },
+  "RV-ORTH-02": {
+    "name": "Mechanical support",
+    "figure": "ORTH_2",
+    "photo": 9,
+    "units": "mm",
+    "coordinate_system": "Right-handed global X,Y,Z; Z up; positive extrusion along omitted coordinate; default F as mapped below",
+    "dimensions": [
+      55,
+      50,
+      55
+    ],
+    "volume": 50500.0,
+    "volume_provenance": "independent analytical formula for reconstructed solid",
+    "construction": "Reconstruct single lug with transverse bore and undercut; Upright thickness15 and base width55; underside recess across entire depth; rounded upper side.",
+    "category": "RVCE — Orthographic to Isometric",
+    "difficulty": "Intermediate",
+    "objective": "Reconstruct single lug with transverse bore and undercut",
+    "reconstruction_status": "proportional educational reconstruction",
+    "front": "-Y",
+    "required_views": [
+      "Front",
+      "Top",
+      "Right",
+      "Left"
+    ],
+    "observer_mapping": "F mapped to -Y by constructed axes; T = +Z; L/R relative to F. Arrow interpretation educational, not independently surveyed.",
+    "explicit_annotations": [
+      "20+15+20",
+      "35",
+      "10",
+      "5",
+      "10",
+      "40",
+      "15",
+      "35",
+      "R20",
+      "Ø20"
+    ],
+    "dimension_provenance": {
+      "explicitly_supplied": [
+        "20+15+20",
+        "35",
+        "10",
+        "5",
+        "10",
+        "40",
+        "15",
+        "35",
+        "R20",
+        "Ø20"
+      ],
+      "geometrically_derived": [
+        "Extents and coordinates derived from constructive operations where stated; profile arc centers derived from listed endpoints/midpoints."
+      ],
+      "assumed_for_educational_reconstruction": "Upright thickness15 and base width55; underside recess across entire depth; rounded upper side.",
+      "unresolved": [
+        "Photographic perspective and omitted dimensions prevent exact reference certification. Unspecified transitions/positions are educational approximations."
+      ]
+    },
+    "operations": [
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          55,
+          50,
+          15
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          10,
+          0,
+          0
+        ],
+        "size": [
+          35,
+          50,
+          5
+        ],
+        "operation": "cut",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "profile",
+        "plane": "YZ",
+        "offset": 20,
+        "length": 15,
+        "path": [
+          [
+            10,
+            15
+          ],
+          [
+            50,
+            15
+          ],
+          [
+            50,
+            35
+          ],
+          {
+            "arc_mid": [
+              44.14213562373095,
+              49.14213562373095
+            ],
+            "end": [
+              30,
+              55
+            ]
+          },
+          [
+            10,
+            55
+          ]
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          20,
+          30,
+          35
+        ],
+        "radius": 10,
+        "length": 15,
+        "axis": "X",
+        "operation": "cut",
+        "effective_depth": 15,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      }
+    ],
+    "feature_probes": [
+      {
+        "name": "hole",
+        "point": [
+          27.5,
+          30,
+          35
+        ],
+        "material": false
+      },
+      {
+        "name": "lug",
+        "point": [
+          27.5,
+          20,
+          48
+        ],
+        "material": true
+      },
+      {
+        "name": "base notch",
+        "point": [
+          27.5,
+          25,
+          2
+        ],
+        "material": false
+      },
+      {
+        "name": "base above notch",
+        "point": [
+          27.5,
+          25,
+          10
+        ],
+        "material": true
+      }
+    ],
+    "source_photo_name": "20.02.28",
+    "volume_derivation": "55*50*15-35*50*5+(40*20+20*20+pi*20^2/4)*15-pi*10^2*15"
+  },
+  "RV-ORTH-03": {
+    "name": "Cast iron support",
+    "figure": "ORTH_3",
+    "photo": 9,
+    "units": "mm",
+    "coordinate_system": "Right-handed global X,Y,Z; Z up; positive extrusion along omitted coordinate; default F as mapped below",
+    "dimensions": [
+      80,
+      60,
+      55
+    ],
+    "volume": 61924.77796076938,
+    "volume_provenance": "independent analytical formula for reconstructed solid (see volume derivations)",
+    "construction": "Infer two perpendicular bores from top and left-side views; Two perpendicular rounded lugs; base thickness15; upright height55 and depth55 interpreted from views.",
+    "category": "RVCE — Orthographic to Isometric",
+    "difficulty": "Intermediate",
+    "objective": "Infer two perpendicular bores from top and left-side views",
+    "reconstruction_status": "proportional educational reconstruction",
+    "front": "-Y",
+    "required_views": [
+      "Front",
+      "Top",
+      "Right",
+      "Left"
+    ],
+    "observer_mapping": "F mapped to -Y by constructed axes; T = +Z; L/R relative to F. Arrow interpretation educational, not independently surveyed.",
+    "explicit_annotations": [
+      "80",
+      "20",
+      "20",
+      "R20",
+      "R10",
+      "15",
+      "35",
+      "15",
+      "R20",
+      "R10"
+    ],
+    "dimension_provenance": {
+      "explicitly_supplied": [
+        "80",
+        "20",
+        "20",
+        "R20",
+        "R10",
+        "15",
+        "35",
+        "15",
+        "R20",
+        "R10"
+      ],
+      "geometrically_derived": [
+        "Extents and coordinates derived from constructive operations where stated; profile arc centers derived from listed endpoints/midpoints."
+      ],
+      "assumed_for_educational_reconstruction": "Two perpendicular rounded lugs; base thickness15; upright height55 and depth55 interpreted from views.",
+      "unresolved": [
+        "Photographic perspective and omitted dimensions prevent exact reference certification. Unspecified transitions/positions are educational approximations."
+      ]
+    },
+    "operations": [
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          80,
+          20,
+          15
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "profile",
+        "plane": "XY",
+        "offset": 0,
+        "length": 15,
+        "path": [
+          [
+            0,
+            20
+          ],
+          [
+            40,
+            20
+          ],
+          [
+            40,
+            40
+          ],
+          {
+            "arc_mid": [
+              20,
+              60
+            ],
+            "end": [
+              0,
+              40
+            ]
+          }
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "profile",
+        "plane": "YZ",
+        "offset": 65,
+        "length": 15,
+        "path": [
+          [
+            0,
+            15
+          ],
+          [
+            55,
+            15
+          ],
+          [
+            55,
+            35
+          ],
+          {
+            "arc_mid": [
+              35,
+              55
+            ],
+            "end": [
+              15,
+              35
+            ]
+          },
+          [
+            0,
+            35
+          ]
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          20,
+          40,
+          0
+        ],
+        "radius": 10,
+        "length": 15,
+        "axis": "Z",
+        "operation": "cut",
+        "effective_depth": 15,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          65,
+          35,
+          35
+        ],
+        "radius": 10,
+        "length": 15,
+        "axis": "X",
+        "operation": "cut",
+        "effective_depth": 15,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      }
+    ],
+    "feature_probes": [
+      {
+        "name": "horizontal bore",
+        "point": [
+          20,
+          40,
+          7.5
+        ],
+        "material": false
+      },
+      {
+        "name": "vertical lug bore",
+        "point": [
+          72.5,
+          35,
+          35
+        ],
+        "material": false
+      },
+      {
+        "name": "rounded base lug",
+        "point": [
+          20,
+          55,
+          7.5
+        ],
+        "material": true
+      },
+      {
+        "name": "upright",
+        "point": [
+          72.5,
+          35,
+          50
+        ],
+        "material": true
+      },
+      {
+        "name": "open middle",
+        "point": [
+          50,
+          40,
+          20
+        ],
+        "material": false
+      }
+    ],
+    "source_photo_name": "20.02.28",
+    "volume_derivation": "80*20*15+(40*20+pi*20^2/2)*15+(55*20+pi*20^2/2)*15-2*pi*10^2*15"
+  },
+  "RV-ORTH-04": {
+    "name": "Table frame",
+    "figure": "ORTH_4",
+    "photo": 10,
+    "units": "mm",
+    "coordinate_system": "Right-handed global X,Y,Z; Z up; positive extrusion along omitted coordinate; default F as mapped below",
+    "dimensions": [
+      800,
+      600,
+      650
+    ],
+    "volume": 41000000,
+    "volume_provenance": "independent analytical formula for reconstructed solid",
+    "construction": "Read large-scale frame elevations and use automatic reduction; Assume 650 total height, 50×50 legs and rails, one central lower brace. Fused single-solid educational envelope; real furniture may be assembled from parts.",
+    "category": "RVCE — Orthographic to Isometric",
+    "difficulty": "Intermediate",
+    "objective": "Read large-scale frame elevations and use automatic reduction",
+    "reconstruction_status": "proportional educational reconstruction",
+    "front": "-Y",
+    "required_views": [
+      "Front",
+      "Top",
+      "Right",
+      "Left"
+    ],
+    "observer_mapping": "F mapped to -Y by constructed axes; T = +Z; L/R relative to F. Arrow interpretation educational, not independently surveyed.",
+    "explicit_annotations": [
+      "800",
+      "600",
+      "600 clear",
+      "400 clear",
+      "50 square",
+      "50 top",
+      "50 rail",
+      "100 upper",
+      "400",
+      "100 bottom"
+    ],
+    "dimension_provenance": {
+      "explicitly_supplied": [
+        "800",
+        "600",
+        "600 clear",
+        "400 clear",
+        "50 square",
+        "50 top",
+        "50 rail",
+        "100 upper",
+        "400",
+        "100 bottom"
+      ],
+      "geometrically_derived": [
+        "Extents and coordinates derived from constructive operations where stated; profile arc centers derived from listed endpoints/midpoints."
+      ],
+      "assumed_for_educational_reconstruction": "Assume 650 total height, 50×50 legs and rails, one central lower brace. Fused single-solid educational envelope; real furniture may be assembled from parts.",
+      "unresolved": [
+        "Photographic perspective and omitted dimensions prevent exact reference certification. Unspecified transitions/positions are educational approximations."
+      ]
+    },
+    "operations": [
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          0,
+          600
+        ],
+        "size": [
+          800,
+          600,
+          50
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          50,
+          50,
+          0
+        ],
+        "size": [
+          50,
+          50,
+          600
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          50,
+          500,
+          0
+        ],
+        "size": [
+          50,
+          50,
+          600
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          700,
+          50,
+          0
+        ],
+        "size": [
+          50,
+          50,
+          600
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          700,
+          500,
+          0
+        ],
+        "size": [
+          50,
+          50,
+          600
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          100,
+          50,
+          100
+        ],
+        "size": [
+          600,
+          50,
+          50
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          100,
+          500,
+          100
+        ],
+        "size": [
+          600,
+          50,
+          50
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          50,
+          100,
+          100
+        ],
+        "size": [
+          50,
+          400,
+          50
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          700,
+          100,
+          100
+        ],
+        "size": [
+          50,
+          400,
+          50
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          100,
+          50,
+          550
+        ],
+        "size": [
+          600,
+          50,
+          50
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          100,
+          500,
+          550
+        ],
+        "size": [
+          600,
+          50,
+          50
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          50,
+          100,
+          550
+        ],
+        "size": [
+          50,
+          400,
+          50
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          700,
+          100,
+          550
+        ],
+        "size": [
+          50,
+          400,
+          50
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          375,
+          100,
+          100
+        ],
+        "size": [
+          50,
+          400,
+          50
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      }
+    ],
+    "feature_probes": [
+      {
+        "name": "table top",
+        "point": [
+          400,
+          300,
+          625
+        ],
+        "material": true
+      },
+      {
+        "name": "leg",
+        "point": [
+          75,
+          75,
+          300
+        ],
+        "material": true
+      },
+      {
+        "name": "bottom brace",
+        "point": [
+          400,
+          300,
+          125
+        ],
+        "material": true
+      },
+      {
+        "name": "open volume",
+        "point": [
+          400,
+          300,
+          300
+        ],
+        "material": false
+      }
+    ],
+    "source_photo_name": "20.02.34",
+    "volume_derivation": "800*600*50+4*50*50*600+2*(2*600*50*50+2*400*50*50)+50*400*50"
+  },
+  "RV-ORTH-05": {
+    "name": "Symmetrical cubic frame",
+    "figure": "ORTH_5",
+    "photo": 11,
+    "units": "mm",
+    "coordinate_system": "Right-handed global X,Y,Z; Z up; positive extrusion along omitted coordinate; default F as mapped below",
+    "dimensions": [
+      60,
+      60,
+      60
+    ],
+    "volume": 56000,
+    "volume_provenance": "independent analytical formula for reconstructed solid",
+    "construction": "Explore equal orthographic silhouettes along three axes; Interpret equal projections as a cube edge frame with three mutually orthogonal 40×40 through-openings.",
+    "category": "RVCE — Orthographic to Isometric",
+    "difficulty": "Intermediate",
+    "objective": "Explore equal orthographic silhouettes along three axes",
+    "reconstruction_status": "dimensionally specified educational reconstruction",
+    "front": "-Y",
+    "required_views": [
+      "Front",
+      "Top",
+      "Right",
+      "Left"
+    ],
+    "observer_mapping": "F mapped to -Y by constructed axes; T = +Z; L/R relative to F. Arrow interpretation educational, not independently surveyed.",
+    "explicit_annotations": [
+      "60",
+      "10",
+      "40",
+      "10",
+      "identical X/Y/Z views"
+    ],
+    "dimension_provenance": {
+      "explicitly_supplied": [
+        "60",
+        "10",
+        "40",
+        "10",
+        "identical X/Y/Z views"
+      ],
+      "geometrically_derived": [
+        "Extents and coordinates derived from constructive operations where stated; profile arc centers derived from listed endpoints/midpoints."
+      ],
+      "assumed_for_educational_reconstruction": "Interpret equal projections as a cube edge frame with three mutually orthogonal 40×40 through-openings.",
+      "unresolved": []
+    },
+    "operations": [
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          60,
+          60,
+          60
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          10,
+          10
+        ],
+        "size": [
+          60,
+          40,
+          40
+        ],
+        "operation": "cut",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          10,
+          0,
+          10
+        ],
+        "size": [
+          40,
+          60,
+          40
+        ],
+        "operation": "cut",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          10,
+          10,
+          0
+        ],
+        "size": [
+          40,
+          40,
+          60
+        ],
+        "operation": "cut",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      }
+    ],
+    "feature_probes": [
+      {
+        "name": "corner beam",
+        "point": [
+          5,
+          5,
+          30
+        ],
+        "material": true
+      },
+      {
+        "name": "orthogonal aperture x",
+        "point": [
+          5,
+          30,
+          30
+        ],
+        "material": false
+      },
+      {
+        "name": "orthogonal aperture y",
+        "point": [
+          30,
+          5,
+          30
+        ],
+        "material": false
+      },
+      {
+        "name": "orthogonal aperture z",
+        "point": [
+          30,
+          30,
+          5
+        ],
+        "material": false
+      },
+      {
+        "name": "central void",
+        "point": [
+          30,
+          30,
+          30
+        ],
+        "material": false
+      }
+    ],
+    "source_photo_name": "20.02.38",
+    "volume_derivation": "60^3-3*60*40^2+2*40^3"
+  },
+  "RV-EX-01": {
+    "name": "Cylindrical mounting bracket with rib",
+    "figure": "Introductory mounting-bracket example",
+    "photo": 1,
+    "units": "mm",
+    "coordinate_system": "Right-handed global X,Y,Z; Z up; positive extrusion along omitted coordinate; default F as mapped below",
+    "dimensions": [
+      185,
+      178,
+      119
+    ],
+    "volume": null,
+    "volume_provenance": "not independently derived; measured CAD volume only",
+    "construction": "Relate an upright cylindrical boss, two pads, transverse bosses and reinforcing rib; Main bore axis Z; top lateral bore axis X; irregular base footprint and ear positions approximate; 130 lug spacing, central tower X128; base thickness14 and pad5. Rectangular transition connects horizontal boss to upright tube to avoid non-analytic intersecting-cylinder seams.",
+    "category": "RVCE — Learning Examples",
+    "difficulty": "Advanced",
+    "objective": "Relate an upright cylindrical boss, two pads, transverse bosses and reinforcing rib",
+    "reconstruction_status": "proportional educational reconstruction",
+    "front": "-Y",
+    "required_views": [
+      "Front",
+      "Top",
+      "Right",
+      "Left"
+    ],
+    "observer_mapping": "F mapped to -Y by constructed axes; T = +Z; L/R relative to F. Arrow interpretation educational, not independently surveyed.",
+    "explicit_annotations": [
+      "89",
+      "130",
+      "R24",
+      "R12.5",
+      "R14",
+      "Ø48",
+      "119",
+      "19",
+      "75",
+      "12",
+      "56",
+      "128",
+      "R24",
+      "R18",
+      "R9",
+      "R45",
+      "R35",
+      "R18"
+    ],
+    "dimension_provenance": {
+      "explicitly_supplied": [
+        "89",
+        "130",
+        "R24",
+        "R12.5",
+        "R14",
+        "Ø48",
+        "119",
+        "19",
+        "75",
+        "12",
+        "56",
+        "128",
+        "R24",
+        "R18",
+        "R9",
+        "R45",
+        "R35",
+        "R18"
+      ],
+      "geometrically_derived": [
+        "Extents and coordinates derived from constructive operations where stated; profile arc centers derived from listed endpoints/midpoints."
+      ],
+      "assumed_for_educational_reconstruction": "Main bore axis Z; top lateral bore axis X; irregular base footprint and ear positions approximate; 130 lug spacing, central tower X128; base thickness14 and pad5. Rectangular transition web added behind transverse circular boss (approximate visible appearance, avoids unsupported intersecting cylinder HLR). Rib terminates in short landing inside tower instead of a tangent-only joint.",
+      "unresolved": [
+        "Photographic perspective and omitted dimensions prevent exact reference certification. Unspecified transitions/positions are educational approximations."
+      ]
+    },
+    "operations": [
+      {
+        "kind": "profile",
+        "plane": "XY",
+        "offset": 0,
+        "length": 14,
+        "path": [
+          [
+            0,
+            51
+          ],
+          [
+            56,
+            51
+          ],
+          [
+            128,
+            0
+          ],
+          [
+            150,
+            0
+          ],
+          {
+            "arc_mid": [
+              174,
+              24
+            ],
+            "end": [
+              150,
+              48
+            ]
+          },
+          [
+            162,
+            48
+          ],
+          [
+            162,
+            130
+          ],
+          [
+            150,
+            130
+          ],
+          {
+            "arc_mid": [
+              174,
+              154
+            ],
+            "end": [
+              150,
+              178
+            ]
+          },
+          [
+            128,
+            178
+          ],
+          [
+            56,
+            126
+          ],
+          [
+            0,
+            126
+          ]
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "profile",
+        "plane": "XZ",
+        "offset": 51,
+        "length": 75,
+        "path": [
+          [
+            0,
+            14
+          ],
+          [
+            56,
+            14
+          ],
+          [
+            56,
+            28
+          ],
+          {
+            "arc_mid": [
+              28.0,
+              56
+            ],
+            "end": [
+              0,
+              28
+            ]
+          }
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          128,
+          89,
+          14
+        ],
+        "radius": 35,
+        "length": 105,
+        "axis": "Z",
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "profile",
+        "plane": "XZ",
+        "offset": 83,
+        "length": 12,
+        "path": [
+          [
+            56,
+            14
+          ],
+          [
+            100,
+            14
+          ],
+          [
+            100,
+            92
+          ],
+          [
+            90,
+            92
+          ],
+          [
+            56,
+            28
+          ]
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          148,
+          65,
+          65
+        ],
+        "size": [
+          17,
+          48,
+          48
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          165,
+          89,
+          89
+        ],
+        "radius": 24,
+        "length": 20,
+        "axis": "X",
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          128,
+          89,
+          14
+        ],
+        "radius": 18,
+        "length": 105,
+        "axis": "Z",
+        "operation": "cut",
+        "effective_depth": 105,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          148,
+          89,
+          89
+        ],
+        "radius": 12.5,
+        "length": 37,
+        "axis": "X",
+        "operation": "cut",
+        "effective_depth": 37,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          28,
+          51,
+          28
+        ],
+        "radius": 14,
+        "length": 75,
+        "axis": "Y",
+        "operation": "cut",
+        "effective_depth": 75,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          150,
+          24,
+          14
+        ],
+        "radius": 18,
+        "length": 5,
+        "axis": "Z",
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          150,
+          24,
+          0
+        ],
+        "radius": 9,
+        "length": 19,
+        "axis": "Z",
+        "operation": "cut",
+        "effective_depth": 19,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          150,
+          154,
+          14
+        ],
+        "radius": 18,
+        "length": 5,
+        "axis": "Z",
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "cylinder",
+        "origin": [
+          150,
+          154,
+          0
+        ],
+        "radius": 9,
+        "length": 19,
+        "axis": "Z",
+        "operation": "cut",
+        "effective_depth": 19,
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)",
+        "feature_type": "cylindrical bore"
+      }
+    ],
+    "feature_probes": [
+      {
+        "name": "tower bore",
+        "point": [
+          128,
+          89,
+          70
+        ],
+        "material": false
+      },
+      {
+        "name": "tower wall",
+        "point": [
+          128,
+          116,
+          70
+        ],
+        "material": true
+      },
+      {
+        "name": "transverse bore",
+        "point": [
+          175,
+          89,
+          89
+        ],
+        "material": false
+      },
+      {
+        "name": "transverse boss",
+        "point": [
+          175,
+          108,
+          89
+        ],
+        "material": true
+      },
+      {
+        "name": "front lug bore",
+        "point": [
+          28,
+          89,
+          28
+        ],
+        "material": false
+      },
+      {
+        "name": "pad A",
+        "point": [
+          150,
+          24,
+          8
+        ],
+        "material": false
+      },
+      {
+        "name": "pad B",
+        "point": [
+          150,
+          154,
+          8
+        ],
+        "material": false
+      },
+      {
+        "name": "rib",
+        "point": [
+          85,
+          89,
+          35
+        ],
+        "material": true
+      }
+    ],
+    "source_photo_name": "20.01.41",
+    "volume_derivation": "Selected-feature and extent checks; independent net volume unresolved because overlapping curved or sloped regions require separate integration."
+  },
+  "RV-EX-02": {
+    "name": "Alphabet-labelled ramp solid",
+    "figure": "6.5 upper",
+    "photo": 2,
+    "units": "mm",
+    "coordinate_system": "Right-handed global X,Y,Z; Z up; positive extrusion along omitted coordinate; default F as mapped below",
+    "dimensions": [
+      90,
+      70,
+      60
+    ],
+    "volume": 281812.5,
+    "volume_provenance": "independent analytical formula for reconstructed solid",
+    "construction": "Identify corresponding labelled planar surfaces; Undimensioned; choose 90×70×60, T-shaped high face with left and right ramps and front base strip.",
+    "category": "RVCE — Learning Examples",
+    "difficulty": "Intermediate",
+    "objective": "Identify corresponding labelled planar surfaces",
+    "reconstruction_status": "proportional educational reconstruction",
+    "front": "-Y",
+    "required_views": [
+      "Front",
+      "Top",
+      "Right",
+      "Left"
+    ],
+    "observer_mapping": "F mapped to -Y by constructed axes; T = +Z; L/R relative to F. Arrow interpretation educational, not independently surveyed.",
+    "explicit_annotations": [],
+    "dimension_provenance": {
+      "explicitly_supplied": [],
+      "geometrically_derived": [
+        "Extents and coordinates derived from constructive operations where stated; profile arc centers derived from listed endpoints/midpoints."
+      ],
+      "assumed_for_educational_reconstruction": "Undimensioned; choose 90×70×60, T-shaped high face with left and right ramps and front base strip.",
+      "unresolved": [
+        "Photographic perspective and omitted dimensions prevent exact reference certification. Unspecified transitions/positions are educational approximations."
+      ]
+    },
+    "operations": [
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          90,
+          70,
+          10
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          35,
+          0,
+          10
+        ],
+        "size": [
+          25,
+          45,
+          50
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          45,
+          10
+        ],
+        "size": [
+          90,
+          25,
+          50
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "profile",
+        "plane": "YZ",
+        "offset": 0,
+        "length": 35,
+        "path": [
+          [
+            0,
+            10
+          ],
+          [
+            45,
+            10
+          ],
+          [
+            45,
+            45
+          ]
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "profile",
+        "plane": "YZ",
+        "offset": 60,
+        "length": 30,
+        "path": [
+          [
+            15,
+            10
+          ],
+          [
+            45,
+            10
+          ],
+          [
+            45,
+            60
+          ]
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      }
+    ],
+    "feature_probes": [
+      {
+        "name": "central web",
+        "point": [
+          45,
+          15,
+          50
+        ],
+        "material": true
+      },
+      {
+        "name": "front right low strip",
+        "point": [
+          75,
+          5,
+          5
+        ],
+        "material": true
+      },
+      {
+        "name": "space above low strip",
+        "point": [
+          75,
+          5,
+          30
+        ],
+        "material": false
+      },
+      {
+        "name": "back high strip",
+        "point": [
+          75,
+          55,
+          50
+        ],
+        "material": true
+      },
+      {
+        "name": "left inclined face volume",
+        "point": [
+          15,
+          20,
+          20
+        ],
+        "material": true
+      }
+    ],
+    "source_photo_name": "20.01.50",
+    "volume_derivation": "90*70*10+25*45*50+90*25*50+35*45*35/2+30*30*50/2"
+  },
+  "RV-EX-03": {
+    "name": "Alphabet-labelled stepped solid",
+    "figure": "6.5 lower",
+    "photo": 2,
+    "units": "mm",
+    "coordinate_system": "Right-handed global X,Y,Z; Z up; positive extrusion along omitted coordinate; default F as mapped below",
+    "dimensions": [
+      90,
+      60,
+      55
+    ],
+    "volume": 122750,
+    "volume_provenance": "independent analytical formula for reconstructed solid",
+    "construction": "Identify stepped faces and notched base; Undimensioned; choose L-footprint, highest left-rear tier, second central rear tier, lower front-left tier.",
+    "category": "RVCE — Learning Examples",
+    "difficulty": "Intermediate",
+    "objective": "Identify stepped faces and notched base",
+    "reconstruction_status": "proportional educational reconstruction",
+    "front": "-Y",
+    "required_views": [
+      "Front",
+      "Top",
+      "Right",
+      "Left"
+    ],
+    "observer_mapping": "F mapped to -Y by constructed axes; T = +Z; L/R relative to F. Arrow interpretation educational, not independently surveyed.",
+    "explicit_annotations": [],
+    "dimension_provenance": {
+      "explicitly_supplied": [],
+      "geometrically_derived": [
+        "Extents and coordinates derived from constructive operations where stated; profile arc centers derived from listed endpoints/midpoints."
+      ],
+      "assumed_for_educational_reconstruction": "Undimensioned; choose L-footprint, highest left-rear tier, second central rear tier, lower front-left tier.",
+      "unresolved": [
+        "Photographic perspective and omitted dimensions prevent exact reference certification. Unspecified transitions/positions are educational approximations."
+      ]
+    },
+    "operations": [
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          90,
+          60,
+          10
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          65,
+          0,
+          0
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "operation": "cut",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          0,
+          10
+        ],
+        "size": [
+          20,
+          25,
+          15
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          25,
+          10
+        ],
+        "size": [
+          20,
+          35,
+          45
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          20,
+          30,
+          10
+        ],
+        "size": [
+          40,
+          30,
+          30
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      }
+    ],
+    "feature_probes": [
+      {
+        "name": "highest tier",
+        "point": [
+          10,
+          45,
+          50
+        ],
+        "material": true
+      },
+      {
+        "name": "middle tier",
+        "point": [
+          40,
+          45,
+          35
+        ],
+        "material": true
+      },
+      {
+        "name": "front lower tier",
+        "point": [
+          10,
+          10,
+          20
+        ],
+        "material": true
+      },
+      {
+        "name": "base notch",
+        "point": [
+          80,
+          10,
+          5
+        ],
+        "material": false
+      },
+      {
+        "name": "remaining base",
+        "point": [
+          80,
+          45,
+          5
+        ],
+        "material": true
+      }
+    ],
+    "source_photo_name": "20.01.50",
+    "volume_derivation": "(90*60-25*25)*10+20*25*15+20*35*45+40*30*30"
+  },
+  "RV-EX-04": {
+    "name": "Inclined solid with cut-outs",
+    "figure": "6.6 upper",
+    "photo": 3,
+    "units": "mm",
+    "coordinate_system": "Right-handed global X,Y,Z; Z up; positive extrusion along omitted coordinate; default F as mapped below",
+    "dimensions": [
+      75,
+      60,
+      45
+    ],
+    "volume": null,
+    "volume_provenance": "not independently derived; measured CAD volume only",
+    "construction": "Recognize inclined plane, raised flat pad and two open notches; Interpret raised pad as union above ramp; top notch at back edge, side notch through height.",
+    "category": "RVCE — Learning Examples",
+    "difficulty": "Intermediate",
+    "objective": "Recognize inclined plane, raised flat pad and two open notches",
+    "reconstruction_status": "proportional educational reconstruction",
+    "front": "+Y",
+    "required_views": [
+      "Front",
+      "Top",
+      "Right",
+      "Left"
+    ],
+    "observer_mapping": "F mapped to +Y, looking toward the open side notch; T=+Z; L relative to F. Educational reference interpretation.",
+    "explicit_annotations": [
+      "24",
+      "27",
+      "24",
+      "10",
+      "15",
+      "45",
+      "60",
+      "24",
+      "12",
+      "24",
+      "8",
+      "23",
+      "24",
+      "15",
+      "8",
+      "10"
+    ],
+    "dimension_provenance": {
+      "explicitly_supplied": [
+        "24",
+        "27",
+        "24",
+        "10",
+        "15",
+        "45",
+        "60",
+        "24",
+        "12",
+        "24",
+        "8",
+        "23",
+        "24",
+        "15",
+        "8",
+        "10"
+      ],
+      "geometrically_derived": [
+        "Extents and coordinates derived from constructive operations where stated; profile arc centers derived from listed endpoints/midpoints."
+      ],
+      "assumed_for_educational_reconstruction": "Interpret raised pad as union above ramp; top notch at back edge, side notch through height.",
+      "unresolved": [
+        "Photographic perspective and omitted dimensions prevent exact reference certification. Unspecified transitions/positions are educational approximations."
+      ]
+    },
+    "operations": [
+      {
+        "kind": "profile",
+        "plane": "XZ",
+        "offset": 0,
+        "length": 60,
+        "path": [
+          [
+            0,
+            0
+          ],
+          [
+            75,
+            0
+          ],
+          [
+            75,
+            45
+          ],
+          [
+            0,
+            10
+          ]
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          24,
+          52,
+          0
+        ],
+        "size": [
+          27,
+          8,
+          45
+        ],
+        "operation": "cut",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          67,
+          24,
+          37
+        ],
+        "size": [
+          8,
+          12,
+          8
+        ],
+        "operation": "cut",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          10,
+          23,
+          10
+        ],
+        "size": [
+          24,
+          24,
+          15
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      }
+    ],
+    "feature_probes": [
+      {
+        "name": "side notch",
+        "point": [
+          35,
+          56,
+          10
+        ],
+        "material": false
+      },
+      {
+        "name": "rear top notch",
+        "point": [
+          71,
+          30,
+          42
+        ],
+        "material": false
+      },
+      {
+        "name": "pad",
+        "point": [
+          15,
+          30,
+          23
+        ],
+        "material": true
+      },
+      {
+        "name": "inclined rear material",
+        "point": [
+          65,
+          10,
+          30
+        ],
+        "material": true
+      }
+    ],
+    "source_photo_name": "20.01.56",
+    "volume_derivation": "Selected-feature and extent checks; independent net volume unresolved because overlapping curved or sloped regions require separate integration."
+  },
+  "RV-EX-05": {
+    "name": "Recessed stepped solid",
+    "figure": "6.6 lower",
+    "photo": 3,
+    "units": "mm",
+    "coordinate_system": "Right-handed global X,Y,Z; Z up; positive extrusion along omitted coordinate; default F as mapped below",
+    "dimensions": [
+      100,
+      64,
+      75
+    ],
+    "volume": 265812,
+    "volume_provenance": "independent analytical formula for reconstructed solid",
+    "construction": "Reconstruct two feet, tall recessed wall and underside opening; Tall wall rear depth38; front feet 32 wide; central blind front-open recess 46×19×38; full-width underside clearance depth9.",
+    "category": "RVCE — Learning Examples",
+    "difficulty": "Intermediate",
+    "objective": "Reconstruct two feet, tall recessed wall and underside opening",
+    "reconstruction_status": "proportional educational reconstruction",
+    "front": "-Y",
+    "required_views": [
+      "Front",
+      "Top",
+      "Right",
+      "Left"
+    ],
+    "observer_mapping": "F mapped to -Y by constructed axes; T = +Z; L/R relative to F. Arrow interpretation educational, not independently surveyed.",
+    "explicit_annotations": [
+      "100",
+      "64",
+      "75",
+      "25",
+      "32",
+      "32",
+      "12",
+      "40",
+      "9",
+      "38",
+      "19",
+      "30",
+      "24",
+      "38"
+    ],
+    "dimension_provenance": {
+      "explicitly_supplied": [
+        "100",
+        "64",
+        "75",
+        "25",
+        "32",
+        "32",
+        "12",
+        "40",
+        "9",
+        "38",
+        "19",
+        "30",
+        "24",
+        "38"
+      ],
+      "geometrically_derived": [
+        "Extents and coordinates derived from constructive operations where stated; profile arc centers derived from listed endpoints/midpoints."
+      ],
+      "assumed_for_educational_reconstruction": "Tall wall rear depth38; front feet 32 wide; central blind front-open recess 46×19×38; full-width underside clearance depth9.",
+      "unresolved": [
+        "Photographic perspective and omitted dimensions prevent exact reference certification. Unspecified transitions/positions are educational approximations."
+      ]
+    },
+    "operations": [
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          100,
+          64,
+          9
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          12,
+          0
+        ],
+        "size": [
+          100,
+          40,
+          9
+        ],
+        "operation": "cut",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          26,
+          9
+        ],
+        "size": [
+          100,
+          38,
+          66
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          30,
+          26,
+          37
+        ],
+        "size": [
+          46,
+          19,
+          38
+        ],
+        "operation": "cut",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          0,
+          0,
+          9
+        ],
+        "size": [
+          32,
+          26,
+          16
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      },
+      {
+        "kind": "box",
+        "origin": [
+          68,
+          0,
+          9
+        ],
+        "size": [
+          32,
+          26,
+          16
+        ],
+        "operation": "add",
+        "provenance": "educational construction; see explicit_annotations and assumptions (not exact source metrology)"
+      }
+    ],
+    "feature_probes": [
+      {
+        "name": "left foot",
+        "point": [
+          15,
+          8,
+          20
+        ],
+        "material": true
+      },
+      {
+        "name": "right foot",
+        "point": [
+          85,
+          8,
+          20
+        ],
+        "material": true
+      },
+      {
+        "name": "central gap",
+        "point": [
+          50,
+          8,
+          20
+        ],
+        "material": false
+      },
+      {
+        "name": "rear wall behind pocket",
+        "point": [
+          50,
+          55,
+          60
+        ],
+        "material": true
+      },
+      {
+        "name": "front-open pocket",
+        "point": [
+          50,
+          35,
+          60
+        ],
+        "material": false
+      },
+      {
+        "name": "underside opening",
+        "point": [
+          15,
+          35,
+          4
+        ],
+        "material": false
+      }
+    ],
+    "source_photo_name": "20.01.56",
+    "volume_derivation": "100*64*9-100*40*9+100*38*66-46*19*38+2*32*26*16"
+  }
+}

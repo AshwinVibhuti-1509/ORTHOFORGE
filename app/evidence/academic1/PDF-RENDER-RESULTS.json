@@ -1,0 +1,170 @@
+{
+  "RV-ISO-01": {
+    "pixel_size": [
+      1170,
+      827
+    ],
+    "renderer": "pdftoppm",
+    "rendered": true
+  },
+  "RV-ISO-02": {
+    "pixel_size": [
+      1170,
+      827
+    ],
+    "renderer": "pdftoppm",
+    "rendered": true
+  },
+  "RV-ISO-03": {
+    "pixel_size": [
+      1170,
+      827
+    ],
+    "renderer": "pdftoppm",
+    "rendered": true
+  },
+  "RV-ISO-04": {
+    "pixel_size": [
+      1170,
+      827
+    ],
+    "renderer": "pdftoppm",
+    "rendered": true
+  },
+  "RV-ISO-05": {
+    "pixel_size": [
+      1170,
+      827
+    ],
+    "renderer": "pdftoppm",
+    "rendered": true
+  },
+  "RV-ISO-06": {
+    "pixel_size": [
+      1170,
+      827
+    ],
+    "renderer": "pdftoppm",
+    "rendered": true
+  },
+  "RV-ISO-07": {
+    "pixel_size": [
+      1170,
+      827
+    ],
+    "renderer": "pdftoppm",
+    "rendered": true
+  },
+  "RV-ISO-08": {
+    "pixel_size": [
+      1170,
+      827
+    ],
+    "renderer": "pdftoppm",
+    "rendered": true
+  },
+  "RV-ORTH-01A": {
+    "pixel_size": [
+      1170,
+      827
+    ],
+    "renderer": "pdftoppm",
+    "rendered": true
+  },
+  "RV-ORTH-01B": {
+    "pixel_size": [
+      1170,
+      827
+    ],
+    "renderer": "pdftoppm",
+    "rendered": true
+  },
+  "RV-ORTH-01C": {
+    "pixel_size": [
+      1170,
+      827
+    ],
+    "renderer": "pdftoppm",
+    "rendered": true
+  },
+  "RV-ORTH-01D": {
+    "pixel_size": [
+      1170,
+      827
+    ],
+    "renderer": "pdftoppm",
+    "rendered": true
+  },
+  "RV-ORTH-02": {
+    "pixel_size": [
+      1170,
+      827
+    ],
+    "renderer": "pdftoppm",
+    "rendered": true
+  },
+  "RV-ORTH-03": {
+    "pixel_size": [
+      1170,
+      827
+    ],
+    "renderer": "pdftoppm",
+    "rendered": true
+  },
+  "RV-ORTH-04": {
+    "pixel_size": [
+      1170,
+      827
+    ],
+    "renderer": "pdftoppm",
+    "rendered": true
+  },
+  "RV-ORTH-05": {
+    "pixel_size": [
+      1170,
+      827
+    ],
+    "renderer": "pdftoppm",
+    "rendered": true
+  },
+  "RV-EX-01": {
+    "pixel_size": [
+      1170,
+      827
+    ],
+    "renderer": "pdftoppm",
+    "rendered": true
+  },
+  "RV-EX-02": {
+    "pixel_size": [
+      1170,
+      827
+    ],
+    "renderer": "pdftoppm",
+    "rendered": true
+  },
+  "RV-EX-03": {
+    "pixel_size": [
+      1170,
+      827
+    ],
+    "renderer": "pdftoppm",
+    "rendered": true
+  },
+  "RV-EX-04": {
+    "pixel_size": [
+      1170,
+      827
+    ],
+    "renderer": "pdftoppm",
+    "rendered": true
+  },
+  "RV-EX-05": {
+    "pixel_size": [
+      1170,
+      827
+    ],
+    "renderer": "pdftoppm",
+    "rendered": true
+  }
+}

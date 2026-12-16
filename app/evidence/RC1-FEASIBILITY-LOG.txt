@@ -1,0 +1,17 @@
+OF-S01 PASS: STEP / HLR / analytical oracle / SVG readback / PDF structure
+OF-S02 PASS: STEP / HLR / analytical oracle / SVG readback / PDF structure
+OF-S03 PASS: STEP / HLR / analytical oracle / SVG readback / PDF structure
+OF-S04 PASS: STEP / HLR / analytical oracle / SVG readback / PDF structure
+OF-S05 PASS: STEP / HLR / analytical oracle / SVG readback / PDF structure
+OF-S06 PASS: STEP / HLR / analytical oracle / SVG readback / PDF structure
+OF-S07 PASS: STEP / HLR / analytical oracle / SVG readback / PDF structure
+OF-S08 PASS: STEP / HLR / analytical oracle / SVG readback / PDF structure
+OF-S09 PASS: STEP / HLR / analytical oracle / SVG readback / PDF structure
+OF-G01 PASS: STEP / HLR / analytical oracle / SVG readback / PDF structure
+OF-G02 PASS: STEP / HLR / analytical oracle / SVG readback / PDF structure
+OF-G03 PASS: STEP / HLR / analytical oracle / SVG readback / PDF structure
+OF-G04 PASS: STEP / HLR / analytical oracle / SVG readback / PDF structure
+OF-G05 PASS: STEP / HLR / analytical oracle / SVG readback / PDF structure
+OF-G06 PASS: STEP / HLR / analytical oracle / SVG readback / PDF structure
+OF-G07 PASS: STEP / HLR / analytical oracle / SVG readback / PDF structure
+OF-G08 PASS: STEP / HLR / analytical oracle / SVG readback / PDF structure

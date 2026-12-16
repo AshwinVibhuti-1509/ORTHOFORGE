@@ -1,0 +1,908 @@
+{
+  "dimensions": [
+    90.00000020001666,
+    70.0000002000175,
+    60.000000200014995
+  ],
+  "volume_mm3": 281812.4999999974,
+  "valid": true,
+  "solid_count": 1,
+  "source_sha256": "d4e07f7bdd12ca5147c494b2fd070760f50d16c069e759a222de7596e448db8c",
+  "front": "-Y",
+  "scale": 0.5,
+  "faces": 12,
+  "edges": 30,
+  "reconstruction_status": "proportional educational reconstruction",
+  "selected_oracle": {
+    "scope": "reconstructed extents, selected material/void probes, analytic bore/slot surface and axial projected coverage; not complete reference equivalence",
+    "material_void_probes": 5,
+    "cylindrical_cut_axes": 0,
+    "obround_slots": 0,
+    "axial_projection_features": 0,
+    "independent_volume": true
+  },
+  "layout": {
+    "scale": 0.5,
+    "convention": "First angle",
+    "front": "-Y",
+    "views": {
+      "Front": {
+        "center": [
+          148.5,
+          136.5
+        ],
+        "model_bounds": [
+          0.0,
+          0.0,
+          90.0,
+          60.0
+        ],
+        "size": [
+          45.0,
+          30.0
+        ]
+      },
+      "Top": {
+        "center": [
+          148.5,
+          85.0
+        ],
+        "model_bounds": [
+          0.0,
+          0.0,
+          90.0,
+          70.0
+        ],
+        "size": [
+          45.0,
+          35.0
+        ]
+      },
+      "Right": {
+        "center": [
+          96.5,
+          136.5
+        ],
+        "model_bounds": [
+          0.0,
+          0.0,
+          70.0,
+          60.0
+        ],
+        "size": [
+          35.0,
+          30.0
+        ]
+      },
+      "Left": {
+        "center": [
+          200.5,
+          136.5
+        ],
+        "model_bounds": [
+          -70.0,
+          0.0,
+          0.0,
+          60.0
+        ],
+        "size": [
+          35.0,
+          30.0
+        ]
+      }
+    }
+  },
+  "views": {
+    "Front": {
+      "visible": [
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              10.0
+            ]
+          ],
+          "length": 10.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              45.0
+            ],
+            [
+              0.0,
+              60.0
+            ]
+          ],
+          "length": 15.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              45.0
+            ],
+            [
+              0.0,
+              10.0
+            ]
+          ],
+          "length": 35.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              45.0
+            ],
+            [
+              35.0,
+              45.0
+            ]
+          ],
+          "length": 35.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              10.0
+            ],
+            [
+              35.0,
+              10.0
+            ]
+          ],
+          "length": 35.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              35.0,
+              10.0
+            ],
+            [
+              35.0,
+              60.0
+            ]
+          ],
+          "length": 50.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              60.0
+            ],
+            [
+              35.0,
+              60.0
+            ]
+          ],
+          "length": 35.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              35.0,
+              60.0
+            ],
+            [
+              60.0,
+              60.0
+            ]
+          ],
+          "length": 25.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              60.0,
+              60.0
+            ],
+            [
+              90.0,
+              60.0
+            ]
+          ],
+          "length": 30.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              90.0,
+              0.0
+            ],
+            [
+              90.0,
+              10.0
+            ]
+          ],
+          "length": 10.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              90.0,
+              60.0
+            ],
+            [
+              90.0,
+              10.000000000005144
+            ]
+          ],
+          "length": 49.999999999994856
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              60.0,
+              10.0
+            ],
+            [
+              90.0,
+              10.0
+            ]
+          ],
+          "length": 30.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              60.0,
+              10.0
+            ],
+            [
+              60.0,
+              60.0
+            ]
+          ],
+          "length": 50.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              90.0,
+              0.0
+            ]
+          ],
+          "length": 90.0
+        }
+      ],
+      "hidden": []
+    },
+    "Top": {
+      "visible": [
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              45.0
+            ],
+            [
+              0.0,
+              70.0
+            ]
+          ],
+          "length": 25.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              45.0
+            ],
+            [
+              0.0,
+              9.208633855450898e-12
+            ]
+          ],
+          "length": 44.99999999999079
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              35.0,
+              0.0
+            ]
+          ],
+          "length": 35.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              35.0,
+              0.0
+            ],
+            [
+              35.0,
+              45.0
+            ]
+          ],
+          "length": 45.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              45.0
+            ],
+            [
+              35.0,
+              45.0
+            ]
+          ],
+          "length": 35.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              35.0,
+              0.0
+            ],
+            [
+              60.0,
+              0.0
+            ]
+          ],
+          "length": 25.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              60.0,
+              0.0
+            ],
+            [
+              60.0,
+              45.0
+            ]
+          ],
+          "length": 45.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              60.0,
+              45.0
+            ],
+            [
+              90.0,
+              45.0
+            ]
+          ],
+          "length": 30.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              90.0,
+              45.0
+            ],
+            [
+              90.0,
+              70.0
+            ]
+          ],
+          "length": 25.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              70.0
+            ],
+            [
+              90.0,
+              70.0
+            ]
+          ],
+          "length": 90.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              90.0,
+              45.0
+            ],
+            [
+              90.0,
+              14.999999999991427
+            ]
+          ],
+          "length": 30.000000000008573
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              90.0,
+              0.0
+            ],
+            [
+              90.0,
+              14.999999999991427
+            ]
+          ],
+          "length": 14.999999999991427
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              60.0,
+              0.0
+            ],
+            [
+              90.0,
+              0.0
+            ]
+          ],
+          "length": 30.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              60.0,
+              15.0
+            ],
+            [
+              90.0,
+              15.0
+            ]
+          ],
+          "length": 30.0
+        }
+      ],
+      "hidden": []
+    },
+    "Right": {
+      "visible": [
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              60.0
+            ],
+            [
+              45.0,
+              60.0
+            ]
+          ],
+          "length": 45.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              45.0,
+              60.0
+            ],
+            [
+              70.0,
+              60.0
+            ]
+          ],
+          "length": 25.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              10.0
+            ]
+          ],
+          "length": 10.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              70.0,
+              0.0
+            ]
+          ],
+          "length": 70.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              70.0,
+              60.0
+            ],
+            [
+              70.0,
+              0.0
+            ]
+          ],
+          "length": 60.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              45.0,
+              60.0
+            ],
+            [
+              14.999999999991427,
+              10.000000000005144
+            ]
+          ],
+          "length": 58.309518948453004
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              10.0
+            ],
+            [
+              15.0,
+              10.0
+            ]
+          ],
+          "length": 15.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              10.0
+            ],
+            [
+              0.0,
+              60.0
+            ]
+          ],
+          "length": 50.0
+        }
+      ],
+      "hidden": [
+        {
+          "type": "Line",
+          "points": [
+            [
+              45.0,
+              45.0
+            ],
+            [
+              45.0,
+              60.0
+            ]
+          ],
+          "length": 15.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              45.0,
+              45.0
+            ],
+            [
+              9.208633855450898e-12,
+              9.999999999988162
+            ]
+          ],
+          "length": 57.0087712549569
+        }
+      ]
+    },
+    "Left": {
+      "visible": [
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              10.0
+            ]
+          ],
+          "length": 10.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              -70.0,
+              0.0
+            ]
+          ],
+          "length": 70.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              -70.0,
+              60.0
+            ],
+            [
+              -70.0,
+              0.0
+            ]
+          ],
+          "length": 60.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              -45.0,
+              60.0
+            ],
+            [
+              -70.0,
+              60.0
+            ]
+          ],
+          "length": 25.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              -45.0,
+              45.0
+            ],
+            [
+              -45.0,
+              60.0
+            ]
+          ],
+          "length": 15.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              -45.0,
+              45.0
+            ],
+            [
+              -9.208633855450898e-12,
+              9.999999999988162
+            ]
+          ],
+          "length": 57.0087712549569
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              10.0
+            ],
+            [
+              0.0,
+              60.0
+            ]
+          ],
+          "length": 50.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              60.0
+            ],
+            [
+              -45.0,
+              60.0
+            ]
+          ],
+          "length": 45.0
+        }
+      ],
+      "hidden": [
+        {
+          "type": "Line",
+          "points": [
+            [
+              -45.0,
+              60.0
+            ],
+            [
+              -14.999999999991427,
+              10.000000000005144
+            ]
+          ],
+          "length": 58.309518948453004
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              10.0
+            ],
+            [
+              -15.0,
+              10.0
+            ]
+          ],
+          "length": 15.0
+        }
+      ]
+    }
+  },
+  "extracted_checks": {
+    "Front_extent_mm": [
+      0.0,
+      0.01
+    ],
+    "Front_centering_mm": [
+      0.0,
+      0.01
+    ],
+    "Top_extent_mm": [
+      0.0,
+      0.01
+    ],
+    "Top_centering_mm": [
+      0.0,
+      0.01
+    ],
+    "Right_extent_mm": [
+      0.0,
+      0.01
+    ],
+    "Right_centering_mm": [
+      0.0,
+      0.01
+    ],
+    "Left_extent_mm": [
+      0.0,
+      0.01
+    ],
+    "Left_centering_mm": [
+      0.0,
+      0.01
+    ]
+  },
+  "svg_readback": {
+    "Front_extent_mm": [
+      0.0,
+      0.01
+    ],
+    "Front_placement_mm": [
+      0.0,
+      0.1
+    ],
+    "Front_centering_mm": [
+      0.0,
+      0.01
+    ],
+    "Top_extent_mm": [
+      0.0,
+      0.01
+    ],
+    "Top_placement_mm": [
+      0.0,
+      0.1
+    ],
+    "Top_centering_mm": [
+      0.0,
+      0.01
+    ],
+    "Right_extent_mm": [
+      0.0,
+      0.01
+    ],
+    "Right_placement_mm": [
+      0.0,
+      0.1
+    ],
+    "Right_centering_mm": [
+      0.0,
+      0.01
+    ],
+    "Left_extent_mm": [
+      0.0,
+      0.01
+    ],
+    "Left_placement_mm": [
+      0.0,
+      0.1
+    ],
+    "Left_centering_mm": [
+      0.0,
+      0.01
+    ],
+    "Front_Top_model_mm": [
+      0.0,
+      0.01
+    ],
+    "Front_Top_sheet_mm": [
+      0.0,
+      0.1
+    ],
+    "Front_Right_model_mm": [
+      0.0,
+      0.01
+    ],
+    "Front_Right_sheet_mm": [
+      0.0,
+      0.1
+    ],
+    "Front_Left_model_mm": [
+      0.0,
+      0.01
+    ],
+    "Front_Left_sheet_mm": [
+      0.0,
+      0.1
+    ]
+  },
+  "pdf_readback": {
+    "pages": 1,
+    "page_mm": [
+      297,
+      210
+    ],
+    "vector_strokes": 50,
+    "scope": "structure and page size; not independent PDF feature or physical print certification"
+  }
+}

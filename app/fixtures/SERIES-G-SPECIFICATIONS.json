@@ -1,0 +1,82 @@
+{
+  "OF-G01": {
+    "name": "Auditor cuboid",
+    "dimensions": [
+      100,
+      60,
+      40
+    ],
+    "volume": 240000,
+    "construction": "Box 100×60×40 at origin"
+  },
+  "OF-G02": {
+    "name": "Auditor stepped block",
+    "dimensions": [
+      100,
+      60,
+      40
+    ],
+    "volume": 168000,
+    "construction": "Box 100×60×20; fuse 40×60×20 at (0,0,20)"
+  },
+  "OF-G03": {
+    "name": "Auditor L-shaped solid",
+    "dimensions": [
+      100,
+      60,
+      30
+    ],
+    "volume": 108000,
+    "construction": "Box 100×60×30; remove x=40..100, y=20..60 through full height"
+  },
+  "OF-G04": {
+    "name": "Auditor through-hole block",
+    "dimensions": [
+      100,
+      60,
+      40
+    ],
+    "volume": 227433.62938564082,
+    "construction": "Box 100×60×40; vertical through-hole radius 10 centred (50,30)"
+  },
+  "OF-G05": {
+    "name": "Auditor blind-hole block",
+    "dimensions": [
+      100,
+      60,
+      40
+    ],
+    "volume": 236230.08881569226,
+    "construction": "Box 100×60×40; vertical radius-10 blind hole centred (50,30), z=28..40"
+  },
+  "OF-G06": {
+    "name": "Auditor cylinder",
+    "dimensions": [
+      50,
+      50,
+      70
+    ],
+    "volume": 137444.67859455346,
+    "construction": "Cylinder radius 25 centred (25,25), vertical height 70"
+  },
+  "OF-G07": {
+    "name": "Auditor inclined solid",
+    "dimensions": [
+      100,
+      60,
+      60
+    ],
+    "volume": 240000.0,
+    "construction": "XZ quadrilateral (0,0),(100,0),(100,60),(0,20), extruded +Y 60"
+  },
+  "OF-G08": {
+    "name": "Auditor multi-feature solid",
+    "dimensions": [
+      100,
+      60,
+      40
+    ],
+    "volume": 157557.52280681013,
+    "construction": "G02 step; vertical radius-8 through-hole (20,30); recess x=60..80,y=10..25,z=12..20"
+  }
+}

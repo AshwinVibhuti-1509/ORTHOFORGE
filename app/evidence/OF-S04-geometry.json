@@ -1,0 +1,614 @@
+{
+  "layout": {
+    "scale": 1,
+    "convention": "First angle",
+    "front": "-Y",
+    "views": {
+      "Front": {
+        "center": [
+          148.5,
+          139.0
+        ],
+        "model_bounds": [
+          0.0,
+          0.0,
+          60.0,
+          30.0
+        ],
+        "size": [
+          60.0,
+          30.0
+        ]
+      },
+      "Top": {
+        "center": [
+          148.5,
+          85.0
+        ],
+        "model_bounds": [
+          0.0,
+          0.0,
+          60.0,
+          40.0
+        ],
+        "size": [
+          60.0,
+          40.0
+        ]
+      },
+      "Right": {
+        "center": [
+          86.5,
+          139.0
+        ],
+        "model_bounds": [
+          0.0,
+          0.0,
+          40.0,
+          30.0
+        ],
+        "size": [
+          40.0,
+          30.0
+        ]
+      },
+      "Left": {
+        "center": [
+          210.5,
+          139.0
+        ],
+        "model_bounds": [
+          -40.0,
+          0.0,
+          0.0,
+          30.0
+        ],
+        "size": [
+          40.0,
+          30.0
+        ]
+      }
+    }
+  },
+  "views": {
+    "Front": {
+      "visible": [
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              30.0
+            ]
+          ],
+          "length": 30.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              60.0,
+              0.0
+            ]
+          ],
+          "length": 60.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              30.0
+            ],
+            [
+              60.0,
+              30.0
+            ]
+          ],
+          "length": 60.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              60.0,
+              0.0
+            ],
+            [
+              60.0,
+              30.0
+            ]
+          ],
+          "length": 30.0
+        },
+        {
+          "type": "Circle",
+          "points": [
+            [
+              22.0,
+              20.0
+            ],
+            [
+              30.0,
+              12.0
+            ],
+            [
+              22.0,
+              4.0
+            ],
+            [
+              14.0,
+              11.999999999999998
+            ],
+            [
+              21.999999999999996,
+              20.0
+            ]
+          ],
+          "length": 50.26548245743669,
+          "center": [
+            22.0,
+            12.0
+          ],
+          "radius": 8.0
+        }
+      ],
+      "hidden": []
+    },
+    "Top": {
+      "visible": [
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              40.0
+            ]
+          ],
+          "length": 40.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              60.0,
+              0.0
+            ]
+          ],
+          "length": 60.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              60.0,
+              0.0
+            ],
+            [
+              60.0,
+              40.0
+            ]
+          ],
+          "length": 40.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              40.0
+            ],
+            [
+              60.0,
+              40.0
+            ]
+          ],
+          "length": 60.0
+        }
+      ],
+      "hidden": [
+        {
+          "type": "Line",
+          "points": [
+            [
+              30.0,
+              0.0
+            ],
+            [
+              30.0,
+              40.0
+            ]
+          ],
+          "length": 40.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              14.0,
+              0.0
+            ],
+            [
+              14.0,
+              40.0
+            ]
+          ],
+          "length": 40.0
+        }
+      ]
+    },
+    "Right": {
+      "visible": [
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              30.0
+            ]
+          ],
+          "length": 30.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              30.0
+            ],
+            [
+              40.0,
+              30.0
+            ]
+          ],
+          "length": 40.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              40.0,
+              0.0
+            ],
+            [
+              40.0,
+              30.0
+            ]
+          ],
+          "length": 30.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              40.0,
+              0.0
+            ]
+          ],
+          "length": 40.0
+        }
+      ],
+      "hidden": [
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              20.0
+            ],
+            [
+              40.0,
+              20.0
+            ]
+          ],
+          "length": 40.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              4.0
+            ],
+            [
+              40.0,
+              4.0
+            ]
+          ],
+          "length": 40.0
+        }
+      ]
+    },
+    "Left": {
+      "visible": [
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              30.0
+            ]
+          ],
+          "length": 30.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              -40.0,
+              0.0
+            ]
+          ],
+          "length": 40.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              -40.0,
+              0.0
+            ],
+            [
+              -40.0,
+              30.0
+            ]
+          ],
+          "length": 30.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              30.0
+            ],
+            [
+              -40.0,
+              30.0
+            ]
+          ],
+          "length": 40.0
+        }
+      ],
+      "hidden": [
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              20.0
+            ],
+            [
+              -40.0,
+              20.0
+            ]
+          ],
+          "length": 40.0
+        },
+        {
+          "type": "Line",
+          "points": [
+            [
+              0.0,
+              4.0
+            ],
+            [
+              -40.0,
+              4.0
+            ]
+          ],
+          "length": 40.0
+        }
+      ]
+    }
+  },
+  "checks": {
+    "Front_extent_mm": [
+      0.0,
+      0.01
+    ],
+    "Front_placement_mm": [
+      0.0,
+      0.1
+    ],
+    "Front_centering_mm": [
+      0.0,
+      0.01
+    ],
+    "Top_extent_mm": [
+      0.0,
+      0.01
+    ],
+    "Top_placement_mm": [
+      0.0,
+      0.1
+    ],
+    "Top_centering_mm": [
+      0.0,
+      0.01
+    ],
+    "Right_extent_mm": [
+      0.0,
+      0.01
+    ],
+    "Right_placement_mm": [
+      0.0,
+      0.1
+    ],
+    "Right_centering_mm": [
+      0.0,
+      0.01
+    ],
+    "Left_extent_mm": [
+      0.0,
+      0.01
+    ],
+    "Left_placement_mm": [
+      0.0,
+      0.1
+    ],
+    "Left_centering_mm": [
+      0.0,
+      0.01
+    ],
+    "Front_Top_model_mm": [
+      0.0,
+      0.01
+    ],
+    "Front_Top_sheet_mm": [
+      0.0,
+      0.1
+    ],
+    "Front_Right_model_mm": [
+      0.0,
+      0.01
+    ],
+    "Front_Right_sheet_mm": [
+      0.0,
+      0.1
+    ],
+    "Front_Left_model_mm": [
+      0.0,
+      0.01
+    ],
+    "Front_Left_sheet_mm": [
+      0.0,
+      0.1
+    ]
+  },
+  "independent_oracles": [
+    {
+      "view": "Front",
+      "kind": "visible",
+      "center": [
+        22,
+        12
+      ],
+      "radius": 8,
+      "circumference": 50.26548245743669,
+      "scope": "selected-feature smoke check (not complete coverage)"
+    },
+    {
+      "view": "Top",
+      "kind": "hidden",
+      "start": [
+        14,
+        0
+      ],
+      "end": [
+        14,
+        40
+      ],
+      "coverage_mm": 40.0,
+      "expected_mm": 40.0,
+      "scope": "selected-feature smoke check (not complete coverage)"
+    },
+    {
+      "view": "Top",
+      "kind": "hidden",
+      "start": [
+        30,
+        0
+      ],
+      "end": [
+        30,
+        40
+      ],
+      "coverage_mm": 40.0,
+      "expected_mm": 40.0,
+      "scope": "selected-feature smoke check (not complete coverage)"
+    },
+    {
+      "view": "Right",
+      "kind": "hidden",
+      "start": [
+        0,
+        4
+      ],
+      "end": [
+        40,
+        4
+      ],
+      "coverage_mm": 40.0,
+      "expected_mm": 40.0,
+      "scope": "selected-feature smoke check (not complete coverage)"
+    },
+    {
+      "view": "Right",
+      "kind": "hidden",
+      "start": [
+        0,
+        20
+      ],
+      "end": [
+        40,
+        20
+      ],
+      "coverage_mm": 40.0,
+      "expected_mm": 40.0,
+      "scope": "selected-feature smoke check (not complete coverage)"
+    },
+    {
+      "view": "Left",
+      "kind": "hidden",
+      "start": [
+        -40,
+        4
+      ],
+      "end": [
+        0,
+        4
+      ],
+      "coverage_mm": 40.0,
+      "expected_mm": 40.0,
+      "scope": "selected-feature smoke check (not complete coverage)"
+    },
+    {
+      "view": "Left",
+      "kind": "hidden",
+      "start": [
+        -40,
+        20
+      ],
+      "end": [
+        0,
+        20
+      ],
+      "coverage_mm": 40.0,
+      "expected_mm": 40.0,
+      "scope": "selected-feature smoke check (not complete coverage)"
+    }
+  ]
+}

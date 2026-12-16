@@ -1,0 +1,896 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "packages": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "numpy": "2.3.5",
+    "pillow": "12.3.0",
+    "reportlab": "4.4.9",
+    "pypdf": "5.9.0"
+  },
+  "models": {
+    "RV-ISO-01": {
+      "dimensions": [
+        90.01398610423205,
+        40.027972008464076,
+        60.01923081831906
+      ],
+      "volume_mm3": 103040.65181289343,
+      "valid": true,
+      "solid_count": 1,
+      "source_sha256": "2eec0fe7d33ad912a9ed38a1fbf51790aa4b087ce8d1adbbc92061b45a766a3c",
+      "front": "-Y",
+      "scale": 1,
+      "faces": 15,
+      "edges": 39,
+      "reconstruction_status": "proportional educational reconstruction",
+      "selected_oracle": {
+        "scope": "reconstructed extents, selected material/void probes, analytic bore/slot surface and axial projected coverage; not complete reference equivalence",
+        "material_void_probes": 5,
+        "cylindrical_cut_axes": 2,
+        "obround_slots": 0,
+        "axial_projection_features": 2,
+        "independent_volume": true
+      },
+      "edge_counts": {
+        "Front": {
+          "visible": 10,
+          "hidden": 2
+        },
+        "Top": {
+          "visible": 11,
+          "hidden": 3
+        },
+        "Right": {
+          "visible": 16,
+          "hidden": 5
+        },
+        "Left": {
+          "visible": 7,
+          "hidden": 12
+        }
+      }
+    },
+    "RV-ISO-02": {
+      "dimensions": [
+        70.00839174253923,
+        86.01608398986686,
+        60.01538469465526
+      ],
+      "volume_mm3": 101463.89474752017,
+      "valid": true,
+      "solid_count": 1,
+      "source_sha256": "4c05892c3d029802dc6686e03976e4a7c5220135380dc9045f6e6f7d762dbdc4",
+      "front": "+Y",
+      "scale": 0.5,
+      "faces": 18,
+      "edges": 48,
+      "reconstruction_status": "proportional educational reconstruction",
+      "selected_oracle": {
+        "scope": "reconstructed extents, selected material/void probes, analytic bore/slot surface and axial projected coverage; not complete reference equivalence",
+        "material_void_probes": 5,
+        "cylindrical_cut_axes": 3,
+        "obround_slots": 0,
+        "axial_projection_features": 3,
+        "independent_volume": true
+      },
+      "edge_counts": {
+        "Front": {
+          "visible": 16,
+          "hidden": 2
+        },
+        "Top": {
+          "visible": 17,
+          "hidden": 4
+        },
+        "Right": {
+          "visible": 14,
+          "hidden": 4
+        },
+        "Left": {
+          "visible": 14,
+          "hidden": 4
+        }
+      }
+    },
+    "RV-ISO-03": {
+      "dimensions": [
+        115.00000019999999,
+        30.065564987827656,
+        65.03278259391382
+      ],
+      "volume_mm3": 97123.54463398043,
+      "valid": true,
+      "solid_count": 1,
+      "source_sha256": "404c8006fd3aa56d3f7424282194b5e4c8cfc61abd57bcae7dab64d2d160e4a7",
+      "front": "-Y",
+      "scale": 1,
+      "faces": 23,
+      "edges": 63,
+      "reconstruction_status": "proportional educational reconstruction",
+      "selected_oracle": {
+        "scope": "reconstructed extents, selected material/void probes, analytic bore/slot surface and axial projected coverage; not complete reference equivalence",
+        "material_void_probes": 7,
+        "cylindrical_cut_axes": 2,
+        "obround_slots": 0,
+        "axial_projection_features": 4,
+        "independent_volume": true
+      },
+      "edge_counts": {
+        "Front": {
+          "visible": 27,
+          "hidden": 4
+        },
+        "Top": {
+          "visible": 20,
+          "hidden": 5
+        },
+        "Right": {
+          "visible": 14,
+          "hidden": 1
+        },
+        "Left": {
+          "visible": 8,
+          "hidden": 3
+        }
+      }
+    },
+    "RV-ISO-04": {
+      "dimensions": [
+        76.02237764677126,
+        130.02307694198288,
+        58.023076941982865
+      ],
+      "volume_mm3": 148732.50398862,
+      "valid": true,
+      "solid_count": 1,
+      "source_sha256": "5807b1c6b3a44daea891b78b54a5df4c1afd9d032d16315a400ec9a4f568a2db",
+      "front": "-Y",
+      "scale": 0.5,
+      "faces": 29,
+      "edges": 81,
+      "reconstruction_status": "proportional educational reconstruction",
+      "selected_oracle": {
+        "scope": "reconstructed extents, selected material/void probes, analytic bore/slot surface and axial projected coverage; not complete reference equivalence",
+        "material_void_probes": 7,
+        "cylindrical_cut_axes": 3,
+        "obround_slots": 2,
+        "axial_projection_features": 5,
+        "independent_volume": true
+      },
+      "edge_counts": {
+        "Front": {
+          "visible": 16,
+          "hidden": 7
+        },
+        "Top": {
+          "visible": 28,
+          "hidden": 4
+        },
+        "Right": {
+          "visible": 20,
+          "hidden": 8
+        },
+        "Left": {
+          "visible": 20,
+          "hidden": 8
+        }
+      }
+    },
+    "RV-ISO-05": {
+      "dimensions": [
+        92.04195791269609,
+        100.01048962817403,
+        70.02097905634804
+      ],
+      "volume_mm3": 341357.37467283127,
+      "valid": true,
+      "solid_count": 1,
+      "source_sha256": "cb615cd478a4a9d50a2133b3a3e62dedd9c619b53fa231e7c987b59154d71b17",
+      "front": "+X",
+      "scale": 0.5,
+      "faces": 21,
+      "edges": 54,
+      "reconstruction_status": "proportional educational reconstruction",
+      "selected_oracle": {
+        "scope": "reconstructed extents, selected material/void probes, analytic bore/slot surface and axial projected coverage; not complete reference equivalence",
+        "material_void_probes": 5,
+        "cylindrical_cut_axes": 1,
+        "obround_slots": 0,
+        "axial_projection_features": 2,
+        "independent_volume": true
+      },
+      "edge_counts": {
+        "Front": {
+          "visible": 15,
+          "hidden": 5
+        },
+        "Top": {
+          "visible": 18,
+          "hidden": 8
+        },
+        "Right": {
+          "visible": 7,
+          "hidden": 8
+        },
+        "Left": {
+          "visible": 21,
+          "hidden": 2
+        }
+      }
+    },
+    "RV-ISO-06": {
+      "dimensions": [
+        60.01678328507848,
+        54.016783285078475,
+        142.01678328507847
+      ],
+      "volume_mm3": 135537.3449342722,
+      "valid": true,
+      "solid_count": 1,
+      "source_sha256": "e572a5d05f17a296219fbb7456dd7bbc5d59f25591b50fad42f8da029276f454",
+      "front": "-Y",
+      "scale": 0.5,
+      "faces": 23,
+      "edges": 63,
+      "reconstruction_status": "proportional educational reconstruction",
+      "selected_oracle": {
+        "scope": "reconstructed extents, selected material/void probes, analytic bore/slot surface and axial projected coverage; not complete reference equivalence",
+        "material_void_probes": 5,
+        "cylindrical_cut_axes": 5,
+        "obround_slots": 0,
+        "axial_projection_features": 5,
+        "independent_volume": true
+      },
+      "edge_counts": {
+        "Front": {
+          "visible": 19,
+          "hidden": 3
+        },
+        "Top": {
+          "visible": 22,
+          "hidden": 6
+        },
+        "Right": {
+          "visible": 19,
+          "hidden": 6
+        },
+        "Left": {
+          "visible": 19,
+          "hidden": 6
+        }
+      }
+    },
+    "RV-ISO-07": {
+      "dimensions": [
+        130.0349649605801,
+        70.02517482761768,
+        68.0300698940989
+      ],
+      "volume_mm3": 212753.27086727216,
+      "valid": true,
+      "solid_count": 1,
+      "source_sha256": "0211b5b8a2fed6b37ca06bf5ae18150af317eef0d8b38b8c803417ffec502684",
+      "front": "-Y",
+      "scale": 0.5,
+      "faces": 17,
+      "edges": 42,
+      "reconstruction_status": "proportional educational reconstruction",
+      "selected_oracle": {
+        "scope": "reconstructed extents, selected material/void probes, analytic bore/slot surface and axial projected coverage; not complete reference equivalence",
+        "material_void_probes": 6,
+        "cylindrical_cut_axes": 3,
+        "obround_slots": 0,
+        "axial_projection_features": 4,
+        "independent_volume": true
+      },
+      "edge_counts": {
+        "Front": {
+          "visible": 17,
+          "hidden": 4
+        },
+        "Top": {
+          "visible": 21,
+          "hidden": 6
+        },
+        "Right": {
+          "visible": 12,
+          "hidden": 6
+        },
+        "Left": {
+          "visible": 15,
+          "hidden": 8
+        }
+      }
+    },
+    "RV-ISO-08": {
+      "dimensions": [
+        120.01261792862327,
+        60.034815928735185,
+        60.00841368962794
+      ],
+      "volume_mm3": 114109.80690744534,
+      "valid": true,
+      "solid_count": 1,
+      "source_sha256": "87014777b453d1e05ed7a8b3e9f6871da558f690f633d70f59f10a490cd741fb",
+      "front": "-Y",
+      "scale": 0.5,
+      "faces": 21,
+      "edges": 50,
+      "reconstruction_status": "proportional educational reconstruction",
+      "selected_oracle": {
+        "scope": "reconstructed extents, selected material/void probes, analytic bore/slot surface and axial projected coverage; not complete reference equivalence",
+        "material_void_probes": 7,
+        "cylindrical_cut_axes": 4,
+        "obround_slots": 1,
+        "axial_projection_features": 4,
+        "independent_volume": false
+      },
+      "edge_counts": {
+        "Front": {
+          "visible": 17,
+          "hidden": 4
+        },
+        "Top": {
+          "visible": 19,
+          "hidden": 5
+        },
+        "Right": {
+          "visible": 7,
+          "hidden": 17
+        },
+        "Left": {
+          "visible": 12,
+          "hidden": 13
+        }
+      }
+    },
+    "RV-ORTH-01A": {
+      "dimensions": [
+        750.0000002000002,
+        900.0000002000002,
+        450.00000020000016
+      ],
+      "volume_mm3": 247499999.99999997,
+      "valid": true,
+      "solid_count": 1,
+      "source_sha256": "249192aa27c9a5c2b44beefc4b82990f72e60afd129bddb86aedb42afce1ff66",
+      "front": "-Y",
+      "scale": 0.05,
+      "faces": 11,
+      "edges": 27,
+      "reconstruction_status": "proportional educational reconstruction",
+      "selected_oracle": {
+        "scope": "reconstructed extents, selected material/void probes, analytic bore/slot surface and axial projected coverage; not complete reference equivalence",
+        "material_void_probes": 5,
+        "cylindrical_cut_axes": 0,
+        "obround_slots": 0,
+        "axial_projection_features": 0,
+        "independent_volume": true
+      },
+      "edge_counts": {
+        "Front": {
+          "visible": 10,
+          "hidden": 0
+        },
+        "Top": {
+          "visible": 10,
+          "hidden": 0
+        },
+        "Right": {
+          "visible": 10,
+          "hidden": 0
+        },
+        "Left": {
+          "visible": 4,
+          "hidden": 3
+        }
+      }
+    },
+    "RV-ORTH-01B": {
+      "dimensions": [
+        100.00000019999999,
+        60.0000002,
+        60.0000002
+      ],
+      "volume_mm3": 184499.99999999997,
+      "valid": true,
+      "solid_count": 1,
+      "source_sha256": "38e5fa4b63d015377bb4b5147a4c0123cb99b8e616b38eea3e73081b42f7e078",
+      "front": "-Y",
+      "scale": 0.5,
+      "faces": 11,
+      "edges": 27,
+      "reconstruction_status": "proportional educational reconstruction",
+      "selected_oracle": {
+        "scope": "reconstructed extents, selected material/void probes, analytic bore/slot surface and axial projected coverage; not complete reference equivalence",
+        "material_void_probes": 4,
+        "cylindrical_cut_axes": 0,
+        "obround_slots": 0,
+        "axial_projection_features": 0,
+        "independent_volume": true
+      },
+      "edge_counts": {
+        "Front": {
+          "visible": 10,
+          "hidden": 0
+        },
+        "Top": {
+          "visible": 10,
+          "hidden": 0
+        },
+        "Right": {
+          "visible": 10,
+          "hidden": 0
+        },
+        "Left": {
+          "visible": 6,
+          "hidden": 2
+        }
+      }
+    },
+    "RV-ORTH-01C": {
+      "dimensions": [
+        120.00000020000004,
+        80.00000019999999,
+        80.00000020000002
+      ],
+      "volume_mm3": 436000.0,
+      "valid": true,
+      "solid_count": 1,
+      "source_sha256": "b7692e08a82e3744659516a2bbd03e5fd6dac4230e633b8403e408f926a4598a",
+      "front": "-Y",
+      "scale": 0.5,
+      "faces": 16,
+      "edges": 38,
+      "reconstruction_status": "proportional educational reconstruction",
+      "selected_oracle": {
+        "scope": "reconstructed extents, selected material/void probes, analytic bore/slot surface and axial projected coverage; not complete reference equivalence",
+        "material_void_probes": 4,
+        "cylindrical_cut_axes": 0,
+        "obround_slots": 0,
+        "axial_projection_features": 0,
+        "independent_volume": true
+      },
+      "edge_counts": {
+        "Front": {
+          "visible": 7,
+          "hidden": 1
+        },
+        "Top": {
+          "visible": 26,
+          "hidden": 0
+        },
+        "Right": {
+          "visible": 13,
+          "hidden": 0
+        },
+        "Left": {
+          "visible": 13,
+          "hidden": 0
+        }
+      }
+    },
+    "RV-ORTH-01D": {
+      "dimensions": [
+        100.00000020000002,
+        30.00000020000001,
+        80.0000002
+      ],
+      "volume_mm3": 176199.99999999997,
+      "valid": true,
+      "solid_count": 1,
+      "source_sha256": "82eb217a394e8852af37efe8e4e5838bbfdb511a88221740f7b80ce59756e623",
+      "front": "-Y",
+      "scale": 1,
+      "faces": 18,
+      "edges": 47,
+      "reconstruction_status": "proportional educational reconstruction",
+      "selected_oracle": {
+        "scope": "reconstructed extents, selected material/void probes, analytic bore/slot surface and axial projected coverage; not complete reference equivalence",
+        "material_void_probes": 4,
+        "cylindrical_cut_axes": 0,
+        "obround_slots": 0,
+        "axial_projection_features": 0,
+        "independent_volume": true
+      },
+      "edge_counts": {
+        "Front": {
+          "visible": 11,
+          "hidden": 6
+        },
+        "Top": {
+          "visible": 12,
+          "hidden": 2
+        },
+        "Right": {
+          "visible": 10,
+          "hidden": 3
+        },
+        "Left": {
+          "visible": 10,
+          "hidden": 3
+        }
+      }
+    },
+    "RV-ORTH-02": {
+      "dimensions": [
+        55.0000002,
+        50.01398610423204,
+        55.01398610423203
+      ],
+      "volume_mm3": 50499.999999999825,
+      "valid": true,
+      "solid_count": 1,
+      "source_sha256": "d0f8df06edc3466903a52a5ddf6d34a2a7c2a1beb3a012b26a3f86f200434dcb",
+      "front": "-Y",
+      "scale": 1,
+      "faces": 16,
+      "edges": 42,
+      "reconstruction_status": "proportional educational reconstruction",
+      "selected_oracle": {
+        "scope": "reconstructed extents, selected material/void probes, analytic bore/slot surface and axial projected coverage; not complete reference equivalence",
+        "material_void_probes": 4,
+        "cylindrical_cut_axes": 1,
+        "obround_slots": 0,
+        "axial_projection_features": 2,
+        "independent_volume": true
+      },
+      "edge_counts": {
+        "Front": {
+          "visible": 11,
+          "hidden": 2
+        },
+        "Top": {
+          "visible": 12,
+          "hidden": 4
+        },
+        "Right": {
+          "visible": 9,
+          "hidden": 1
+        },
+        "Left": {
+          "visible": 9,
+          "hidden": 1
+        }
+      }
+    },
+    "RV-ORTH-03": {
+      "dimensions": [
+        80.02797200846408,
+        60.01398610423205,
+        55.027972008464076
+      ],
+      "volume_mm3": 61924.77796077062,
+      "valid": true,
+      "solid_count": 1,
+      "source_sha256": "2ee7c6eb3ca742762e359efb67044d162f9fad5115cf080ba4a0a69a45e45f2a",
+      "front": "-Y",
+      "scale": 1,
+      "faces": 15,
+      "edges": 38,
+      "reconstruction_status": "proportional educational reconstruction",
+      "selected_oracle": {
+        "scope": "reconstructed extents, selected material/void probes, analytic bore/slot surface and axial projected coverage; not complete reference equivalence",
+        "material_void_probes": 5,
+        "cylindrical_cut_axes": 2,
+        "obround_slots": 0,
+        "axial_projection_features": 3,
+        "independent_volume": true
+      },
+      "edge_counts": {
+        "Front": {
+          "visible": 9,
+          "hidden": 6
+        },
+        "Top": {
+          "visible": 13,
+          "hidden": 3
+        },
+        "Right": {
+          "visible": 13,
+          "hidden": 3
+        },
+        "Left": {
+          "visible": 12,
+          "hidden": 3
+        }
+      }
+    },
+    "RV-ORTH-04": {
+      "dimensions": [
+        800.0000001999999,
+        600.0000001999999,
+        650.0000002
+      ],
+      "volume_mm3": 40999999.999999985,
+      "valid": true,
+      "solid_count": 1,
+      "source_sha256": "86e006cefabe949fe5a4df8cf9ede3b1bb0cdae0193ce8ad9783fef22b2dc5df",
+      "front": "-Y",
+      "scale": 0.05,
+      "faces": 53,
+      "edges": 132,
+      "reconstruction_status": "proportional educational reconstruction",
+      "selected_oracle": {
+        "scope": "reconstructed extents, selected material/void probes, analytic bore/slot surface and axial projected coverage; not complete reference equivalence",
+        "material_void_probes": 4,
+        "cylindrical_cut_axes": 0,
+        "obround_slots": 0,
+        "axial_projection_features": 0,
+        "independent_volume": true
+      },
+      "edge_counts": {
+        "Front": {
+          "visible": 15,
+          "hidden": 12
+        },
+        "Top": {
+          "visible": 4,
+          "hidden": 22
+        },
+        "Right": {
+          "visible": 15,
+          "hidden": 10
+        },
+        "Left": {
+          "visible": 15,
+          "hidden": 10
+        }
+      }
+    },
+    "RV-ORTH-05": {
+      "dimensions": [
+        60.00000020000002,
+        60.00000020000002,
+        60.00000020000002
+      ],
+      "volume_mm3": 55999.99999999991,
+      "valid": true,
+      "solid_count": 1,
+      "source_sha256": "862c623c8ed70e151291d4509fec981c4e1740b7908e4a6065dc31b986e8a52b",
+      "front": "-Y",
+      "scale": 0.5,
+      "faces": 30,
+      "edges": 72,
+      "reconstruction_status": "dimensionally specified educational reconstruction",
+      "selected_oracle": {
+        "scope": "reconstructed extents, selected material/void probes, analytic bore/slot surface and axial projected coverage; not complete reference equivalence",
+        "material_void_probes": 5,
+        "cylindrical_cut_axes": 0,
+        "obround_slots": 0,
+        "axial_projection_features": 0,
+        "independent_volume": true
+      },
+      "edge_counts": {
+        "Front": {
+          "visible": 8,
+          "hidden": 8
+        },
+        "Top": {
+          "visible": 8,
+          "hidden": 8
+        },
+        "Right": {
+          "visible": 8,
+          "hidden": 8
+        },
+        "Left": {
+          "visible": 8,
+          "hidden": 8
+        }
+      }
+    },
+    "RV-EX-01": {
+      "dimensions": [
+        185.03636355100332,
+        178.0335663701569,
+        119.04089251010653
+      ],
+      "volume_mm3": 734184.3884817674,
+      "valid": true,
+      "solid_count": 1,
+      "source_sha256": "a62049e1fc1f3042bc45ab19c8cea1753c803eaa9d0d4518cdacda94d90d50ea",
+      "front": "-Y",
+      "scale": 0.2,
+      "faces": 46,
+      "edges": 109,
+      "reconstruction_status": "proportional educational reconstruction",
+      "selected_oracle": {
+        "scope": "reconstructed extents, selected material/void probes, analytic bore/slot surface and axial projected coverage; not complete reference equivalence",
+        "material_void_probes": 8,
+        "cylindrical_cut_axes": 5,
+        "obround_slots": 0,
+        "axial_projection_features": 6,
+        "independent_volume": false
+      },
+      "edge_counts": {
+        "Front": {
+          "visible": 33,
+          "hidden": 9
+        },
+        "Top": {
+          "visible": 37,
+          "hidden": 9
+        },
+        "Right": {
+          "visible": 43,
+          "hidden": 16
+        },
+        "Left": {
+          "visible": 25,
+          "hidden": 28
+        }
+      }
+    },
+    "RV-EX-02": {
+      "dimensions": [
+        90.00000020001666,
+        70.0000002000175,
+        60.000000200014995
+      ],
+      "volume_mm3": 281812.4999999974,
+      "valid": true,
+      "solid_count": 1,
+      "source_sha256": "d4e07f7bdd12ca5147c494b2fd070760f50d16c069e759a222de7596e448db8c",
+      "front": "-Y",
+      "scale": 0.5,
+      "faces": 12,
+      "edges": 30,
+      "reconstruction_status": "proportional educational reconstruction",
+      "selected_oracle": {
+        "scope": "reconstructed extents, selected material/void probes, analytic bore/slot surface and axial projected coverage; not complete reference equivalence",
+        "material_void_probes": 5,
+        "cylindrical_cut_axes": 0,
+        "obround_slots": 0,
+        "axial_projection_features": 0,
+        "independent_volume": true
+      },
+      "edge_counts": {
+        "Front": {
+          "visible": 14,
+          "hidden": 0
+        },
+        "Top": {
+          "visible": 14,
+          "hidden": 0
+        },
+        "Right": {
+          "visible": 8,
+          "hidden": 2
+        },
+        "Left": {
+          "visible": 8,
+          "hidden": 2
+        }
+      }
+    },
+    "RV-EX-03": {
+      "dimensions": [
+        90.0000002,
+        60.00000020000001,
+        55.00000020000001
+      ],
+      "volume_mm3": 122750.0,
+      "valid": true,
+      "solid_count": 1,
+      "source_sha256": "97e0058b27e125cfd1977baf00d1ec43e1fa3e93057b46dfa08316e6d38c4aa5",
+      "front": "-Y",
+      "scale": 1,
+      "faces": 15,
+      "edges": 39,
+      "reconstruction_status": "proportional educational reconstruction",
+      "selected_oracle": {
+        "scope": "reconstructed extents, selected material/void probes, analytic bore/slot surface and axial projected coverage; not complete reference equivalence",
+        "material_void_probes": 5,
+        "cylindrical_cut_axes": 0,
+        "obround_slots": 0,
+        "axial_projection_features": 0,
+        "independent_volume": true
+      },
+      "edge_counts": {
+        "Front": {
+          "visible": 14,
+          "hidden": 0
+        },
+        "Top": {
+          "visible": 15,
+          "hidden": 0
+        },
+        "Right": {
+          "visible": 15,
+          "hidden": 0
+        },
+        "Left": {
+          "visible": 6,
+          "hidden": 5
+        }
+      }
+    },
+    "RV-EX-04": {
+      "dimensions": [
+        75.00000020000051,
+        60.00000020000044,
+        45.00000020000031
+      ],
+      "volume_mm3": 119966.91428571414,
+      "valid": true,
+      "solid_count": 1,
+      "source_sha256": "d103ab57e27959f0ab7c20560442fd76c7c1c156a2ff5441b8830ed91e7de143",
+      "front": "+Y",
+      "scale": 1,
+      "faces": 18,
+      "edges": 45,
+      "reconstruction_status": "proportional educational reconstruction",
+      "selected_oracle": {
+        "scope": "reconstructed extents, selected material/void probes, analytic bore/slot surface and axial projected coverage; not complete reference equivalence",
+        "material_void_probes": 4,
+        "cylindrical_cut_axes": 0,
+        "obround_slots": 0,
+        "axial_projection_features": 0,
+        "independent_volume": false
+      },
+      "edge_counts": {
+        "Front": {
+          "visible": 12,
+          "hidden": 2
+        },
+        "Top": {
+          "visible": 17,
+          "hidden": 0
+        },
+        "Right": {
+          "visible": 20,
+          "hidden": 4
+        },
+        "Left": {
+          "visible": 9,
+          "hidden": 8
+        }
+      }
+    },
+    "RV-EX-05": {
+      "dimensions": [
+        100.00000020000002,
+        64.00000020000002,
+        75.00000020000002
+      ],
+      "volume_mm3": 265812.0,
+      "valid": true,
+      "solid_count": 1,
+      "source_sha256": "f7d847ef1b0bee9815ee76aa7591558e1cfcb597d4a76dc37e191dcb1bc5a009",
+      "front": "-Y",
+      "scale": 0.5,
+      "faces": 20,
+      "edges": 58,
+      "reconstruction_status": "proportional educational reconstruction",
+      "selected_oracle": {
+        "scope": "reconstructed extents, selected material/void probes, analytic bore/slot surface and axial projected coverage; not complete reference equivalence",
+        "material_void_probes": 6,
+        "cylindrical_cut_axes": 0,
+        "obround_slots": 0,
+        "axial_projection_features": 0,
+        "independent_volume": true
+      },
+      "edge_counts": {
+        "Front": {
+          "visible": 16,
+          "hidden": 2
+        },
+        "Top": {
+          "visible": 17,
+          "hidden": 3
+        },
+        "Right": {
+          "visible": 10,
+          "hidden": 4
+        },
+        "Left": {
+          "visible": 10,
+          "hidden": 4
+        }
+      }
+    }
+  }
+}

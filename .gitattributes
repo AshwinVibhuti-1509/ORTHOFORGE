@@ -1,0 +1,2 @@
+# Preserve the frozen release bytes on all platforms.
+* -text

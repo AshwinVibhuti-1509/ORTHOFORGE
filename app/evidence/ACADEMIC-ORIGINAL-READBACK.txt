@@ -1,0 +1,18 @@
+OF-S01 PASS frozen STEP / analytical HLR / original SVG/PDF readback
+OF-S02 PASS frozen STEP / analytical HLR / original SVG/PDF readback
+OF-S03 PASS frozen STEP / analytical HLR / original SVG/PDF readback
+OF-S04 PASS frozen STEP / analytical HLR / original SVG/PDF readback
+OF-S05 PASS frozen STEP / analytical HLR / original SVG/PDF readback
+OF-S06 PASS frozen STEP / analytical HLR / original SVG/PDF readback
+OF-S07 PASS frozen STEP / analytical HLR / original SVG/PDF readback
+OF-S08 PASS frozen STEP / analytical HLR / original SVG/PDF readback
+OF-S09 PASS frozen STEP / analytical HLR / original SVG/PDF readback
+OF-G01 PASS frozen STEP / analytical HLR / original SVG/PDF readback
+OF-G02 PASS frozen STEP / analytical HLR / original SVG/PDF readback
+OF-G03 PASS frozen STEP / analytical HLR / original SVG/PDF readback
+OF-G04 PASS frozen STEP / analytical HLR / original SVG/PDF readback
+OF-G05 PASS frozen STEP / analytical HLR / original SVG/PDF readback
+OF-G06 PASS frozen STEP / analytical HLR / original SVG/PDF readback
+OF-G07 PASS frozen STEP / analytical HLR / original SVG/PDF readback
+OF-G08 PASS frozen STEP / analytical HLR / original SVG/PDF readback
+17/17 original drawing readbacks PASS

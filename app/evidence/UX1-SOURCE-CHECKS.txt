@@ -1,0 +1,73 @@
+PASS Python compile / 3.11 grammar backend/__init__.py
+PASS Python compile / 3.11 grammar backend/coverage.py
+PASS Python compile / 3.11 grammar backend/geometry.py
+PASS Python compile / 3.11 grammar backend/render.py
+PASS Python compile / 3.11 grammar backend/server.py
+PASS Python compile / 3.11 grammar backend/verify_output.py
+PASS Python compile / 3.11 grammar backend/worker.py
+PASS Python compile / 3.11 grammar baseline/native-presentation.py
+PASS Python compile / 3.11 grammar scripts/feasibility.py
+PASS Python compile / 3.11 grammar scripts/rc1_evidence.py
+PASS Python compile / 3.11 grammar scripts/start.py
+PASS Python compile / 3.11 grammar scripts/verify_package.py
+PASS Python compile / 3.11 grammar shared/orthoforge/__init__.py
+PASS Python compile / 3.11 grammar shared/orthoforge/domain/__init__.py
+PASS Python compile / 3.11 grammar shared/orthoforge/domain/fixtures.py
+PASS Python compile / 3.11 grammar shared/orthoforge/domain/layout.py
+PASS Python compile / 3.11 grammar shared/orthoforge/domain/projection.py
+PASS Python compile / 3.11 grammar tests/api_smoke.py
+PASS Python compile / 3.11 grammar tests/browser_smoke.py
+PASS Python compile / 3.11 grammar tests/browser_ux1.py
+PASS Python compile / 3.11 grammar tests/geometry_compare.py
+PASS Python compile / 3.11 grammar tests/native_oracles.py
+PASS Python compile / 3.11 grammar tests/test_cad.py
+PASS Python compile / 3.11 grammar tests/test_output_rc2.py
+PASS Python compile / 3.11 grammar tests/test_security.py
+PASS Python compile / 3.11 grammar tests/test_web_rc.py
+PASS JavaScript syntax frontend/app.js
+PASS JavaScript syntax frontend/lab.js
+PASS JavaScript syntax frontend/learning.js
+PASS JavaScript syntax frontend/sheet.js
+PASS JavaScript syntax frontend/viewport.js
+PASS JavaScript syntax frontend/workstation.js
+PASS JavaScript syntax tests/frontend.test.mjs
+PASS JavaScript syntax tests/workstation.test.mjs
+PASS SVG parse evidence/OF-S01.svg
+PASS SVG parse evidence/OF-S04.svg
+PASS SVG parse evidence/OF-S09.svg
+PASS SVG parse evidence/rc1/OF-G01.svg
+PASS SVG parse evidence/rc1/OF-G02.svg
+PASS SVG parse evidence/rc1/OF-G03.svg
+PASS SVG parse evidence/rc1/OF-G04.svg
+PASS SVG parse evidence/rc1/OF-G05.svg
+PASS SVG parse evidence/rc1/OF-G06.svg
+PASS SVG parse evidence/rc1/OF-G07.svg
+PASS SVG parse evidence/rc1/OF-G08.svg
+PASS SVG parse evidence/rc1/OF-S01.svg
+PASS SVG parse evidence/rc1/OF-S02.svg
+PASS SVG parse evidence/rc1/OF-S03.svg
+PASS SVG parse evidence/rc1/OF-S04.svg
+PASS SVG parse evidence/rc1/OF-S05.svg
+PASS SVG parse evidence/rc1/OF-S06.svg
+PASS SVG parse evidence/rc1/OF-S07.svg
+PASS SVG parse evidence/rc1/OF-S08.svg
+PASS SVG parse evidence/rc1/OF-S09.svg
+PASS SVG parse frontend/assets/models/OF-G01.svg
+PASS SVG parse frontend/assets/models/OF-G02.svg
+PASS SVG parse frontend/assets/models/OF-G03.svg
+PASS SVG parse frontend/assets/models/OF-G04.svg
+PASS SVG parse frontend/assets/models/OF-G05.svg
+PASS SVG parse frontend/assets/models/OF-G06.svg
+PASS SVG parse frontend/assets/models/OF-G07.svg
+PASS SVG parse frontend/assets/models/OF-G08.svg
+PASS SVG parse frontend/assets/models/OF-S01.svg
+PASS SVG parse frontend/assets/models/OF-S02.svg
+PASS SVG parse frontend/assets/models/OF-S03.svg
+PASS SVG parse frontend/assets/models/OF-S04.svg
+PASS SVG parse frontend/assets/models/OF-S05.svg
+PASS SVG parse frontend/assets/models/OF-S06.svg
+PASS SVG parse frontend/assets/models/OF-S07.svg
+PASS SVG parse frontend/assets/models/OF-S08.svg
+PASS SVG parse frontend/assets/models/OF-S09.svg
+PASS unique HTML IDs 115 all literal JS ID references resolved 95 9 workspace routes
+TOTAL Python 26; JavaScript 8; SVG 37; source structure PASS; no browser rendering claim

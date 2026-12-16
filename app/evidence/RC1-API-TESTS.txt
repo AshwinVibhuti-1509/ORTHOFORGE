@@ -1,0 +1,20 @@
+PASS rejection 403 /api/project
+PASS rejection 403 /api/project
+PASS rejection 403 /api/project
+PASS rejection 400 /api/project?model=unknown
+PASS rejection 400 /api/project?model=upload
+PASS rejection 422 /api/project?model=upload
+PASS concurrent CAD request rejected
+PASS oversize upload declared length rejected
+PASS OF-S04 genuine worker + mesh + SVG + PDF
+PASS same frozen generated STEP source across hidden-line comparison
+PASS same uploaded source hidden/convention/scale change
+PASS static /
+PASS static /style.css
+PASS static /app.js
+PASS static /learning.js
+PASS static /viewport.js
+PASS static /lab.js
+PASS static /sheet.js
+Actual API checks: 18
+Completed checks before cleanup: 18

@@ -1,0 +1,746 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "packages": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "fastapi": "0.128.2",
+    "uvicorn": "0.48.0",
+    "reportlab": "4.4.9",
+    "pypdf": "5.9.0"
+  },
+  "freecad_imported": false,
+  "fixtures": {
+    "OF-S01": {
+      "dimensions": [
+        60.0,
+        40.0,
+        30.0
+      ],
+      "volume": 72000.0,
+      "solid_count": 1,
+      "valid": true,
+      "step_sha256": "a7a6839d5886ec8326e666b51c5da1c2ec7d17b0f7f3cbc64a2786a305e718a8",
+      "scale": 1,
+      "edge_counts": {
+        "Front": {
+          "visible": 4,
+          "hidden": 0
+        },
+        "Top": {
+          "visible": 4,
+          "hidden": 0
+        },
+        "Right": {
+          "visible": 4,
+          "hidden": 0
+        },
+        "Left": {
+          "visible": 4,
+          "hidden": 0
+        }
+      },
+      "model_checks_pass": true,
+      "svg_checks_pass": true,
+      "pdf_checks": {
+        "pages": 1,
+        "page_mm": [
+          297,
+          210
+        ],
+        "vector_strokes": 18,
+        "scope": "structure and page size; not independent PDF feature or physical print certification"
+      },
+      "oracle_records": 4,
+      "source_unchanged": true
+    },
+    "OF-S02": {
+      "dimensions": [
+        70.0,
+        40.0,
+        35.0
+      ],
+      "volume": 62000.0,
+      "solid_count": 1,
+      "valid": true,
+      "step_sha256": "2620d145f87a47a7f8b3c74d1975effecac94b687d9caaa7c8e8ac997c02d8db",
+      "scale": 1,
+      "edge_counts": {
+        "Front": {
+          "visible": 6,
+          "hidden": 0
+        },
+        "Top": {
+          "visible": 7,
+          "hidden": 0
+        },
+        "Right": {
+          "visible": 7,
+          "hidden": 0
+        },
+        "Left": {
+          "visible": 4,
+          "hidden": 1
+        }
+      },
+      "model_checks_pass": true,
+      "svg_checks_pass": true,
+      "pdf_checks": {
+        "pages": 1,
+        "page_mm": [
+          297,
+          210
+        ],
+        "vector_strokes": 27,
+        "scope": "structure and page size; not independent PDF feature or physical print certification"
+      },
+      "oracle_records": 4,
+      "source_unchanged": true
+    },
+    "OF-S03": {
+      "dimensions": [
+        70.0,
+        50.0,
+        20.0
+      ],
+      "volume": 43000.0,
+      "solid_count": 1,
+      "valid": true,
+      "step_sha256": "aacb1c19a87931e8dd306eea91a4295d5adfa094d3a7fdd7fbcf81c00dca496a",
+      "scale": 1,
+      "edge_counts": {
+        "Front": {
+          "visible": 4,
+          "hidden": 1
+        },
+        "Top": {
+          "visible": 6,
+          "hidden": 0
+        },
+        "Right": {
+          "visible": 7,
+          "hidden": 0
+        },
+        "Left": {
+          "visible": 4,
+          "hidden": 1
+        }
+      },
+      "model_checks_pass": true,
+      "svg_checks_pass": true,
+      "pdf_checks": {
+        "pages": 1,
+        "page_mm": [
+          297,
+          210
+        ],
+        "vector_strokes": 25,
+        "scope": "structure and page size; not independent PDF feature or physical print certification"
+      },
+      "oracle_records": 4,
+      "source_unchanged": true
+    },
+    "OF-S04": {
+      "dimensions": [
+        60.0,
+        40.0,
+        30.0
+      ],
+      "volume": 63957.52280680995,
+      "solid_count": 1,
+      "valid": true,
+      "step_sha256": "3dc6ea2d1ccfb241dd90197fa934882eb594c3d33bb3452410456ac06bc1bc47",
+      "scale": 1,
+      "edge_counts": {
+        "Front": {
+          "visible": 5,
+          "hidden": 0
+        },
+        "Top": {
+          "visible": 4,
+          "hidden": 2
+        },
+        "Right": {
+          "visible": 4,
+          "hidden": 2
+        },
+        "Left": {
+          "visible": 4,
+          "hidden": 2
+        }
+      },
+      "model_checks_pass": true,
+      "svg_checks_pass": true,
+      "pdf_checks": {
+        "pages": 1,
+        "page_mm": [
+          297,
+          210
+        ],
+        "vector_strokes": 25,
+        "scope": "structure and page size; not independent PDF feature or physical print certification"
+      },
+      "oracle_records": 7,
+      "source_unchanged": true
+    },
+    "OF-S05": {
+      "dimensions": [
+        60.0,
+        40.0,
+        30.0
+      ],
+      "volume": 69229.11527953386,
+      "solid_count": 1,
+      "valid": true,
+      "step_sha256": "32297f795b8e8cdc7e941ce24c81183f29f38e6f3e9c68b6fd2b12dd484ef44e",
+      "scale": 1,
+      "edge_counts": {
+        "Front": {
+          "visible": 4,
+          "hidden": 3
+        },
+        "Top": {
+          "visible": 5,
+          "hidden": 0
+        },
+        "Right": {
+          "visible": 4,
+          "hidden": 4
+        },
+        "Left": {
+          "visible": 4,
+          "hidden": 4
+        }
+      },
+      "model_checks_pass": true,
+      "svg_checks_pass": true,
+      "pdf_checks": {
+        "pages": 1,
+        "page_mm": [
+          297,
+          210
+        ],
+        "vector_strokes": 30,
+        "scope": "structure and page size; not independent PDF feature or physical print certification"
+      },
+      "oracle_records": 4,
+      "source_unchanged": true
+    },
+    "OF-S06": {
+      "dimensions": [
+        40.0,
+        40.0,
+        50.0
+      ],
+      "volume": 62831.853071795864,
+      "solid_count": 1,
+      "valid": true,
+      "step_sha256": "3fb6129487355e6f21858053093d7b776bc16066ed6c62b00b9c6f8a656cebab",
+      "scale": 1,
+      "edge_counts": {
+        "Front": {
+          "visible": 4,
+          "hidden": 0
+        },
+        "Top": {
+          "visible": 1,
+          "hidden": 0
+        },
+        "Right": {
+          "visible": 6,
+          "hidden": 0
+        },
+        "Left": {
+          "visible": 4,
+          "hidden": 0
+        }
+      },
+      "model_checks_pass": true,
+      "svg_checks_pass": true,
+      "pdf_checks": {
+        "pages": 1,
+        "page_mm": [
+          297,
+          210
+        ],
+        "vector_strokes": 17,
+        "scope": "structure and page size; not independent PDF feature or physical print certification"
+      },
+      "oracle_records": 4,
+      "source_unchanged": true
+    },
+    "OF-S07": {
+      "dimensions": [
+        60.0,
+        40.0,
+        45.0
+      ],
+      "volume": 54000.0,
+      "solid_count": 1,
+      "valid": true,
+      "step_sha256": "a0c764d120ac01690d9231d66149aa08cc024d5a52443e777f9dac5d4a68b8aa",
+      "scale": 1,
+      "edge_counts": {
+        "Front": {
+          "visible": 3,
+          "hidden": 0
+        },
+        "Top": {
+          "visible": 4,
+          "hidden": 0
+        },
+        "Right": {
+          "visible": 4,
+          "hidden": 0
+        },
+        "Left": {
+          "visible": 4,
+          "hidden": 0
+        }
+      },
+      "model_checks_pass": true,
+      "svg_checks_pass": true,
+      "pdf_checks": {
+        "pages": 1,
+        "page_mm": [
+          297,
+          210
+        ],
+        "vector_strokes": 17,
+        "scope": "structure and page size; not independent PDF feature or physical print certification"
+      },
+      "oracle_records": 4,
+      "source_unchanged": true
+    },
+    "OF-S08": {
+      "dimensions": [
+        90.0,
+        60.0,
+        40.0
+      ],
+      "volume": 139418.40734641094,
+      "solid_count": 1,
+      "valid": true,
+      "step_sha256": "0dd01fb28f2e1aff7c10a901e88b3ce8ec45af8684c138f42a3abbb6e175d110",
+      "scale": 1,
+      "edge_counts": {
+        "Front": {
+          "visible": 6,
+          "hidden": 5
+        },
+        "Top": {
+          "visible": 12,
+          "hidden": 0
+        },
+        "Right": {
+          "visible": 7,
+          "hidden": 5
+        },
+        "Left": {
+          "visible": 4,
+          "hidden": 6
+        }
+      },
+      "model_checks_pass": true,
+      "svg_checks_pass": true,
+      "pdf_checks": {
+        "pages": 1,
+        "page_mm": [
+          297,
+          210
+        ],
+        "vector_strokes": 47,
+        "scope": "structure and page size; not independent PDF feature or physical print certification"
+      },
+      "oracle_records": 8,
+      "source_unchanged": true
+    },
+    "OF-S09": {
+      "dimensions": [
+        48.0,
+        32.0,
+        28.0
+      ],
+      "volume": 41688.0,
+      "solid_count": 1,
+      "valid": true,
+      "step_sha256": "8cc558cf33ebb722d8a00bd9b182ae2123151a3a1b5b69c96b6106eb37b75b71",
+      "scale": 1,
+      "edge_counts": {
+        "Front": {
+          "visible": 8,
+          "hidden": 0
+        },
+        "Top": {
+          "visible": 4,
+          "hidden": 3
+        },
+        "Right": {
+          "visible": 4,
+          "hidden": 3
+        },
+        "Left": {
+          "visible": 4,
+          "hidden": 3
+        }
+      },
+      "model_checks_pass": true,
+      "svg_checks_pass": true,
+      "pdf_checks": {
+        "pages": 1,
+        "page_mm": [
+          297,
+          210
+        ],
+        "vector_strokes": 31,
+        "scope": "structure and page size; not independent PDF feature or physical print certification"
+      },
+      "oracle_records": 13,
+      "source_unchanged": true
+    },
+    "OF-G01": {
+      "dimensions": [
+        100.0,
+        60.0,
+        40.0
+      ],
+      "volume": 240000.0,
+      "solid_count": 1,
+      "valid": true,
+      "step_sha256": "7533944bf4c6eb88f347427010025a0679cb4bbc32842221d86abdfc8b157f73",
+      "scale": 1,
+      "edge_counts": {
+        "Front": {
+          "visible": 4,
+          "hidden": 0
+        },
+        "Top": {
+          "visible": 4,
+          "hidden": 0
+        },
+        "Right": {
+          "visible": 4,
+          "hidden": 0
+        },
+        "Left": {
+          "visible": 4,
+          "hidden": 0
+        }
+      },
+      "model_checks_pass": true,
+      "svg_checks_pass": true,
+      "pdf_checks": {
+        "pages": 1,
+        "page_mm": [
+          297,
+          210
+        ],
+        "vector_strokes": 18,
+        "scope": "structure and page size; not independent PDF feature or physical print certification"
+      },
+      "oracle_records": 4,
+      "source_unchanged": true
+    },
+    "OF-G02": {
+      "dimensions": [
+        100.0,
+        60.0,
+        40.0
+      ],
+      "volume": 168000.0,
+      "solid_count": 1,
+      "valid": true,
+      "step_sha256": "e1daa1dffbb7c82ba6326dda1015b1ba0c4dc57301d762c4a42c7eef61e2e273",
+      "scale": 1,
+      "edge_counts": {
+        "Front": {
+          "visible": 6,
+          "hidden": 0
+        },
+        "Top": {
+          "visible": 7,
+          "hidden": 0
+        },
+        "Right": {
+          "visible": 7,
+          "hidden": 0
+        },
+        "Left": {
+          "visible": 4,
+          "hidden": 1
+        }
+      },
+      "model_checks_pass": true,
+      "svg_checks_pass": true,
+      "pdf_checks": {
+        "pages": 1,
+        "page_mm": [
+          297,
+          210
+        ],
+        "vector_strokes": 27,
+        "scope": "structure and page size; not independent PDF feature or physical print certification"
+      },
+      "oracle_records": 4,
+      "source_unchanged": true
+    },
+    "OF-G03": {
+      "dimensions": [
+        100.0,
+        60.0,
+        30.0
+      ],
+      "volume": 107999.99999999999,
+      "solid_count": 1,
+      "valid": true,
+      "step_sha256": "a490c9897b7c996b1f413043a64d8695443f6a446d084afcae056526842a01a0",
+      "scale": 1,
+      "edge_counts": {
+        "Front": {
+          "visible": 4,
+          "hidden": 1
+        },
+        "Top": {
+          "visible": 6,
+          "hidden": 0
+        },
+        "Right": {
+          "visible": 7,
+          "hidden": 0
+        },
+        "Left": {
+          "visible": 4,
+          "hidden": 1
+        }
+      },
+      "model_checks_pass": true,
+      "svg_checks_pass": true,
+      "pdf_checks": {
+        "pages": 1,
+        "page_mm": [
+          297,
+          210
+        ],
+        "vector_strokes": 25,
+        "scope": "structure and page size; not independent PDF feature or physical print certification"
+      },
+      "oracle_records": 4,
+      "source_unchanged": true
+    },
+    "OF-G04": {
+      "dimensions": [
+        100.0,
+        60.0,
+        40.0
+      ],
+      "volume": 227433.62938564038,
+      "solid_count": 1,
+      "valid": true,
+      "step_sha256": "e2234ad485a9028469ec74a307df5f7c58039492391c7acb0927f6a9e810a2cc",
+      "scale": 1,
+      "edge_counts": {
+        "Front": {
+          "visible": 4,
+          "hidden": 2
+        },
+        "Top": {
+          "visible": 5,
+          "hidden": 0
+        },
+        "Right": {
+          "visible": 4,
+          "hidden": 2
+        },
+        "Left": {
+          "visible": 4,
+          "hidden": 2
+        }
+      },
+      "model_checks_pass": true,
+      "svg_checks_pass": true,
+      "pdf_checks": {
+        "pages": 1,
+        "page_mm": [
+          297,
+          210
+        ],
+        "vector_strokes": 25,
+        "scope": "structure and page size; not independent PDF feature or physical print certification"
+      },
+      "oracle_records": 7,
+      "source_unchanged": true
+    },
+    "OF-G05": {
+      "dimensions": [
+        100.0,
+        60.0,
+        40.0
+      ],
+      "volume": 236230.0888156921,
+      "solid_count": 1,
+      "valid": true,
+      "step_sha256": "4c9a311e2d4543c89344bf1c3fbaee548dfba7cb75de432d435fe1a76ff13aa7",
+      "scale": 1,
+      "edge_counts": {
+        "Front": {
+          "visible": 4,
+          "hidden": 3
+        },
+        "Top": {
+          "visible": 5,
+          "hidden": 0
+        },
+        "Right": {
+          "visible": 4,
+          "hidden": 4
+        },
+        "Left": {
+          "visible": 4,
+          "hidden": 4
+        }
+      },
+      "model_checks_pass": true,
+      "svg_checks_pass": true,
+      "pdf_checks": {
+        "pages": 1,
+        "page_mm": [
+          297,
+          210
+        ],
+        "vector_strokes": 30,
+        "scope": "structure and page size; not independent PDF feature or physical print certification"
+      },
+      "oracle_records": 10,
+      "source_unchanged": true
+    },
+    "OF-G06": {
+      "dimensions": [
+        50.0,
+        50.0,
+        70.0
+      ],
+      "volume": 137444.6785945535,
+      "solid_count": 1,
+      "valid": true,
+      "step_sha256": "6feed95e1a96312041bc2de0388cf9d480fb414af1363d6b567c34be3af548fa",
+      "scale": 0.5,
+      "edge_counts": {
+        "Front": {
+          "visible": 4,
+          "hidden": 0
+        },
+        "Top": {
+          "visible": 1,
+          "hidden": 0
+        },
+        "Right": {
+          "visible": 6,
+          "hidden": 0
+        },
+        "Left": {
+          "visible": 4,
+          "hidden": 0
+        }
+      },
+      "model_checks_pass": true,
+      "svg_checks_pass": true,
+      "pdf_checks": {
+        "pages": 1,
+        "page_mm": [
+          297,
+          210
+        ],
+        "vector_strokes": 17,
+        "scope": "structure and page size; not independent PDF feature or physical print certification"
+      },
+      "oracle_records": 4,
+      "source_unchanged": true
+    },
+    "OF-G07": {
+      "dimensions": [
+        100.0,
+        60.0,
+        60.0
+      ],
+      "volume": 240000.0,
+      "solid_count": 1,
+      "valid": true,
+      "step_sha256": "ecdecdfceb99c32dd231fa6ad0881b373f32f3caee0bf04b3ad2eb399d024752",
+      "scale": 0.5,
+      "edge_counts": {
+        "Front": {
+          "visible": 4,
+          "hidden": 0
+        },
+        "Top": {
+          "visible": 4,
+          "hidden": 0
+        },
+        "Right": {
+          "visible": 4,
+          "hidden": 1
+        },
+        "Left": {
+          "visible": 7,
+          "hidden": 0
+        }
+      },
+      "model_checks_pass": true,
+      "svg_checks_pass": true,
+      "pdf_checks": {
+        "pages": 1,
+        "page_mm": [
+          297,
+          210
+        ],
+        "vector_strokes": 22,
+        "scope": "structure and page size; not independent PDF feature or physical print certification"
+      },
+      "oracle_records": 4,
+      "source_unchanged": true
+    },
+    "OF-G08": {
+      "dimensions": [
+        100.0,
+        60.0,
+        40.0
+      ],
+      "volume": 157557.52280681126,
+      "solid_count": 1,
+      "valid": true,
+      "step_sha256": "ab386f454fb17f4c4048308320dd2d3ed04184fdfed5635e74049f2f996f58f4",
+      "scale": 1,
+      "edge_counts": {
+        "Front": {
+          "visible": 6,
+          "hidden": 5
+        },
+        "Top": {
+          "visible": 12,
+          "hidden": 0
+        },
+        "Right": {
+          "visible": 7,
+          "hidden": 5
+        },
+        "Left": {
+          "visible": 4,
+          "hidden": 6
+        }
+      },
+      "model_checks_pass": true,
+      "svg_checks_pass": true,
+      "pdf_checks": {
+        "pages": 1,
+        "page_mm": [
+          297,
+          210
+        ],
+        "vector_strokes": 47,
+        "scope": "structure and page size; not independent PDF feature or physical print certification"
+      },
+      "oracle_records": 10,
+      "source_unchanged": true
+    }
+  }
+}

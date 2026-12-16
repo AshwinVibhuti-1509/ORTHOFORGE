@@ -1,0 +1,70 @@
+TAP version 13
+# Subtest: all 601 coordinate ticks and invalid range
+ok 1 - all 601 coordinate ticks and invalid range
+  ---
+  duration_ms: 2.886472
+  type: 'test'
+  ...
+# Subtest: cardinal frames and convention-aware plane placement
+ok 2 - cardinal frames and convention-aware plane placement
+  ---
+  duration_ms: 2.123685
+  type: 'test'
+  ...
+# Subtest: browser unfolding matches frozen independent Python implementation
+ok 3 - browser unfolding matches frozen independent Python implementation
+  ---
+  duration_ms: 157.756716
+  type: 'test'
+  ...
+# Subtest: animation interpolation, pause, replay and reset
+ok 4 - animation interpolation, pause, replay and reset
+  ---
+  duration_ms: 0.994513
+  type: 'test'
+  ...
+# Subtest: global WebGL camera basis is orthonormal and right-handed
+ok 5 - global WebGL camera basis is orthonormal and right-handed
+  ---
+  duration_ms: 1.115625
+  type: 'test'
+  ...
+# Subtest: all 17 categories and schematic resources
+ok 6 - all 17 categories and schematic resources
+  ---
+  duration_ms: 0.529142
+  type: 'test'
+  ...
+# Subtest: challenge answers match independent arithmetic and projection
+ok 7 - challenge answers match independent arithmetic and projection
+  ---
+  duration_ms: 0.269259
+  type: 'test'
+  ...
+# Subtest: guide failures do not advance and reset clears comparison
+ok 8 - guide failures do not advance and reset clears comparison
+  ---
+  duration_ms: 0.176148
+  type: 'test'
+  ...
+# Subtest: hidden comparisons require same source, observer, convention and actual scale
+ok 9 - hidden comparisons require same source, observer, convention and actual scale
+  ---
+  duration_ms: 1.04349
+  type: 'test'
+  ...
+# Subtest: palette text contrast
+ok 10 - palette text contrast
+  ---
+  duration_ms: 0.664129
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 279.129475

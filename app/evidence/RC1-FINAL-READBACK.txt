@@ -1,0 +1,17 @@
+OF-S01 PASS final restricted SVG grammar + actual PDF stroke count
+OF-S02 PASS final restricted SVG grammar + actual PDF stroke count
+OF-S03 PASS final restricted SVG grammar + actual PDF stroke count
+OF-S04 PASS final restricted SVG grammar + actual PDF stroke count
+OF-S05 PASS final restricted SVG grammar + actual PDF stroke count
+OF-S06 PASS final restricted SVG grammar + actual PDF stroke count
+OF-S07 PASS final restricted SVG grammar + actual PDF stroke count
+OF-S08 PASS final restricted SVG grammar + actual PDF stroke count
+OF-S09 PASS final restricted SVG grammar + actual PDF stroke count
+OF-G01 PASS final restricted SVG grammar + actual PDF stroke count
+OF-G02 PASS final restricted SVG grammar + actual PDF stroke count
+OF-G03 PASS final restricted SVG grammar + actual PDF stroke count
+OF-G04 PASS final restricted SVG grammar + actual PDF stroke count
+OF-G05 PASS final restricted SVG grammar + actual PDF stroke count
+OF-G06 PASS final restricted SVG grammar + actual PDF stroke count
+OF-G07 PASS final restricted SVG grammar + actual PDF stroke count
+OF-G08 PASS final restricted SVG grammar + actual PDF stroke count

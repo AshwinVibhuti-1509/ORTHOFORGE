@@ -1,0 +1,17 @@
+OF-S01 PASS: frozen STEP, genuine HLR, preserved SVG/PDF
+OF-S02 PASS: frozen STEP, genuine HLR, preserved SVG/PDF
+OF-S03 PASS: frozen STEP, genuine HLR, preserved SVG/PDF
+OF-S04 PASS: frozen STEP, genuine HLR, preserved SVG/PDF
+OF-S05 PASS: frozen STEP, genuine HLR, preserved SVG/PDF
+OF-S06 PASS: frozen STEP, genuine HLR, preserved SVG/PDF
+OF-S07 PASS: frozen STEP, genuine HLR, preserved SVG/PDF
+OF-S08 PASS: frozen STEP, genuine HLR, preserved SVG/PDF
+OF-S09 PASS: frozen STEP, genuine HLR, preserved SVG/PDF
+OF-G01 PASS: frozen STEP, genuine HLR, preserved SVG/PDF
+OF-G02 PASS: frozen STEP, genuine HLR, preserved SVG/PDF
+OF-G03 PASS: frozen STEP, genuine HLR, preserved SVG/PDF
+OF-G04 PASS: frozen STEP, genuine HLR, preserved SVG/PDF
+OF-G05 PASS: frozen STEP, genuine HLR, preserved SVG/PDF
+OF-G06 PASS: frozen STEP, genuine HLR, preserved SVG/PDF
+OF-G07 PASS: frozen STEP, genuine HLR, preserved SVG/PDF
+OF-G08 PASS: frozen STEP, genuine HLR, preserved SVG/PDF

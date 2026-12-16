@@ -1,0 +1,1 @@
+{"name":"orthoforge-web-studio","version":"2.0.0-rc.2.ux.1.academic.1","private":true,"type":"module","scripts":{"test":"node --test ../tests/frontend.test.mjs ../tests/workstation.test.mjs ../tests/academic.test.mjs"}}

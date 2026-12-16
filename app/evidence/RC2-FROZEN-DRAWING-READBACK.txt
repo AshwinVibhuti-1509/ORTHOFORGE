@@ -1,0 +1,18 @@
+OF-S01 PASS: preserved STEP + new RC2 verification of frozen RC1 SVG/PDF
+OF-S02 PASS: preserved STEP + new RC2 verification of frozen RC1 SVG/PDF
+OF-S03 PASS: preserved STEP + new RC2 verification of frozen RC1 SVG/PDF
+OF-S04 PASS: preserved STEP + new RC2 verification of frozen RC1 SVG/PDF
+OF-S05 PASS: preserved STEP + new RC2 verification of frozen RC1 SVG/PDF
+OF-S06 PASS: preserved STEP + new RC2 verification of frozen RC1 SVG/PDF
+OF-S07 PASS: preserved STEP + new RC2 verification of frozen RC1 SVG/PDF
+OF-S08 PASS: preserved STEP + new RC2 verification of frozen RC1 SVG/PDF
+OF-S09 PASS: preserved STEP + new RC2 verification of frozen RC1 SVG/PDF
+OF-G01 PASS: preserved STEP + new RC2 verification of frozen RC1 SVG/PDF
+OF-G02 PASS: preserved STEP + new RC2 verification of frozen RC1 SVG/PDF
+OF-G03 PASS: preserved STEP + new RC2 verification of frozen RC1 SVG/PDF
+OF-G04 PASS: preserved STEP + new RC2 verification of frozen RC1 SVG/PDF
+OF-G05 PASS: preserved STEP + new RC2 verification of frozen RC1 SVG/PDF
+OF-G06 PASS: preserved STEP + new RC2 verification of frozen RC1 SVG/PDF
+OF-G07 PASS: preserved STEP + new RC2 verification of frozen RC1 SVG/PDF
+OF-G08 PASS: preserved STEP + new RC2 verification of frozen RC1 SVG/PDF
+Verified preserved drawings: 17

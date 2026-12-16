@@ -1,0 +1,9 @@
+{
+  "shared/orthoforge/domain/projection.py": true,
+  "shared/orthoforge/domain/layout.py": true,
+  "shared/orthoforge/domain/fixtures.py": true,
+  "tests/geometry_compare.py": true,
+  "tests/native_oracles.py": true,
+  "fixtures/SERIES-G-SPECIFICATIONS.json": true,
+  "fixtures/SERIES-S-SPECIFICATIONS.json": true
+}

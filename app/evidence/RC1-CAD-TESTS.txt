@@ -1,0 +1,25 @@
+test_actual_svg_scale_and_placement (test_cad.CAD.test_actual_svg_scale_and_placement) ... ok
+test_admission (test_cad.CAD.test_admission) ... ok
+test_complete_three_fixtures (test_cad.CAD.test_complete_three_fixtures) ... ok
+test_export (test_cad.CAD.test_export) ... ok
+test_invariance (test_cad.CAD.test_invariance) ... ok
+test_no_freecad (test_cad.CAD.test_no_freecad) ... ok
+test_orientation (test_cad.CAD.test_orientation) ... ok
+test_roundtrip_and_oracles (test_cad.CAD.test_roundtrip_and_oracles) ... ok
+test_cancelled_worker_is_reaped (test_security.Security.test_cancelled_worker_is_reaped) ... ok
+test_stream_size_without_length (test_security.Security.test_stream_size_without_length) ... ok
+test_upload_deadline (test_security.Security.test_upload_deadline) ... ok
+test_all_orientations_and_invariance (test_web_rc.ExpandedCAD.test_all_orientations_and_invariance) ... ok
+test_all_roundtrips (test_web_rc.ExpandedCAD.test_all_roundtrips) ... ok
+test_circular_subtraction (test_web_rc.ExpandedCAD.test_circular_subtraction) ... ok
+test_genuine_partial_circles (test_web_rc.ExpandedCAD.test_genuine_partial_circles) ... ok
+test_mixed_topology_direct_and_step (test_web_rc.ExpandedCAD.test_mixed_topology_direct_and_step) ... ok
+test_serialized_svg_mutation (test_web_rc.ExpandedCAD.test_serialized_svg_mutation) ... ok
+test_unsupported_ellipse_fails_closed (test_web_rc.ExpandedCAD.test_unsupported_ellipse_fails_closed) ... ok
+test_worker_nonzero_exit (test_web_rc.ExpandedCAD.test_worker_nonzero_exit) ... ok
+test_worker_timeout_and_cleanup (test_web_rc.ExpandedCAD.test_worker_timeout_and_cleanup) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 14.775s
+
+OK

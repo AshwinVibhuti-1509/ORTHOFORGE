@@ -1,0 +1,18 @@
+{
+  "linux": {
+    "locked_packages": 58,
+    "installed_metadata_edges_checked": 79,
+    "unavailable_host_metadata": [],
+    "issues": [],
+    "windows_wheel_resolution_executed": false
+  },
+  "win32": {
+    "locked_packages": 59,
+    "installed_metadata_edges_checked": 80,
+    "unavailable_host_metadata": [
+      "colorama"
+    ],
+    "issues": [],
+    "windows_wheel_resolution_executed": false
+  }
+}

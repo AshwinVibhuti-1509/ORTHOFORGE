@@ -1,0 +1,401 @@
+[
+  {
+    "photo": 1,
+    "filename": "WhatsApp Image 2026-12-14 at 20.01.41(1).jpeg",
+    "source_sha256": "04715c930bc8b48d48b9ac8f422349cde64ed2b9ee170f69c47cf1225f732d77",
+    "coverage": "Introductory mounting bracket, isometric + RSV/FV/TV",
+    "primary_figures": [
+      "RV-EX-01"
+    ],
+    "annotations_by_figure": {
+      "RV-EX-01": [
+        "89",
+        "130",
+        "R24",
+        "R12.5",
+        "R14",
+        "Ø48",
+        "119",
+        "19",
+        "75",
+        "12",
+        "56",
+        "128",
+        "R24",
+        "R18",
+        "R9",
+        "R45",
+        "R35",
+        "R18"
+      ]
+    }
+  },
+  {
+    "photo": 2,
+    "filename": "WhatsApp Image 2026-12-14 at 20.01.50(1).jpeg",
+    "source_sha256": "fe663aa5192c8021f575a1eeb8f6b2513d408dc57e1389f48918d31ce7a8be0c",
+    "coverage": "Section 6.5 upper and lower alphabet-labelled solids; partial neighboring ISO page",
+    "primary_figures": [
+      "RV-EX-02",
+      "RV-EX-03"
+    ],
+    "annotations_by_figure": {
+      "RV-EX-02": [],
+      "RV-EX-03": []
+    }
+  },
+  {
+    "photo": 3,
+    "filename": "WhatsApp Image 2026-12-14 at 20.01.56(1).jpeg",
+    "source_sha256": "6881a3d1bb316c17e29edb40033b2252167830e66b6a58358c6dd2f8c5e7156a",
+    "coverage": "Section 6.6 upper/lower examples; partial neighboring ISO_4",
+    "primary_figures": [
+      "RV-EX-04",
+      "RV-EX-05"
+    ],
+    "annotations_by_figure": {
+      "RV-EX-04": [
+        "24",
+        "27",
+        "24",
+        "10",
+        "15",
+        "45",
+        "60",
+        "24",
+        "12",
+        "24",
+        "8",
+        "23",
+        "24",
+        "15",
+        "8",
+        "10"
+      ],
+      "RV-EX-05": [
+        "100",
+        "64",
+        "75",
+        "25",
+        "32",
+        "32",
+        "12",
+        "40",
+        "9",
+        "38",
+        "19",
+        "30",
+        "24",
+        "38"
+      ]
+    }
+  },
+  {
+    "photo": 4,
+    "filename": "WhatsApp Image 2026-12-14 at 20.02.01(1).jpeg",
+    "source_sha256": "6cd5a532f157acd407733b0560b792ea5c454c9e3ee1fe78bea7d4c2168bd33f",
+    "coverage": "Section 6.7 ISO_1–3",
+    "primary_figures": [
+      "RV-ISO-01",
+      "RV-ISO-02",
+      "RV-ISO-03"
+    ],
+    "annotations_by_figure": {
+      "RV-ISO-01": [
+        "90",
+        "80",
+        "40 base width",
+        "15",
+        "5",
+        "R20",
+        "Ø20",
+        "40 center height",
+        "10 rib",
+        "45°",
+        "Ø15",
+        "25",
+        "20",
+        "R5 (two blends)"
+      ],
+      "RV-ISO-02": [
+        "70",
+        "60",
+        "20",
+        "12",
+        "14",
+        "2×Ø14",
+        "Ø16",
+        "R30",
+        "R16",
+        "R6",
+        "20"
+      ],
+      "RV-ISO-03": [
+        "115",
+        "30",
+        "35",
+        "30",
+        "10",
+        "20",
+        "25",
+        "20",
+        "55",
+        "35",
+        "R55",
+        "2×Ø12",
+        "12",
+        "20",
+        "5",
+        "15"
+      ]
+    }
+  },
+  {
+    "photo": 5,
+    "filename": "WhatsApp Image 2026-12-14 at 20.02.06(1).jpeg",
+    "source_sha256": "060a3d682a368e8deae289036e992248e3b093ca25ddd43b79a92ec6d37067d2",
+    "coverage": "ISO_4–5; repeat ISO_3 text",
+    "primary_figures": [
+      "RV-ISO-04",
+      "RV-ISO-05"
+    ],
+    "annotations_by_figure": {
+      "RV-ISO-04": [
+        "65",
+        "41",
+        "12",
+        "48",
+        "R17",
+        "6",
+        "17",
+        "R16",
+        "44 CC",
+        "R6",
+        "21",
+        "3×Ø12",
+        "44"
+      ],
+      "RV-ISO-05": [
+        "100",
+        "38",
+        "30",
+        "15",
+        "40",
+        "R15",
+        "Ø12 hole 15 deep",
+        "R5",
+        "22",
+        "24",
+        "24",
+        "22",
+        "16",
+        "38",
+        "24",
+        "6",
+        "9",
+        "R unspecified"
+      ]
+    }
+  },
+  {
+    "photo": 6,
+    "filename": "WhatsApp Image 2026-12-14 at 20.02.14(1).jpeg",
+    "source_sha256": "937571244416f8f733185a05277121ecc474ee422595eeb99b7aad373b8dd694",
+    "coverage": "ISO_6–7; partial neighboring ORTH_1/2",
+    "primary_figures": [
+      "RV-ISO-06",
+      "RV-ISO-07"
+    ],
+    "annotations_by_figure": {
+      "RV-ISO-06": [
+        "142",
+        "100",
+        "60",
+        "30",
+        "15",
+        "12",
+        "42",
+        "25",
+        "6",
+        "R12",
+        "R8",
+        "4 holes Ø10",
+        "Ø12",
+        "20"
+      ],
+      "RV-ISO-07": [
+        "50",
+        "70",
+        "60",
+        "18",
+        "R25",
+        "Ø22 (three)",
+        "40",
+        "50",
+        "Ø36",
+        "70 tube length",
+        "10 (two)",
+        "R5"
+      ]
+    }
+  },
+  {
+    "photo": 7,
+    "filename": "WhatsApp Image 2026-12-14 at 20.02.18(1).jpeg",
+    "source_sha256": "9ff53a99711b1d4b2223c29fca4249cc094afee94b0e1fc42cb56123c3087263",
+    "coverage": "ISO_8; repeat ISO_7 text and partial neighboring ORTH_3",
+    "primary_figures": [
+      "RV-ISO-08"
+    ],
+    "annotations_by_figure": {
+      "RV-ISO-08": [
+        "Ø50",
+        "Ø30",
+        "R15",
+        "R8",
+        "R10",
+        "20",
+        "40",
+        "15",
+        "20",
+        "35",
+        "2×Ø10",
+        "15",
+        "15"
+      ]
+    }
+  },
+  {
+    "photo": 8,
+    "filename": "WhatsApp Image 2026-12-14 at 20.02.23(1).jpeg",
+    "source_sha256": "5cf24aa8b21ad0461c161502e930f9a995c8c838748885650f14111a8ec70426",
+    "coverage": "ORTH_1a–1d; partial lower ORTH_2–3",
+    "primary_figures": [
+      "RV-ORTH-01A",
+      "RV-ORTH-01B",
+      "RV-ORTH-01C",
+      "RV-ORTH-01D"
+    ],
+    "annotations_by_figure": {
+      "RV-ORTH-01A": [
+        "250+250+250",
+        "900",
+        "500",
+        "300",
+        "150",
+        "150"
+      ],
+      "RV-ORTH-01B": [
+        "100",
+        "60",
+        "65",
+        "40",
+        "30",
+        "30",
+        "30"
+      ],
+      "RV-ORTH-01C": [
+        "120",
+        "80",
+        "20",
+        "20",
+        "40",
+        "60 (upper flat width)",
+        "60 (handwritten side span)",
+        "18",
+        "25",
+        "10"
+      ],
+      "RV-ORTH-01D": [
+        "100",
+        "80",
+        "42",
+        "16",
+        "20",
+        "40",
+        "30",
+        "10",
+        "15",
+        "10",
+        "25"
+      ]
+    }
+  },
+  {
+    "photo": 9,
+    "filename": "WhatsApp Image 2026-12-14 at 20.02.28(1).jpeg",
+    "source_sha256": "e686be98bda63105b91e4dd5c4f093fedc03cc3b5c872104db274dbb2778197a",
+    "coverage": "ORTH_2–3",
+    "primary_figures": [
+      "RV-ORTH-02",
+      "RV-ORTH-03"
+    ],
+    "annotations_by_figure": {
+      "RV-ORTH-02": [
+        "20+15+20",
+        "35",
+        "10",
+        "5",
+        "10",
+        "40",
+        "15",
+        "35",
+        "R20",
+        "Ø20"
+      ],
+      "RV-ORTH-03": [
+        "80",
+        "20",
+        "20",
+        "R20",
+        "R10",
+        "15",
+        "35",
+        "15",
+        "R20",
+        "R10"
+      ]
+    }
+  },
+  {
+    "photo": 10,
+    "filename": "WhatsApp Image 2026-12-14 at 20.02.34(1).jpeg",
+    "source_sha256": "aa821448867d0d6ef5ba88483a36faf248a16865ce85d17cf7165d32ad81515a",
+    "coverage": "ORTH_4; partial ORTH_5 and unrelated next page",
+    "primary_figures": [
+      "RV-ORTH-04"
+    ],
+    "annotations_by_figure": {
+      "RV-ORTH-04": [
+        "800",
+        "600",
+        "600 clear",
+        "400 clear",
+        "50 square",
+        "50 top",
+        "50 rail",
+        "100 upper",
+        "400",
+        "100 bottom"
+      ]
+    }
+  },
+  {
+    "photo": 11,
+    "filename": "WhatsApp Image 2026-12-14 at 20.02.38(1).jpeg",
+    "source_sha256": "b9364b8f68053b00c5f8d381712b873eed3e2d7faec888c47b09f8687be643cf",
+    "coverage": "ORTH_5 and duplicate partial ORTH_4",
+    "primary_figures": [
+      "RV-ORTH-05"
+    ],
+    "annotations_by_figure": {
+      "RV-ORTH-05": [
+        "60",
+        "10",
+        "40",
+        "10",
+        "identical X/Y/Z views"
+      ]
+    }
+  }
+]

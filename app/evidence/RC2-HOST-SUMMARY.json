@@ -1,0 +1,32 @@
+{
+  "release": "2.0-WEB-STUDIO-RC2",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "versions": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "fastapi": "0.128.2",
+    "uvicorn": "0.48.0",
+    "reportlab": "4.4.9",
+    "pypdf": "5.9.0"
+  },
+  "python_tests": 40,
+  "original_rc1_test_methods": 20,
+  "new_methods": 20,
+  "javascript_tests": 10,
+  "actual_full_http_checks": 35,
+  "http_shutdown": "clean; verified final log",
+  "frozen_drawing_readbacks": 17,
+  "fresh_fixture_roundtrips": 17,
+  "observer_fixture_combinations": 68,
+  "native_baseline_host_methods": 141,
+  "native_baseline_no_site_methods": 141,
+  "python_compilation": 25,
+  "javascript_syntax": 6,
+  "svg_parse": 37,
+  "browser": "blocked ERR_BLOCKED_BY_ADMINISTRATOR, exit 1",
+  "windows": "not executed",
+  "physical_print": "not executed",
+  "production_worker_timeout_seconds": 60,
+  "protected_rc1_members": 62
+}

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210">
+<rect width="297" height="210" fill="#FAFAF8"/>
+<rect x="10" y="10" width="277" height="190" fill="none" stroke="#17212B" stroke-width="0.25"/>
+<g font-family="sans-serif" fill="#17212B">
+<text x="15" y="19" font-size="5" font-weight="bold">ORTHOFORGE / ENGINEERING DRAWING</text>
+<text x="15" y="26" font-size="3.2">OF-G06 | First angle | 1:2 | mm</text>
+</g>
+<g id="DrawingContent" fill="none" stroke="#17212B">
+<g id="Front-hidden" stroke-width="0.22" stroke-dasharray="2 1">
+</g>
+<g id="Front-visible" stroke-width="0.35">
+<line x1="136.000000000" y1="61.000000000" x2="161.000000000" y2="61.000000000"/>
+<line x1="161.000000000" y1="96.000000000" x2="161.000000000" y2="61.000000000"/>
+<line x1="136.000000000" y1="96.000000000" x2="161.000000000" y2="96.000000000"/>
+<line x1="136.000000000" y1="96.000000000" x2="136.000000000" y2="61.000000000"/>
+</g>
+<g id="Top-hidden" stroke-width="0.22" stroke-dasharray="2 1">
+</g>
+<g id="Top-visible" stroke-width="0.35">
+<circle cx="148.500000000" cy="127.500000000" r="12.500000000"/>
+</g>
+<g id="Right-hidden" stroke-width="0.22" stroke-dasharray="2 1">
+</g>
+<g id="Right-visible" stroke-width="0.35">
+<line x1="111.500000000" y1="61.000000000" x2="124.000000000" y2="61.000000000"/>
+<line x1="99.000000000" y1="61.000000000" x2="111.500000000" y2="61.000000000"/>
+<line x1="111.500000000" y1="96.000000000" x2="124.000000000" y2="96.000000000"/>
+<line x1="99.000000000" y1="96.000000000" x2="111.500000000" y2="96.000000000"/>
+<line x1="124.000000000" y1="96.000000000" x2="124.000000000" y2="61.000000000"/>
+<line x1="99.000000000" y1="96.000000000" x2="99.000000000" y2="61.000000000"/>
+</g>
+<g id="Left-hidden" stroke-width="0.22" stroke-dasharray="2 1">
+</g>
+<g id="Left-visible" stroke-width="0.35">
+<line x1="173.000000000" y1="61.000000000" x2="198.000000000" y2="61.000000000"/>
+<line x1="173.000000000" y1="96.000000000" x2="198.000000000" y2="96.000000000"/>
+<line x1="198.000000000" y1="96.000000000" x2="198.000000000" y2="61.000000000"/>
+<line x1="173.000000000" y1="96.000000000" x2="173.000000000" y2="61.000000000"/>
+</g>
+</g><g font-family="sans-serif" font-size="3.3" fill="#17212B" text-anchor="middle">
+<text x="148.5" y="101.0">FRONT VIEW</text>
+<text x="148.5" y="145.0">TOP VIEW</text>
+<text x="111.5" y="101.0">RIGHT VIEW</text>
+<text x="185.5" y="101.0">LEFT VIEW</text>
+</g>
+<path d="M10 184 H287" stroke="#17212B" stroke-width="0.25"/>
+<text x="15" y="191" font-family="sans-serif" font-size="3" fill="#17212B">OCCT exact-mode HLR | Web Studio RC1 candidate | Not independently certified</text>
+<text x="15" y="196" font-family="sans-serif" font-size="3" fill="#17212B">A4 LANDSCAPE / PRINT AT 100% / MODEL UNITS mm / SHA-256 6feed95e1a963120</text>
+</svg>

@@ -1,0 +1,111 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "packages": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "fastapi": "0.128.2",
+    "uvicorn": "0.48.0",
+    "reportlab": "4.4.9",
+    "pypdf": "5.9.0"
+  },
+  "freecad_imported": false,
+  "fixtures": {
+    "OF-S01": {
+      "dimensions": [
+        60.0,
+        40.0,
+        30.0
+      ],
+      "volume": 72000.0,
+      "valid": true,
+      "solid_count": 1,
+      "step_sha256": "6d6a9a54b98217eb3f10a25e5d8efb1439aafbc85977c1816fb776f61898660c",
+      "edge_counts": {
+        "Front": {
+          "visible": 4,
+          "hidden": 0
+        },
+        "Top": {
+          "visible": 4,
+          "hidden": 0
+        },
+        "Right": {
+          "visible": 4,
+          "hidden": 0
+        },
+        "Left": {
+          "visible": 4,
+          "hidden": 0
+        }
+      },
+      "checks_passed": true,
+      "oracle_records": 4,
+      "source_unchanged": true
+    },
+    "OF-S04": {
+      "dimensions": [
+        60.0,
+        40.0,
+        30.0
+      ],
+      "volume": 63957.52280680995,
+      "valid": true,
+      "solid_count": 1,
+      "step_sha256": "a2468851fd3a915d05fe3b22ace648833a42a7fe9fc761e4532d09139283adc3",
+      "edge_counts": {
+        "Front": {
+          "visible": 5,
+          "hidden": 0
+        },
+        "Top": {
+          "visible": 4,
+          "hidden": 2
+        },
+        "Right": {
+          "visible": 4,
+          "hidden": 2
+        },
+        "Left": {
+          "visible": 4,
+          "hidden": 2
+        }
+      },
+      "checks_passed": true,
+      "oracle_records": 7,
+      "source_unchanged": true
+    },
+    "OF-S09": {
+      "dimensions": [
+        48.0,
+        32.0,
+        28.0
+      ],
+      "volume": 41688.0,
+      "valid": true,
+      "solid_count": 1,
+      "step_sha256": "7be856a237b1f490ca09cfeff97eb0d494744c4f6b6c2d2c453a04ebf17b4228",
+      "edge_counts": {
+        "Front": {
+          "visible": 8,
+          "hidden": 0
+        },
+        "Top": {
+          "visible": 4,
+          "hidden": 3
+        },
+        "Right": {
+          "visible": 4,
+          "hidden": 3
+        },
+        "Left": {
+          "visible": 4,
+          "hidden": 3
+        }
+      },
+      "checks_passed": true,
+      "oracle_records": 13,
+      "source_unchanged": true
+    }
+  }
+}

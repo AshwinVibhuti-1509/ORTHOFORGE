@@ -1,0 +1,92 @@
+{
+  "OF-S01": {
+    "name": "Rectangular cuboid",
+    "dimensions": [
+      60,
+      40,
+      30
+    ],
+    "volume": 72000,
+    "construction": "Box (0,0,0), size 60×40×30"
+  },
+  "OF-S02": {
+    "name": "Stepped block",
+    "dimensions": [
+      70,
+      40,
+      35
+    ],
+    "volume": 62000,
+    "construction": "Box (0,0,0), 70×40×15; fuse box (0,0,15), 25×40×20"
+  },
+  "OF-S03": {
+    "name": "Asymmetric L-shaped solid",
+    "dimensions": [
+      70,
+      50,
+      20
+    ],
+    "volume": 43000,
+    "construction": "Fuse boxes (0,0,0), 70×20×20 and (0,0,0), 25×50×20"
+  },
+  "OF-S04": {
+    "name": "Through-hole block",
+    "dimensions": [
+      60,
+      40,
+      30
+    ],
+    "volume": 63957.52280681013,
+    "construction": "Box 60×40×30 minus cylinder radius 8 along +Y from (22,-1,12), length 42"
+  },
+  "OF-S05": {
+    "name": "Blind-hole block",
+    "dimensions": [
+      60,
+      40,
+      30
+    ],
+    "volume": 69229.1152795338,
+    "construction": "Box 60×40×30 minus cylinder radius 7 along +Z from (20,15,12), length 19"
+  },
+  "OF-S06": {
+    "name": "Cylinder",
+    "dimensions": [
+      40,
+      40,
+      50
+    ],
+    "volume": 62831.853071795864,
+    "construction": "Cylinder radius 20 from (20,20,0), +Z, height 50"
+  },
+  "OF-S07": {
+    "name": "Inclined-face solid",
+    "dimensions": [
+      60,
+      40,
+      45
+    ],
+    "volume": 54000,
+    "construction": "XZ triangle (0,0),(60,0),(60,45) at Y=0, extruded +Y by 40"
+  },
+  "OF-S08": {
+    "name": "Multi-feature engineering solid",
+    "dimensions": [
+      90,
+      60,
+      40
+    ],
+    "volume": 139418.4073464102,
+    "construction": "Base 90×60×20; fuse step (0,0,20) 30×60×20; radius-5 vertical through-hole at (15,30,-1), length 42; subtract blind rectangular recess (55,12,12), size 15×12×9"
+  },
+  "OF-S09": {
+    "name": "Asymmetric blind pocket",
+    "dimensions": [
+      48,
+      32,
+      28
+    ],
+    "volume": 41688,
+    "construction": "Box 48×32×28 minus pocket (9,-1,6), size 12×12×10; front opening, depth 11"
+  }
+}

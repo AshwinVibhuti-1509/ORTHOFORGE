@@ -1,0 +1,88 @@
+TAP version 13
+# Subtest: sidebar collapses and restores; focus exits without destroying previous collapsed state
+ok 1 - sidebar collapses and restores; focus exits without destroying previous collapsed state
+  ---
+  duration_ms: 3.321286
+  type: 'test'
+  ...
+# Subtest: compact toggle does not mutate other presentation state
+ok 2 - compact toggle does not mutate other presentation state
+  ---
+  duration_ms: 0.725773
+  type: 'test'
+  ...
+# Subtest: split bounds preserve 260 CSS px minimum at normal workstation widths
+ok 3 - split bounds preserve 260 CSS px minimum at normal workstation widths
+  ---
+  duration_ms: 1.054208
+  type: 'test'
+  ...
+# Subtest: split bounds stay finite for narrow or hidden panels
+ok 4 - split bounds stay finite for narrow or hidden panels
+  ---
+  duration_ms: 0.510609
+  type: 'test'
+  ...
+# Subtest: maximization and restoration preserve saved split
+ok 5 - maximization and restoration preserve saved split
+  ---
+  duration_ms: 0.629245
+  type: 'test'
+  ...
+# Subtest: A4 and focused view fit preserve aspect ratio under landscape and portrait bounds
+ok 6 - A4 and focused view fit preserve aspect ratio under landscape and portrait bounds
+  ---
+  duration_ms: 1.287613
+  type: 'test'
+  ...
+# Subtest: display zoom does not alter aspect or input dimensions; invalid sizes skip work
+ok 7 - display zoom does not alter aspect or input dimensions; invalid sizes skip work
+  ---
+  duration_ms: 0.466921
+  type: 'test'
+  ...
+# Subtest: WebGL resizing uses DPR cap and preserves screen-space scale in both dimensions
+ok 8 - WebGL resizing uses DPR cap and preserves screen-space scale in both dimensions
+  ---
+  duration_ms: 0.750139
+  type: 'test'
+  ...
+# Subtest: tab keyboard navigation wraps and supports Home and End
+ok 9 - tab keyboard navigation wraps and supports Home and End
+  ---
+  duration_ms: 0.832513
+  type: 'test'
+  ...
+# Subtest: all requested nominal desktop dimensions are viewport-bound; accessibility breakpoints scroll
+ok 10 - all requested nominal desktop dimensions are viewport-bound; accessibility breakpoints scroll
+  ---
+  duration_ms: 0.90623
+  type: 'test'
+  ...
+# Subtest: presentation-only transitions preserve independent current result and request configuration
+ok 11 - presentation-only transitions preserve independent current result and request configuration
+  ---
+  duration_ms: 1.580973
+  type: 'test'
+  ...
+# Subtest: mocked tab DOM preserves control nodes, focus and ARIA selection
+ok 12 - mocked tab DOM preserves control nodes, focus and ARIA selection
+  ---
+  duration_ms: 1.340519
+  type: 'test'
+  ...
+# Subtest: mocked workstation DOM wires collapse, keyboard resize, maximize, restore and compact controls
+ok 13 - mocked workstation DOM wires collapse, keyboard resize, maximize, restore and compact controls
+  ---
+  duration_ms: 2.250174
+  type: 'test'
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 139.603856

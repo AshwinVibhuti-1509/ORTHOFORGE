@@ -1,0 +1,19 @@
+{
+  "original_archive_sha256": {
+    "ORTHOFORGE-1.0.0-RC3.zip": "2b17cb1fc4dfd902d7d152db598c233a2a5ba3929b2005dc14244a67e75e86cc",
+    "ORTHOFORGE-1.0.0-RC4-Studio-Edition.zip": "a6e5d10b8fe6f1172d39da40171428b0c24cd6598e1129e32d594c252b7c3cc1",
+    "ORTHOFORGE-1.0.0-RC4-R1-Studio-Edition.zip": "98631516049dedb5a125c3b105f2cd62d9df7701aeea0406fd0465133ed9c13e",
+    "ORTHOFORGE-2.0-WEB-M01.zip": "4f260714eefd97afb836388cabfddc4e535dd80d75843461a4b308cf6aed56f0",
+    "ORTHOFORGE-OF-D021-PATCH.zip": "2a5a72570bbcfa0372cd4f1654b2b93e26e9a76e06211faf3100e31316b6ff1f"
+  },
+  "migrated_byte_identical": {
+    "shared/orthoforge/domain/projection.py": true,
+    "shared/orthoforge/domain/layout.py": true,
+    "shared/orthoforge/domain/fixtures.py": true,
+    "tests/geometry_compare.py": true,
+    "tests/native_oracles.py": true,
+    "fixtures/SERIES-G-SPECIFICATIONS.json": true,
+    "fixtures/SERIES-S-SPECIFICATIONS.json": true
+  },
+  "embedded_baselines_match": true
+}

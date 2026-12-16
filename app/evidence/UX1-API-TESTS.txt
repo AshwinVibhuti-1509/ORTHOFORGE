@@ -1,0 +1,37 @@
+PASS rejection 403 /api/project
+PASS rejection 403 /api/project
+PASS rejection 403 /api/project
+PASS rejection 400 /api/project?model=unknown
+PASS rejection 400 /api/project?model=upload
+PASS rejection 422 /api/project?model=upload
+PASS concurrent CAD request rejected
+PASS oversize upload declared length rejected
+PASS OF-S01 genuine worker + mesh + SVG + PDF
+PASS OF-S02 genuine worker + mesh + SVG + PDF
+PASS OF-S03 genuine worker + mesh + SVG + PDF
+PASS OF-S04 genuine worker + mesh + SVG + PDF
+PASS OF-S05 genuine worker + mesh + SVG + PDF
+PASS OF-S06 genuine worker + mesh + SVG + PDF
+PASS OF-S07 genuine worker + mesh + SVG + PDF
+PASS OF-S08 genuine worker + mesh + SVG + PDF
+PASS OF-S09 genuine worker + mesh + SVG + PDF
+PASS OF-G01 genuine worker + mesh + SVG + PDF
+PASS OF-G02 genuine worker + mesh + SVG + PDF
+PASS OF-G03 genuine worker + mesh + SVG + PDF
+PASS OF-G04 genuine worker + mesh + SVG + PDF
+PASS OF-G05 genuine worker + mesh + SVG + PDF
+PASS OF-G06 genuine worker + mesh + SVG + PDF
+PASS OF-G07 genuine worker + mesh + SVG + PDF
+PASS OF-G08 genuine worker + mesh + SVG + PDF
+PASS same frozen generated STEP source across hidden-line comparison
+PASS same uploaded source hidden/convention/scale change
+PASS original M01 explicit scale-one upload
+PASS static /
+PASS static /style.css
+PASS static /app.js
+PASS static /learning.js
+PASS static /viewport.js
+PASS static /lab.js
+PASS static /sheet.js
+Actual API checks: 35
+Completed checks before cleanup: 35

@@ -1,0 +1,32 @@
+{
+  "release": "2.0-WEB-STUDIO-RC1",
+  "actual_host_python_tests": 20,
+  "original_M01_methods_retained": 8,
+  "new_python_methods": 12,
+  "actual_node_methods": 10,
+  "actual_http_quick_checks": 18,
+  "full_http": "incomplete; logs retained",
+  "genuine_fixture_roundtrips": 17,
+  "fixture_observer_combinations": 68,
+  "all_fixture_svg_and_pdf_readbacks": 17,
+  "rendered_pdfs": 17,
+  "native_baseline_methods": 141,
+  "native_baseline_no_site_packages_methods": 141,
+  "education_start_cases": 4000,
+  "education_end_cases": 4000,
+  "python_compilation": 24,
+  "javascript_syntax": 6,
+  "svg_parse": 37,
+  "browser": "blocked ERR_BLOCKED_BY_ADMINISTRATOR; no screenshot",
+  "npm": "EAI_AGAIN",
+  "windows": "not run",
+  "protected_migrated_files": 7,
+  "physical_print": "not run",
+  "limitations": [
+    "unsupported ellipses and non-collinear splines",
+    "no transparent preview",
+    "trusted local input, no hard OS sandbox",
+    "Windows resolver/wheels unverified",
+    "actual browser interaction unverified"
+  ]
+}

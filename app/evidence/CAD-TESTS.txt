@@ -1,0 +1,13 @@
+test_actual_svg_scale_and_placement (test_cad.CAD.test_actual_svg_scale_and_placement) ... ok
+test_admission (test_cad.CAD.test_admission) ... ok
+test_complete_three_fixtures (test_cad.CAD.test_complete_three_fixtures) ... ok
+test_export (test_cad.CAD.test_export) ... ok
+test_invariance (test_cad.CAD.test_invariance) ... ok
+test_no_freecad (test_cad.CAD.test_no_freecad) ... ok
+test_orientation (test_cad.CAD.test_orientation) ... ok
+test_roundtrip_and_oracles (test_cad.CAD.test_roundtrip_and_oracles) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.102s
+
+OK

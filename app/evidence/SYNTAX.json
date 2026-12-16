@@ -1,0 +1,24 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "files": [
+    "backend/render.py",
+    "backend/server.py",
+    "backend/geometry.py",
+    "backend/worker.py",
+    "backend/__init__.py",
+    "shared/orthoforge/__init__.py",
+    "shared/orthoforge/domain/fixtures.py",
+    "shared/orthoforge/domain/projection.py",
+    "shared/orthoforge/domain/layout.py",
+    "shared/orthoforge/domain/__init__.py",
+    "tests/browser_smoke.py",
+    "tests/test_cad.py",
+    "tests/native_oracles.py",
+    "tests/geometry_compare.py",
+    "tests/api_smoke.py",
+    "scripts/start.py",
+    "scripts/feasibility.py"
+  ],
+  "compiled": 17,
+  "grammar_3_13": 17
+}

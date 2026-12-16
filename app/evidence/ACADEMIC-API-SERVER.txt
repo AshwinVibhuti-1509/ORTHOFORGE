@@ -1,0 +1,52 @@
+INFO:     Started server process [2142]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+ORTHOFORGE: http://127.0.0.1:8765
+INFO:     127.0.0.1:54980 - "GET /api/bootstrap HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54994 - "POST /api/project?model=RV-ISO-01&front=-Y HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55002 - "GET /assets/models/RV-ISO-01.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55010 - "POST /api/project?model=RV-ISO-02&front=%2BY HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47778 - "GET /assets/models/RV-ISO-02.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47788 - "POST /api/project?model=RV-ISO-03&front=-Y HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47790 - "GET /assets/models/RV-ISO-03.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47798 - "POST /api/project?model=RV-ISO-04&front=-Y HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47800 - "GET /assets/models/RV-ISO-04.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47812 - "POST /api/project?model=RV-ISO-05&front=%2BX HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57738 - "GET /assets/models/RV-ISO-05.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57750 - "POST /api/project?model=RV-ISO-06&front=-Y HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57754 - "GET /assets/models/RV-ISO-06.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57756 - "POST /api/project?model=RV-ISO-07&front=-Y HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57768 - "GET /assets/models/RV-ISO-07.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57770 - "POST /api/project?model=RV-ISO-08&front=-Y HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60860 - "GET /assets/models/RV-ISO-08.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60870 - "POST /api/project?model=RV-ORTH-01A&front=-Y HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60882 - "GET /assets/models/RV-ORTH-01A.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60888 - "POST /api/project?model=RV-ORTH-01B&front=-Y HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60904 - "GET /assets/models/RV-ORTH-01B.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60914 - "POST /api/project?model=RV-ORTH-01C&front=-Y HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49550 - "GET /assets/models/RV-ORTH-01C.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49554 - "POST /api/project?model=RV-ORTH-01D&front=-Y HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49562 - "GET /assets/models/RV-ORTH-01D.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49568 - "POST /api/project?model=RV-ORTH-02&front=-Y HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49584 - "GET /assets/models/RV-ORTH-02.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49586 - "POST /api/project?model=RV-ORTH-03&front=-Y HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36412 - "GET /assets/models/RV-ORTH-03.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36416 - "POST /api/project?model=RV-ORTH-04&front=-Y HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36428 - "GET /assets/models/RV-ORTH-04.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36430 - "POST /api/project?model=RV-ORTH-05&front=-Y HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36436 - "GET /assets/models/RV-ORTH-05.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36442 - "POST /api/project?model=RV-EX-01&front=-Y HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53850 - "GET /assets/models/RV-EX-01.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53852 - "POST /api/project?model=RV-EX-02&front=-Y HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53862 - "GET /assets/models/RV-EX-02.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53878 - "POST /api/project?model=RV-EX-03&front=-Y HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53888 - "GET /assets/models/RV-EX-03.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53894 - "POST /api/project?model=RV-EX-04&front=%2BY HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48008 - "GET /assets/models/RV-EX-04.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48018 - "POST /api/project?model=RV-EX-05&front=-Y HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48020 - "GET /assets/models/RV-EX-05.svg HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [2142]

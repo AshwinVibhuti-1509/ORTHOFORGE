@@ -1,0 +1,43 @@
+{
+  "candidate": "2.0-WEB-STUDIO-RC2-UX1",
+  "host": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "python_regression": {
+    "passed": 40,
+    "total": 40
+  },
+  "javascript_original": {
+    "passed": 10,
+    "total": 10
+  },
+  "javascript_new": {
+    "passed": 13,
+    "total": 13,
+    "pure_state_math": 11,
+    "mocked_control_handler": 2
+  },
+  "http": {
+    "passed": 35,
+    "total": 35,
+    "additional_static_gets": 3
+  },
+  "frozen_drawings_readback": {
+    "passed": 17,
+    "total": 17
+  },
+  "python_compile_and_311_grammar": 26,
+  "js_syntax": 8,
+  "svg_parse": 37,
+  "html_ids": 115,
+  "literal_js_ids_resolved": 95,
+  "workspaces": 9,
+  "browser": {
+    "attempted": true,
+    "status": "BLOCKED",
+    "error": "ERR_BLOCKED_BY_ADMINISTRATOR",
+    "actual_viewports_tested": 0,
+    "screenshots": 0
+  },
+  "windows": "NOT RUN",
+  "actual_browser_zoom": "NOT RUN",
+  "protected_count": 192
+}
